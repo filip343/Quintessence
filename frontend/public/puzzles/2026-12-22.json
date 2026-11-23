@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "target": "Li2CO3",
-  "name": "lithium carbonate",
+  "target": "K2CO3",
+  "name": "potassium carbonate",
   "grade": "easy",
   "want": 5,
   "ways": 9,
@@ -9,9 +9,9 @@
   "palette": [
     "CO2",
     "H2O",
-    "Li",
-    "Li2O",
-    "LiOH",
+    "K",
+    "K2O",
+    "KOH",
     "NH3",
     "SiO2"
   ],
@@ -74,65 +74,65 @@
         "SiO3": -2
       }
     },
-    "Li": {
-      "name": "lithium",
+    "K": {
+      "name": "potassium",
       "class": "element",
       "state": "s",
       "common": true
     },
-    "Li2CO3": {
-      "name": "lithium carbonate",
+    "K2CO3": {
+      "name": "potassium carbonate",
       "class": "salt",
-      "state": "s",
+      "state": "aq",
       "common": true,
       "ions": {
-        "Li": 1,
+        "K": 1,
         "CO3": -2
       }
     },
-    "Li2O": {
-      "name": "lithium oxide",
+    "K2O": {
+      "name": "potassium oxide",
       "class": "basic oxide",
       "state": "s",
       "common": true
     },
-    "Li2SiO3": {
-      "name": "lithium silicate",
+    "K2SiO3": {
+      "name": "potassium silicate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Li": 1,
+        "K": 1,
         "SiO3": -2
       }
     },
-    "LiH": {
-      "name": "lithium hydride",
+    "KH": {
+      "name": "potassium hydride",
       "class": "salt",
       "state": "aq",
       "common": false,
       "ions": {
-        "Li": 1,
+        "K": 1,
         "H": -1
       }
     },
-    "LiHCO3": {
-      "name": "lithium hydrogencarbonate",
+    "KHCO3": {
+      "name": "potassium hydrogencarbonate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Li": 1,
+        "K": 1,
         "HCO3": -1
       }
     },
-    "LiOH": {
-      "name": "lithium hydroxide",
+    "KOH": {
+      "name": "potassium hydroxide",
       "class": "base",
       "state": "aq",
       "common": true,
       "ions": {
-        "Li": 1,
+        "K": 1,
         "OH": -1
       }
     },
@@ -193,14 +193,14 @@
     },
     {
       "substrates": [
-        "Li2O",
+        "K2O",
         "CO2"
       ],
       "products": [
-        "Li2CO3"
+        "K2CO3"
       ],
       "rule": "oxide_with_oxide",
-      "equation": "Li2O + CO2 -> Li2CO3",
+      "equation": "K2O + CO2 -> K2CO3",
       "coefficients": {
         "substrates": [
           1,
@@ -213,15 +213,15 @@
     },
     {
       "substrates": [
-        "LiOH",
+        "KOH",
         "CO2"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "2 LiOH + CO2 -> Li2CO3 + H2O",
+      "equation": "2 KOH + CO2 -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -235,15 +235,15 @@
     },
     {
       "substrates": [
-        "Li",
+        "K",
         "H2O"
       ],
       "products": [
-        "LiOH",
+        "KOH",
         "H2"
       ],
       "rule": "metal_with_water",
-      "equation": "2 Li + 2 H2O -> 2 LiOH + H2",
+      "equation": "2 K + 2 H2O -> 2 KOH + H2",
       "coefficients": {
         "substrates": [
           2,
@@ -257,14 +257,14 @@
     },
     {
       "substrates": [
-        "Li2O",
+        "K2O",
         "H2O"
       ],
       "products": [
-        "LiOH"
+        "KOH"
       ],
       "rule": "basic_oxide_hydration",
-      "equation": "Li2O + H2O -> 2 LiOH",
+      "equation": "K2O + H2O -> 2 KOH",
       "coefficients": {
         "substrates": [
           1,
@@ -298,14 +298,14 @@
     },
     {
       "substrates": [
-        "Li2O",
+        "K2O",
         "SiO2"
       ],
       "products": [
-        "Li2SiO3"
+        "K2SiO3"
       ],
       "rule": "oxide_with_oxide",
-      "equation": "Li2O + SiO2 -> Li2SiO3",
+      "equation": "K2O + SiO2 -> K2SiO3",
       "coefficients": {
         "substrates": [
           1,
@@ -318,15 +318,15 @@
     },
     {
       "substrates": [
-        "LiOH",
+        "KOH",
         "SiO2"
       ],
       "products": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "2 LiOH + SiO2 -> Li2SiO3 + H2O",
+      "equation": "2 KOH + SiO2 -> K2SiO3 + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -361,15 +361,15 @@
     },
     {
       "substrates": [
-        "Li",
+        "K",
         "H2CO3"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "2 Li + H2CO3 -> Li2CO3 + H2",
+      "equation": "2 K + H2CO3 -> K2CO3 + H2",
       "coefficients": {
         "substrates": [
           2,
@@ -384,14 +384,14 @@
     {
       "substrates": [
         "H2CO3",
-        "Li2O"
+        "K2O"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "H2CO3 + Li2O -> Li2CO3 + H2O",
+      "equation": "H2CO3 + K2O -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -406,14 +406,14 @@
     {
       "substrates": [
         "H2CO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2CO3 + 2 LiOH -> Li2CO3 + 2 H2O",
+      "equation": "H2CO3 + 2 KOH -> K2CO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -428,14 +428,14 @@
     {
       "substrates": [
         "H2CO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
-        "LiHCO3",
+        "KHCO3",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "H2CO3 + LiOH -> LiHCO3 + H2O",
+      "equation": "H2CO3 + KOH -> KHCO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -471,14 +471,14 @@
     },
     {
       "substrates": [
-        "Li2CO3",
+        "K2CO3",
         "H2CO3"
       ],
       "products": [
-        "LiHCO3"
+        "KHCO3"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "Li2CO3 + H2CO3 -> 2 LiHCO3",
+      "equation": "K2CO3 + H2CO3 -> 2 KHCO3",
       "coefficients": {
         "substrates": [
           1,
@@ -537,15 +537,15 @@
     },
     {
       "substrates": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2CO3"
       ],
       "products": [
         "H2SiO3",
-        "Li2CO3"
+        "K2CO3"
       ],
       "rule": "acid_displacement",
-      "equation": "Li2SiO3 + H2CO3 -> H2SiO3 + Li2CO3",
+      "equation": "K2SiO3 + H2CO3 -> H2SiO3 + K2CO3",
       "coefficients": {
         "substrates": [
           1,
@@ -559,14 +559,14 @@
     },
     {
       "substrates": [
-        "Li",
+        "K",
         "H2"
       ],
       "products": [
-        "LiH"
+        "KH"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "2 Li + H2 -> 2 LiH",
+      "equation": "2 K + H2 -> 2 KH",
       "coefficients": {
         "substrates": [
           2,
@@ -600,15 +600,15 @@
     },
     {
       "substrates": [
-        "LiHCO3"
+        "KHCO3"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "CO2",
         "H2O"
       ],
       "rule": "hydrogencarbonate_decomposition",
-      "equation": "2 LiHCO3 -> Li2CO3 + CO2 + H2O",
+      "equation": "2 KHCO3 -> K2CO3 + CO2 + H2O",
       "coefficients": {
         "substrates": [
           2
@@ -623,15 +623,15 @@
     },
     {
       "substrates": [
-        "LiHCO3",
-        "LiOH"
+        "KHCO3",
+        "KOH"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "LiHCO3 + LiOH -> Li2CO3 + H2O",
+      "equation": "KHCO3 + KOH -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -647,15 +647,15 @@
     {
       "substrates": [
         "(NH4)2CO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
         "NH3",
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "salt_with_base",
-      "equation": "(NH4)2CO3 + 2 LiOH -> 2 NH3 + Li2CO3 + 2 H2O",
+      "equation": "(NH4)2CO3 + 2 KOH -> 2 NH3 + K2CO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -716,15 +716,15 @@
     {
       "substrates": [
         "NH4HCO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
         "NH3",
-        "LiHCO3",
+        "KHCO3",
         "H2O"
       ],
       "rule": "salt_with_base",
-      "equation": "NH4HCO3 + LiOH -> NH3 + LiHCO3 + H2O",
+      "equation": "NH4HCO3 + KOH -> NH3 + KHCO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -763,15 +763,15 @@
     },
     {
       "substrates": [
-        "Li",
+        "K",
         "H2SiO3"
       ],
       "products": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "2 Li + H2SiO3 -> Li2SiO3 + H2",
+      "equation": "2 K + H2SiO3 -> K2SiO3 + H2",
       "coefficients": {
         "substrates": [
           2,
@@ -786,14 +786,14 @@
     {
       "substrates": [
         "H2SiO3",
-        "Li2O"
+        "K2O"
       ],
       "products": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "H2SiO3 + Li2O -> Li2SiO3 + H2O",
+      "equation": "H2SiO3 + K2O -> K2SiO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -808,14 +808,14 @@
     {
       "substrates": [
         "H2SiO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2SiO3 + 2 LiOH -> Li2SiO3 + 2 H2O",
+      "equation": "H2SiO3 + 2 KOH -> K2SiO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -873,15 +873,15 @@
     {
       "substrates": [
         "(NH4)2SiO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
         "NH3",
-        "Li2SiO3",
+        "K2SiO3",
         "H2O"
       ],
       "rule": "salt_with_base",
-      "equation": "(NH4)2SiO3 + 2 LiOH -> 2 NH3 + Li2SiO3 + 2 H2O",
+      "equation": "(NH4)2SiO3 + 2 KOH -> 2 NH3 + K2SiO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -921,15 +921,15 @@
   "answers": {
     "base_with_acidic_oxide": {
       "substrates": [
-        "LiOH",
+        "KOH",
         "CO2"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "2 LiOH + CO2 -> Li2CO3 + H2O",
+      "equation": "2 KOH + CO2 -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -943,14 +943,14 @@
     },
     "oxide_with_oxide": {
       "substrates": [
-        "Li2O",
+        "K2O",
         "CO2"
       ],
       "products": [
-        "Li2CO3"
+        "K2CO3"
       ],
       "rule": "oxide_with_oxide",
-      "equation": "Li2O + CO2 -> Li2CO3",
+      "equation": "K2O + CO2 -> K2CO3",
       "coefficients": {
         "substrates": [
           1,
@@ -963,15 +963,15 @@
     },
     "acid_displacement": {
       "substrates": [
-        "Li2SiO3",
+        "K2SiO3",
         "H2CO3"
       ],
       "products": [
         "H2SiO3",
-        "Li2CO3"
+        "K2CO3"
       ],
       "rule": "acid_displacement",
-      "equation": "Li2SiO3 + H2CO3 -> H2SiO3 + Li2CO3",
+      "equation": "K2SiO3 + H2CO3 -> H2SiO3 + K2CO3",
       "coefficients": {
         "substrates": [
           1,
@@ -986,14 +986,14 @@
     "acid_with_basic_oxide": {
       "substrates": [
         "H2CO3",
-        "Li2O"
+        "K2O"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "H2CO3 + Li2O -> Li2CO3 + H2O",
+      "equation": "H2CO3 + K2O -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1007,15 +1007,15 @@
     },
     "metal_with_acid": {
       "substrates": [
-        "Li",
+        "K",
         "H2CO3"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "2 Li + H2CO3 -> Li2CO3 + H2",
+      "equation": "2 K + H2CO3 -> K2CO3 + H2",
       "coefficients": {
         "substrates": [
           2,
@@ -1030,14 +1030,14 @@
     "neutralisation": {
       "substrates": [
         "H2CO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2CO3 + 2 LiOH -> Li2CO3 + 2 H2O",
+      "equation": "H2CO3 + 2 KOH -> K2CO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1051,15 +1051,15 @@
     },
     "acid_salt_with_base": {
       "substrates": [
-        "LiHCO3",
-        "LiOH"
+        "KHCO3",
+        "KOH"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "LiHCO3 + LiOH -> Li2CO3 + H2O",
+      "equation": "KHCO3 + KOH -> K2CO3 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1074,15 +1074,15 @@
     },
     "hydrogencarbonate_decomposition": {
       "substrates": [
-        "LiHCO3"
+        "KHCO3"
       ],
       "products": [
-        "Li2CO3",
+        "K2CO3",
         "CO2",
         "H2O"
       ],
       "rule": "hydrogencarbonate_decomposition",
-      "equation": "2 LiHCO3 -> Li2CO3 + CO2 + H2O",
+      "equation": "2 KHCO3 -> K2CO3 + CO2 + H2O",
       "coefficients": {
         "substrates": [
           2
@@ -1098,15 +1098,15 @@
     "salt_with_base": {
       "substrates": [
         "(NH4)2CO3",
-        "LiOH"
+        "KOH"
       ],
       "products": [
         "NH3",
-        "Li2CO3",
+        "K2CO3",
         "H2O"
       ],
       "rule": "salt_with_base",
-      "equation": "(NH4)2CO3 + 2 LiOH -> 2 NH3 + Li2CO3 + 2 H2O",
+      "equation": "(NH4)2CO3 + 2 KOH -> 2 NH3 + K2CO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1132,42 +1132,42 @@
     {
       "substrates": [
         "(NH4)2CO3",
-        "Li"
+        "K"
       ],
-      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+      "note": "K attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
         "(NH4)2CO3",
-        "Li2SiO3"
+        "K2SiO3"
       ],
-      "note": "Li2CO3 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "(NH4)2CO3",
-        "LiHCO3"
+        "KHCO3"
       ],
-      "note": "Li2CO3 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "(NH4)2SiO3",
-        "Li"
+        "K"
       ],
-      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+      "note": "K attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
         "(NH4)2SiO3",
-        "LiHCO3"
+        "KHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "H2SiO3",
-        "LiHCO3"
+        "KHCO3"
       ],
       "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
     },
@@ -1180,45 +1180,45 @@
     },
     {
       "substrates": [
-        "Li",
-        "Li2SiO3"
+        "K",
+        "K2SiO3"
       ],
-      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+      "note": "K attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "Li",
-        "LiHCO3"
+        "K",
+        "KHCO3"
       ],
-      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+      "note": "K attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "Li",
+        "K",
         "NH4HCO3"
       ],
-      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+      "note": "K attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "Li2SiO3",
+        "K2SiO3",
         "NH4HCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Li2SiO3",
+        "K2SiO3",
         "NH4OH"
       ],
-      "note": "LiOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
-        "LiHCO3",
+        "KHCO3",
         "NH4OH"
       ],
-      "note": "LiOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     }
   ]
 }

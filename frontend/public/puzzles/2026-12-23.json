@@ -10,7 +10,6 @@
     "Ba(OH)2",
     "BaO",
     "H2O",
-    "K2O",
     "NH3",
     "P2O5"
   ],
@@ -95,52 +94,6 @@
       "ions": {
         "H": 1,
         "PO4": -3
-      }
-    },
-    "K2HPO4": {
-      "name": "potassium hydrogenphosphate",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "K": 1,
-        "HPO4": -2
-      }
-    },
-    "K2O": {
-      "name": "potassium oxide",
-      "class": "basic oxide",
-      "state": "s",
-      "common": true
-    },
-    "K3PO4": {
-      "name": "potassium phosphate",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "K": 1,
-        "PO4": -3
-      }
-    },
-    "KH2PO4": {
-      "name": "potassium dihydrogenphosphate",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "K": 1,
-        "H2PO4": -1
-      }
-    },
-    "KOH": {
-      "name": "potassium hydroxide",
-      "class": "base",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "K": 1,
-        "OH": -1
       }
     },
     "NH3": {
@@ -242,26 +195,6 @@
     },
     {
       "substrates": [
-        "K2O",
-        "H2O"
-      ],
-      "products": [
-        "KOH"
-      ],
-      "rule": "basic_oxide_hydration",
-      "equation": "K2O + H2O -> 2 KOH",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
         "NH3",
         "H2O"
       ],
@@ -295,26 +228,6 @@
         "substrates": [
           1,
           3
-        ],
-        "products": [
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "K2O",
-        "P2O5"
-      ],
-      "products": [
-        "K3PO4"
-      ],
-      "rule": "oxide_with_oxide",
-      "equation": "3 K2O + P2O5 -> 2 K3PO4",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
         ],
         "products": [
           2
@@ -362,96 +275,6 @@
         ]
       },
       "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "KOH",
-        "P2O5"
-      ],
-      "products": [
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "base_with_acidic_oxide",
-      "equation": "6 KOH + P2O5 -> 2 K3PO4 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          6,
-          1
-        ],
-        "products": [
-          2,
-          3
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "KOH"
-      ],
-      "products": [
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "H3PO4 + 3 KOH -> K3PO4 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "KOH"
-      ],
-      "products": [
-        "K2HPO4",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "H3PO4 + 2 KOH -> K2HPO4 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "an acid salt -- less base than the normal salt needs"
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "KOH"
-      ],
-      "products": [
-        "KH2PO4",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "H3PO4 + KOH -> KH2PO4 + H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
@@ -636,28 +459,6 @@
     },
     {
       "substrates": [
-        "H3PO4",
-        "K2O"
-      ],
-      "products": [
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "acid_with_basic_oxide",
-      "equation": "2 H3PO4 + 3 K2O -> 2 K3PO4 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      }
-    },
-    {
-      "substrates": [
         "NH3",
         "H3PO4"
       ],
@@ -676,48 +477,6 @@
         ]
       },
       "note": "no water -- the base is a gas, not a hydroxide"
-    },
-    {
-      "substrates": [
-        "K3PO4",
-        "H3PO4"
-      ],
-      "products": [
-        "K2HPO4"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "2 K3PO4 + H3PO4 -> 3 K2HPO4",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          3
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "K3PO4",
-        "H3PO4"
-      ],
-      "products": [
-        "KH2PO4"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "K3PO4 + 2 H3PO4 -> 3 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          3
-        ]
-      },
-      "note": "the acid protonates its own salt"
     },
     {
       "substrates": [
@@ -791,52 +550,6 @@
     {
       "substrates": [
         "Ba(H2PO4)2",
-        "K3PO4"
-      ],
-      "products": [
-        "Ba3(PO4)2",
-        "KH2PO4"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 Ba(H2PO4)2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Ba3(PO4)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Ba(H2PO4)2",
-        "K2HPO4"
-      ],
-      "products": [
-        "BaHPO4",
-        "KH2PO4"
-      ],
-      "rule": "double_displacement",
-      "equation": "Ba(H2PO4)2 + K2HPO4 -> BaHPO4 + 2 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "BaHPO4 precipitates"
-    },
-    {
-      "substrates": [
-        "Ba(H2PO4)2",
         "(NH4)3PO4"
       ],
       "products": [
@@ -882,75 +595,6 @@
     },
     {
       "substrates": [
-        "K2HPO4",
-        "KOH"
-      ],
-      "products": [
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "K2HPO4 + KOH -> K3PO4 + H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "KH2PO4",
-        "KOH"
-      ],
-      "products": [
-        "K2HPO4",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "KH2PO4 + KOH -> K2HPO4 + H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "KH2PO4",
-        "KOH"
-      ],
-      "products": [
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "KH2PO4 + 2 KOH -> K3PO4 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
         "(NH4)3PO4",
         "Ba(OH)2"
       ],
@@ -970,31 +614,6 @@
           6,
           1,
           6
-        ]
-      },
-      "note": "warm with alkali -- the test for an ammonium salt"
-    },
-    {
-      "substrates": [
-        "(NH4)3PO4",
-        "KOH"
-      ],
-      "products": [
-        "NH3",
-        "K3PO4",
-        "H2O"
-      ],
-      "rule": "salt_with_base",
-      "equation": "(NH4)3PO4 + 3 KOH -> 3 NH3 + K3PO4 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          3,
-          1,
-          3
         ]
       },
       "note": "warm with alkali -- the test for an ammonium salt"
@@ -1069,31 +688,6 @@
     {
       "substrates": [
         "(NH4)2HPO4",
-        "KOH"
-      ],
-      "products": [
-        "NH3",
-        "K2HPO4",
-        "H2O"
-      ],
-      "rule": "salt_with_base",
-      "equation": "(NH4)2HPO4 + 2 KOH -> 2 NH3 + K2HPO4 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          2,
-          1,
-          2
-        ]
-      },
-      "note": "warm with alkali -- the test for an ammonium salt"
-    },
-    {
-      "substrates": [
-        "(NH4)2HPO4",
         "NH4OH"
       ],
       "products": [
@@ -1135,31 +729,6 @@
           2,
           1,
           2
-        ]
-      },
-      "note": "warm with alkali -- the test for an ammonium salt"
-    },
-    {
-      "substrates": [
-        "NH4H2PO4",
-        "KOH"
-      ],
-      "products": [
-        "NH3",
-        "KH2PO4",
-        "H2O"
-      ],
-      "rule": "salt_with_base",
-      "equation": "NH4H2PO4 + KOH -> NH3 + KH2PO4 + H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1,
-          1
         ]
       },
       "note": "warm with alkali -- the test for an ammonium salt"
@@ -1331,101 +900,10 @@
   "misses": [
     {
       "substrates": [
-        "(NH4)2HPO4",
-        "K3PO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "(NH4)2HPO4",
-        "KH2PO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "(NH4)3PO4",
-        "K2HPO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "(NH4)3PO4",
-        "KH2PO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(H2PO4)2",
-        "KOH"
-      ],
-      "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
         "Ba(H2PO4)2",
         "NH4OH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(OH)2",
-        "K2HPO4"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(OH)2",
-        "K3PO4"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(OH)2",
-        "KH2PO4"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "K2HPO4",
-        "NH4H2PO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "K2HPO4",
-        "NH4OH"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "K3PO4",
-        "NH4H2PO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "K3PO4",
-        "NH4OH"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "KH2PO4",
-        "NH4OH"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     }
   ]
 }
