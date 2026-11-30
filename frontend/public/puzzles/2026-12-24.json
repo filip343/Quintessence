@@ -1,212 +1,76 @@
 {
   "version": 3,
-  "target": "BaBr2",
-  "name": "barium bromide",
+  "target": "LiBr",
+  "name": "lithium bromide",
   "grade": "medium",
   "want": 5,
   "ways": 8,
   "cut": 1,
   "palette": [
-    "AlBr3",
-    "Ba",
-    "Ba(OH)2",
-    "BaI2",
-    "BaS",
     "Br2",
-    "CuBr2",
-    "H2O"
+    "FeBr3",
+    "H2O",
+    "Li",
+    "Li2S",
+    "LiI",
+    "LiOH",
+    "ZnBr2"
   ],
   "species": {
-    "Al(HS)3": {
-      "name": "aluminium hydrogensulfide",
-      "class": "salt",
-      "state": "aq",
-      "common": false,
-      "ions": {
-        "Al": 3,
-        "HS": -1
-      }
-    },
-    "Al(OH)3": {
-      "name": "aluminium hydroxide",
-      "class": "base",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "OH": -1
-      }
-    },
-    "Al2S3": {
-      "name": "aluminium sulfide",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "S": -2
-      }
-    },
-    "AlBr3": {
-      "name": "aluminium bromide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "Br": -1
-      }
-    },
-    "AlI3": {
-      "name": "aluminium iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "I": -1
-      }
-    },
-    "Ba": {
-      "name": "barium",
-      "class": "element",
-      "state": "s",
-      "common": true
-    },
-    "Ba(BrO3)2": {
-      "name": "barium bromate",
-      "class": "salt",
-      "state": "s",
-      "common": false,
-      "ions": {
-        "Ba": 2,
-        "BrO3": -1
-      }
-    },
-    "Ba(HS)2": {
-      "name": "barium hydrogensulfide",
-      "class": "salt",
-      "state": "aq",
-      "common": false,
-      "ions": {
-        "Ba": 2,
-        "HS": -1
-      }
-    },
-    "Ba(IO3)2": {
-      "name": "barium iodate",
-      "class": "salt",
-      "state": "s",
-      "common": false,
-      "ions": {
-        "Ba": 2,
-        "IO3": -1
-      }
-    },
-    "Ba(OH)2": {
-      "name": "barium hydroxide",
-      "class": "base",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Ba": 2,
-        "OH": -1
-      }
-    },
-    "BaBr2": {
-      "name": "barium bromide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Ba": 2,
-        "Br": -1
-      }
-    },
-    "BaH2": {
-      "name": "barium hydride",
-      "class": "salt",
-      "state": "aq",
-      "common": false,
-      "ions": {
-        "Ba": 2,
-        "H": -1
-      }
-    },
-    "BaI2": {
-      "name": "barium iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Ba": 2,
-        "I": -1
-      }
-    },
-    "BaS": {
-      "name": "barium sulfide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Ba": 2,
-        "S": -2
-      }
-    },
     "Br2": {
       "name": "bromine",
       "class": "element",
       "state": "l",
       "common": true
     },
-    "Cu(HS)2": {
-      "name": "copper(II) hydrogensulfide",
+    "Fe(HS)3": {
+      "name": "iron(III) hydrogensulfide",
       "class": "salt",
       "state": "aq",
       "common": false,
       "ions": {
-        "Cu": 2,
+        "Fe": 3,
         "HS": -1
       }
     },
-    "Cu(OH)2": {
-      "name": "copper(II) hydroxide",
+    "Fe(OH)3": {
+      "name": "iron(III) hydroxide",
       "class": "base",
       "state": "s",
       "common": true,
       "ions": {
-        "Cu": 2,
+        "Fe": 3,
         "OH": -1
       }
     },
-    "CuBr2": {
-      "name": "copper(II) bromide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Cu": 2,
-        "Br": -1
-      }
-    },
-    "CuI2": {
-      "name": "copper(II) iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Cu": 2,
-        "I": -1
-      }
-    },
-    "CuS": {
-      "name": "copper(II) sulfide",
+    "Fe2S3": {
+      "name": "iron(III) sulfide",
       "class": "salt",
       "state": "s",
       "common": true,
       "ions": {
-        "Cu": 2,
+        "Fe": 3,
         "S": -2
+      }
+    },
+    "FeBr3": {
+      "name": "iron(III) bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Fe": 3,
+        "Br": -1
+      }
+    },
+    "FeI3": {
+      "name": "iron(III) iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Fe": 3,
+        "I": -1
       }
     },
     "H2": {
@@ -256,163 +120,183 @@
       "class": "element",
       "state": "s",
       "common": true
+    },
+    "Li": {
+      "name": "lithium",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Li2S": {
+      "name": "lithium sulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Li": 1,
+        "S": -2
+      }
+    },
+    "LiBr": {
+      "name": "lithium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Li": 1,
+        "Br": -1
+      }
+    },
+    "LiBrO3": {
+      "name": "lithium bromate",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Li": 1,
+        "BrO3": -1
+      }
+    },
+    "LiH": {
+      "name": "lithium hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Li": 1,
+        "H": -1
+      }
+    },
+    "LiHS": {
+      "name": "lithium hydrogensulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Li": 1,
+        "HS": -1
+      }
+    },
+    "LiI": {
+      "name": "lithium iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Li": 1,
+        "I": -1
+      }
+    },
+    "LiIO3": {
+      "name": "lithium iodate",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Li": 1,
+        "IO3": -1
+      }
+    },
+    "LiOH": {
+      "name": "lithium hydroxide",
+      "class": "base",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Li": 1,
+        "OH": -1
+      }
+    },
+    "Zn(HS)2": {
+      "name": "zinc hydrogensulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Zn": 2,
+        "HS": -1
+      }
+    },
+    "Zn(OH)2": {
+      "name": "zinc hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "OH": -1
+      }
+    },
+    "ZnBr2": {
+      "name": "zinc bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "Br": -1
+      }
+    },
+    "ZnI2": {
+      "name": "zinc iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "I": -1
+      }
+    },
+    "ZnS": {
+      "name": "zinc sulfide",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "S": -2
+      }
     }
   },
   "reactions": [
     {
       "substrates": [
-        "AlBr3",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Al(OH)3",
-        "BaBr2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "2 AlBr3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaBr2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "BaS"
-      ],
-      "products": [
-        "Al2S3",
-        "BaBr2"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 AlBr3 + 3 BaS -> Al2S3 + 3 BaBr2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al2S3 precipitates"
-    },
-    {
-      "substrates": [
-        "Ba",
+        "Li",
         "Br2"
       ],
       "products": [
-        "BaBr2"
+        "LiBr"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "Ba + Br2 -> BaBr2",
+      "equation": "2 Li + Br2 -> 2 LiBr",
       "coefficients": {
         "substrates": [
-          1,
+          2,
           1
         ],
         "products": [
-          1
+          2
         ]
       }
     },
     {
       "substrates": [
-        "Ba",
-        "H2O"
+        "Br2",
+        "LiI"
       ],
       "products": [
-        "Ba(OH)2",
-        "H2"
+        "LiBr",
+        "I2"
       ],
-      "rule": "metal_with_water",
-      "equation": "Ba + 2 H2O -> Ba(OH)2 + H2",
+      "rule": "halogen_displacement",
+      "equation": "Br2 + 2 LiI -> 2 LiBr + I2",
       "coefficients": {
         "substrates": [
           1,
           2
         ],
         "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Br2",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Ba(BrO3)2",
-        "BaBr2",
-        "H2O"
-      ],
-      "rule": "halogen_disproportionation",
-      "equation": "6 Br2 + 6 Ba(OH)2 -> Ba(BrO3)2 + 5 BaBr2 + 6 H2O",
-      "coefficients": {
-        "substrates": [
-          6,
-          6
-        ],
-        "products": [
-          1,
-          5,
-          6
-        ]
-      },
-      "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
-    },
-    {
-      "substrates": [
-        "CuBr2",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Cu(OH)2",
-        "BaBr2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "CuBr2 + Ba(OH)2 -> Cu(OH)2 + BaBr2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Cu(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Br2",
-        "BaI2"
-      ],
-      "products": [
-        "BaBr2",
-        "I2"
-      ],
-      "rule": "halogen_displacement",
-      "equation": "Br2 + BaI2 -> BaBr2 + I2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
+          2,
           1
         ]
       },
@@ -420,44 +304,205 @@
     },
     {
       "substrates": [
-        "BaS",
-        "CuBr2"
+        "Br2",
+        "LiOH"
       ],
       "products": [
-        "CuS",
-        "BaBr2"
+        "LiBrO3",
+        "LiBr",
+        "H2O"
       ],
-      "rule": "double_displacement",
-      "equation": "BaS + CuBr2 -> CuS + BaBr2",
+      "rule": "halogen_disproportionation",
+      "equation": "3 Br2 + 6 LiOH -> LiBrO3 + 5 LiBr + 3 H2O",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          6
         ],
         "products": [
           1,
-          1
+          5,
+          3
         ]
       },
-      "note": "CuS precipitates"
+      "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
     },
     {
       "substrates": [
-        "Ba",
-        "H2"
+        "FeBr3",
+        "Li2S"
       ],
       "products": [
-        "BaH2"
+        "Fe2S3",
+        "LiBr"
       ],
-      "rule": "binary_salt_synthesis",
-      "equation": "Ba + H2 -> BaH2",
+      "rule": "double_displacement",
+      "equation": "2 FeBr3 + 3 Li2S -> Fe2S3 + 6 LiBr",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "FeBr3",
+        "LiOH"
+      ],
+      "products": [
+        "Fe(OH)3",
+        "LiBr"
+      ],
+      "rule": "salt_with_base",
+      "equation": "FeBr3 + 3 LiOH -> Fe(OH)3 + 3 LiBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Fe(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Li",
+        "H2O"
+      ],
+      "products": [
+        "LiOH",
+        "H2"
+      ],
+      "rule": "metal_with_water",
+      "equation": "2 Li + 2 H2O -> 2 LiOH + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Li2S",
+        "ZnBr2"
+      ],
+      "products": [
+        "ZnS",
+        "LiBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "Li2S + ZnBr2 -> ZnS + 2 LiBr",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnS precipitates"
+    },
+    {
+      "substrates": [
+        "ZnBr2",
+        "LiOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "LiBr"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + 2 LiOH -> Zn(OH)2 + 2 LiBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Li",
+        "I2"
+      ],
+      "products": [
+        "LiI"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Li + I2 -> 2 LiI",
+      "coefficients": {
+        "substrates": [
+          2,
           1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "I2",
+        "LiOH"
+      ],
+      "products": [
+        "LiIO3",
+        "LiI",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "3 I2 + 6 LiOH -> LiIO3 + 5 LiI + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          3
+        ]
+      },
+      "note": "hot concentrated alkali -- I is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "H2",
+        "I2"
+      ],
+      "products": [
+        "HI"
+      ],
+      "rule": "hydrogenation",
+      "equation": "H2 + I2 -> 2 HI",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
         ]
       }
     },
@@ -483,234 +528,57 @@
     },
     {
       "substrates": [
-        "H2",
-        "I2"
+        "Li",
+        "H2"
       ],
       "products": [
-        "HI"
-      ],
-      "rule": "hydrogenation",
-      "equation": "H2 + I2 -> 2 HI",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Ba",
-        "I2"
-      ],
-      "products": [
-        "BaI2"
+        "LiH"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "Ba + I2 -> BaI2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "I2",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Ba(IO3)2",
-        "BaI2",
-        "H2O"
-      ],
-      "rule": "halogen_disproportionation",
-      "equation": "6 I2 + 6 Ba(OH)2 -> Ba(IO3)2 + 5 BaI2 + 6 H2O",
-      "coefficients": {
-        "substrates": [
-          6,
-          6
-        ],
-        "products": [
-          1,
-          5,
-          6
-        ]
-      },
-      "note": "hot concentrated alkali -- I is oxidised and reduced at once"
-    },
-    {
-      "substrates": [
-        "Ba",
-        "HBr"
-      ],
-      "products": [
-        "BaBr2",
-        "H2"
-      ],
-      "rule": "metal_with_acid",
-      "equation": "Ba + 2 HBr -> BaBr2 + H2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "HBr",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "BaBr2",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "2 HBr + Ba(OH)2 -> BaBr2 + 2 H2O",
+      "equation": "2 Li + H2 -> 2 LiH",
       "coefficients": {
         "substrates": [
           2,
           1
         ],
         "products": [
-          1,
           2
         ]
       }
     },
     {
       "substrates": [
-        "BaS",
-        "HBr"
-      ],
-      "products": [
-        "H2S",
-        "BaBr2"
-      ],
-      "rule": "acid_displacement",
-      "equation": "BaS + 2 HBr -> H2S + BaBr2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "HBr",
-        "Al(OH)3"
-      ],
-      "products": [
-        "AlBr3",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "3 HBr + Al(OH)3 -> AlBr3 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
-        ],
-        "products": [
-          1,
-          3
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Al2S3",
-        "HBr"
-      ],
-      "products": [
-        "H2S",
-        "AlBr3"
-      ],
-      "rule": "acid_displacement",
-      "equation": "Al2S3 + 6 HBr -> 3 H2S + 2 AlBr3",
-      "coefficients": {
-        "substrates": [
-          1,
-          6
-        ],
-        "products": [
-          3,
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "HBr",
-        "Cu(OH)2"
-      ],
-      "products": [
-        "CuBr2",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "2 HBr + Cu(OH)2 -> CuBr2 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "CuS",
-        "HBr"
-      ],
-      "products": [
-        "H2S",
-        "CuBr2"
-      ],
-      "rule": "acid_displacement",
-      "equation": "CuS + 2 HBr -> H2S + CuBr2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Ba",
+        "Li",
         "HI"
       ],
       "products": [
-        "BaI2",
+        "LiI",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "Ba + 2 HI -> BaI2 + H2",
+      "equation": "2 Li + 2 HI -> 2 LiI + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Li2S",
+        "HI"
+      ],
+      "products": [
+        "H2S",
+        "LiI"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Li2S + 2 HI -> H2S + 2 LiI",
       "coefficients": {
         "substrates": [
           1,
@@ -718,87 +586,43 @@
         ],
         "products": [
           1,
-          1
+          2
         ]
       }
     },
     {
       "substrates": [
         "HI",
-        "Ba(OH)2"
+        "LiOH"
       ],
       "products": [
-        "BaI2",
+        "LiI",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "2 HI + Ba(OH)2 -> BaI2 + 2 H2O",
+      "equation": "HI + LiOH -> LiI + H2O",
       "coefficients": {
         "substrates": [
-          2,
+          1,
           1
         ],
         "products": [
           1,
-          2
+          1
         ]
       }
     },
     {
       "substrates": [
-        "BaS",
+        "Fe2S3",
         "HI"
       ],
       "products": [
         "H2S",
-        "BaI2"
+        "FeI3"
       ],
       "rule": "acid_displacement",
-      "equation": "BaS + 2 HI -> H2S + BaI2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "HI",
-        "Al(OH)3"
-      ],
-      "products": [
-        "AlI3",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "3 HI + Al(OH)3 -> AlI3 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
-        ],
-        "products": [
-          1,
-          3
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Al2S3",
-        "HI"
-      ],
-      "products": [
-        "H2S",
-        "AlI3"
-      ],
-      "rule": "acid_displacement",
-      "equation": "Al2S3 + 6 HI -> 3 H2S + 2 AlI3",
+      "equation": "Fe2S3 + 6 HI -> 3 H2S + 2 FeI3",
       "coefficients": {
         "substrates": [
           1,
@@ -813,36 +637,36 @@
     {
       "substrates": [
         "HI",
-        "Cu(OH)2"
+        "Fe(OH)3"
       ],
       "products": [
-        "CuI2",
+        "FeI3",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "2 HI + Cu(OH)2 -> CuI2 + 2 H2O",
+      "equation": "3 HI + Fe(OH)3 -> FeI3 + 3 H2O",
       "coefficients": {
         "substrates": [
-          2,
+          3,
           1
         ],
         "products": [
           1,
-          2
+          3
         ]
       }
     },
     {
       "substrates": [
-        "CuS",
+        "ZnS",
         "HI"
       ],
       "products": [
         "H2S",
-        "CuI2"
+        "ZnI2"
       ],
       "rule": "acid_displacement",
-      "equation": "CuS + 2 HI -> H2S + CuI2",
+      "equation": "ZnS + 2 HI -> H2S + ZnI2",
       "coefficients": {
         "substrates": [
           1,
@@ -856,59 +680,15 @@
     },
     {
       "substrates": [
-        "Ba",
-        "H2S"
+        "HI",
+        "Zn(OH)2"
       ],
       "products": [
-        "BaS",
-        "H2"
-      ],
-      "rule": "metal_with_acid",
-      "equation": "Ba + H2S -> BaS + H2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "H2S",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "BaS",
+        "ZnI2",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2S + Ba(OH)2 -> BaS + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "H2S",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Ba(HS)2",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "2 H2S + Ba(OH)2 -> Ba(HS)2 + 2 H2O",
+      "equation": "2 HI + Zn(OH)2 -> ZnI2 + 2 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -918,26 +698,201 @@
           1,
           2
         ]
-      },
-      "note": "an acid salt -- less base than the normal salt needs"
+      }
     },
     {
       "substrates": [
-        "BaS",
-        "H2S"
+        "Li",
+        "HBr"
       ],
       "products": [
-        "Ba(HS)2"
+        "LiBr",
+        "H2"
       ],
-      "rule": "salt_with_parent_acid",
-      "equation": "BaS + H2S -> Ba(HS)2",
+      "rule": "metal_with_acid",
+      "equation": "2 Li + 2 HBr -> 2 LiBr + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Li2S",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "LiBr"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Li2S + 2 HBr -> H2S + 2 LiBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "LiOH"
+      ],
+      "products": [
+        "LiBr",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HBr + LiOH -> LiBr + H2O",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
+          1,
           1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Fe2S3",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "FeBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Fe2S3 + 6 HBr -> 3 H2S + 2 FeBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Fe(OH)3"
+      ],
+      "products": [
+        "FeBr3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HBr + Fe(OH)3 -> FeBr3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "ZnS",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "ZnBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "ZnS + 2 HBr -> H2S + ZnBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnBr2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HBr + Zn(OH)2 -> ZnBr2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Li",
+        "H2S"
+      ],
+      "products": [
+        "Li2S",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Li + H2S -> Li2S + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Li2S",
+        "H2S"
+      ],
+      "products": [
+        "LiHS"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Li2S + H2S -> 2 LiHS",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
         ]
       },
       "note": "the acid protonates its own salt"
@@ -945,14 +900,80 @@
     {
       "substrates": [
         "H2S",
-        "Al(OH)3"
+        "LiOH"
       ],
       "products": [
-        "Al2S3",
+        "Li2S",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "3 H2S + 2 Al(OH)3 -> Al2S3 + 6 H2O",
+      "equation": "H2S + 2 LiOH -> Li2S + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2S",
+        "LiOH"
+      ],
+      "products": [
+        "LiHS",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H2S + LiOH -> LiHS + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "Fe2S3",
+        "H2S"
+      ],
+      "products": [
+        "Fe(HS)3"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Fe2S3 + 3 H2S -> 2 Fe(HS)3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          2
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Fe(OH)3"
+      ],
+      "products": [
+        "Fe2S3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 H2S + 2 Fe(OH)3 -> Fe2S3 + 6 H2O",
       "coefficients": {
         "substrates": [
           3,
@@ -963,19 +984,19 @@
           6
         ]
       },
-      "note": "Al2S3 is insoluble"
+      "note": "Fe2S3 is insoluble"
     },
     {
       "substrates": [
         "H2S",
-        "Al(OH)3"
+        "Fe(OH)3"
       ],
       "products": [
-        "Al(HS)3",
+        "Fe(HS)3",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "3 H2S + Al(OH)3 -> Al(HS)3 + 3 H2O",
+      "equation": "3 H2S + Fe(OH)3 -> Fe(HS)3 + 3 H2O",
       "coefficients": {
         "substrates": [
           3,
@@ -990,21 +1011,21 @@
     },
     {
       "substrates": [
-        "Al2S3",
+        "ZnS",
         "H2S"
       ],
       "products": [
-        "Al(HS)3"
+        "Zn(HS)2"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "Al2S3 + 3 H2S -> 2 Al(HS)3",
+      "equation": "ZnS + H2S -> Zn(HS)2",
       "coefficients": {
         "substrates": [
           1,
-          3
+          1
         ],
         "products": [
-          2
+          1
         ]
       },
       "note": "the acid protonates its own salt"
@@ -1012,14 +1033,14 @@
     {
       "substrates": [
         "H2S",
-        "Cu(OH)2"
+        "Zn(OH)2"
       ],
       "products": [
-        "CuS",
+        "ZnS",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2S + Cu(OH)2 -> CuS + 2 H2O",
+      "equation": "H2S + Zn(OH)2 -> ZnS + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1030,19 +1051,19 @@
           2
         ]
       },
-      "note": "CuS is insoluble"
+      "note": "ZnS is insoluble"
     },
     {
       "substrates": [
         "H2S",
-        "Cu(OH)2"
+        "Zn(OH)2"
       ],
       "products": [
-        "Cu(HS)2",
+        "Zn(HS)2",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "2 H2S + Cu(OH)2 -> Cu(HS)2 + 2 H2O",
+      "equation": "2 H2S + Zn(OH)2 -> Zn(HS)2 + 2 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -1054,85 +1075,18 @@
         ]
       },
       "note": "an acid salt -- less base than the normal salt needs"
-    },
-    {
-      "substrates": [
-        "CuS",
-        "H2S"
-      ],
-      "products": [
-        "Cu(HS)2"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "CuS + H2S -> Cu(HS)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Al(OH)3",
-        "BaI2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "2 AlI3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaI2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "BaS"
-      ],
-      "products": [
-        "Al2S3",
-        "BaI2"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 AlI3 + 3 BaS -> Al2S3 + 3 BaI2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al2S3 precipitates"
     },
     {
       "substrates": [
         "Br2",
-        "AlI3"
+        "FeI3"
       ],
       "products": [
-        "AlBr3",
+        "FeBr3",
         "I2"
       ],
       "rule": "halogen_displacement",
-      "equation": "3 Br2 + 2 AlI3 -> 2 AlBr3 + 3 I2",
+      "equation": "3 Br2 + 2 FeI3 -> 2 FeBr3 + 3 I2",
       "coefficients": {
         "substrates": [
           3,
@@ -1147,61 +1101,61 @@
     },
     {
       "substrates": [
-        "CuI2",
-        "Ba(OH)2"
+        "FeI3",
+        "Li2S"
       ],
       "products": [
-        "Cu(OH)2",
-        "BaI2"
+        "Fe2S3",
+        "LiI"
       ],
-      "rule": "salt_with_base",
-      "equation": "CuI2 + Ba(OH)2 -> Cu(OH)2 + BaI2",
+      "rule": "double_displacement",
+      "equation": "2 FeI3 + 3 Li2S -> Fe2S3 + 6 LiI",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          2,
+          3
         ],
         "products": [
           1,
-          1
+          6
         ]
       },
-      "note": "Cu(OH)2 precipitates"
+      "note": "Fe2S3 precipitates"
     },
     {
       "substrates": [
-        "CuI2",
-        "BaS"
+        "FeI3",
+        "LiOH"
       ],
       "products": [
-        "CuS",
-        "BaI2"
+        "Fe(OH)3",
+        "LiI"
       ],
-      "rule": "double_displacement",
-      "equation": "CuI2 + BaS -> CuS + BaI2",
+      "rule": "salt_with_base",
+      "equation": "FeI3 + 3 LiOH -> Fe(OH)3 + 3 LiI",
       "coefficients": {
         "substrates": [
           1,
-          1
+          3
         ],
         "products": [
           1,
-          1
+          3
         ]
       },
-      "note": "CuS precipitates"
+      "note": "Fe(OH)3 precipitates"
     },
     {
       "substrates": [
         "Br2",
-        "CuI2"
+        "ZnI2"
       ],
       "products": [
-        "CuBr2",
+        "ZnBr2",
         "I2"
       ],
       "rule": "halogen_displacement",
-      "equation": "Br2 + CuI2 -> CuBr2 + I2",
+      "equation": "Br2 + ZnI2 -> ZnBr2 + I2",
       "coefficients": {
         "substrates": [
           1,
@@ -1216,105 +1170,128 @@
     },
     {
       "substrates": [
-        "Ba(HS)2",
-        "Ba(OH)2"
+        "ZnI2",
+        "Li2S"
       ],
       "products": [
-        "BaS",
-        "H2O"
+        "ZnS",
+        "LiI"
       ],
-      "rule": "acid_salt_with_base",
-      "equation": "Ba(HS)2 + Ba(OH)2 -> 2 BaS + 2 H2O",
+      "rule": "double_displacement",
+      "equation": "ZnI2 + Li2S -> ZnS + 2 LiI",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          2,
+          1,
           2
+        ]
+      },
+      "note": "ZnS precipitates"
+    },
+    {
+      "substrates": [
+        "ZnI2",
+        "LiOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "LiI"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnI2 + 2 LiOH -> Zn(OH)2 + 2 LiI",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "LiHS",
+        "LiOH"
+      ],
+      "products": [
+        "Li2S",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "LiHS + LiOH -> Li2S + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
         ]
       },
       "note": "more base takes off another proton"
     },
     {
       "substrates": [
-        "Ba(HS)2",
-        "HBr"
-      ],
-      "products": [
-        "H2S",
-        "BaBr2"
-      ],
-      "rule": "acid_displacement",
-      "equation": "Ba(HS)2 + 2 HBr -> 2 H2S + BaBr2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          2,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Ba(HS)2",
+        "LiHS",
         "HI"
       ],
       "products": [
         "H2S",
-        "BaI2"
+        "LiI"
       ],
       "rule": "acid_displacement",
-      "equation": "Ba(HS)2 + 2 HI -> 2 H2S + BaI2",
+      "equation": "LiHS + HI -> H2S + LiI",
       "coefficients": {
         "substrates": [
           1,
-          2
+          1
         ],
         "products": [
-          2,
+          1,
           1
         ]
       }
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "Ba(OH)2"
+        "LiHS",
+        "HBr"
       ],
       "products": [
-        "Al(OH)3",
-        "Ba(HS)2"
+        "H2S",
+        "LiBr"
       ],
-      "rule": "salt_with_base",
-      "equation": "2 Al(HS)3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 Ba(HS)2",
+      "rule": "acid_displacement",
+      "equation": "LiHS + HBr -> H2S + LiBr",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          1
         ],
         "products": [
-          2,
-          3
+          1,
+          1
         ]
-      },
-      "note": "Al(OH)3 precipitates"
+      }
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "BaS"
+        "Fe(HS)3",
+        "Li2S"
       ],
       "products": [
-        "Al2S3",
-        "Ba(HS)2"
+        "Fe2S3",
+        "LiHS"
       ],
       "rule": "double_displacement",
-      "equation": "2 Al(HS)3 + 3 BaS -> Al2S3 + 3 Ba(HS)2",
+      "equation": "2 Fe(HS)3 + 3 Li2S -> Fe2S3 + 6 LiHS",
       "coefficients": {
         "substrates": [
           2,
@@ -1322,22 +1299,45 @@
         ],
         "products": [
           1,
-          3
+          6
         ]
       },
-      "note": "Al2S3 precipitates"
+      "note": "Fe2S3 precipitates"
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "Al(OH)3"
+        "Fe(HS)3",
+        "LiOH"
       ],
       "products": [
-        "Al2S3",
+        "Fe(OH)3",
+        "LiHS"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Fe(HS)3 + 3 LiOH -> Fe(OH)3 + 3 LiHS",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Fe(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(HS)3",
+        "Fe(OH)3"
+      ],
+      "products": [
+        "Fe2S3",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Al(HS)3 + Al(OH)3 -> Al2S3 + 3 H2O",
+      "equation": "Fe(HS)3 + Fe(OH)3 -> Fe2S3 + 3 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1352,15 +1352,15 @@
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "HBr"
+        "Fe(HS)3",
+        "HI"
       ],
       "products": [
         "H2S",
-        "AlBr3"
+        "FeI3"
       ],
       "rule": "acid_displacement",
-      "equation": "Al(HS)3 + 3 HBr -> 3 H2S + AlBr3",
+      "equation": "Fe(HS)3 + 3 HI -> 3 H2S + FeI3",
       "coefficients": {
         "substrates": [
           1,
@@ -1374,15 +1374,15 @@
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "HI"
+        "Fe(HS)3",
+        "HBr"
       ],
       "products": [
         "H2S",
-        "AlI3"
+        "FeBr3"
       ],
       "rule": "acid_displacement",
-      "equation": "Al(HS)3 + 3 HI -> 3 H2S + AlI3",
+      "equation": "Fe(HS)3 + 3 HBr -> 3 H2S + FeBr3",
       "coefficients": {
         "substrates": [
           1,
@@ -1396,38 +1396,15 @@
     },
     {
       "substrates": [
-        "Cu(HS)2",
-        "Ba(OH)2"
+        "Zn(HS)2",
+        "Li2S"
       ],
       "products": [
-        "Cu(OH)2",
-        "Ba(HS)2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "Cu(HS)2 + Ba(OH)2 -> Cu(OH)2 + Ba(HS)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Cu(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Cu(HS)2",
-        "BaS"
-      ],
-      "products": [
-        "CuS",
-        "Ba(HS)2"
+        "ZnS",
+        "LiHS"
       ],
       "rule": "double_displacement",
-      "equation": "Cu(HS)2 + BaS -> CuS + Ba(HS)2",
+      "equation": "Zn(HS)2 + Li2S -> ZnS + 2 LiHS",
       "coefficients": {
         "substrates": [
           1,
@@ -1435,22 +1412,45 @@
         ],
         "products": [
           1,
-          1
+          2
         ]
       },
-      "note": "CuS precipitates"
+      "note": "ZnS precipitates"
     },
     {
       "substrates": [
-        "Cu(HS)2",
-        "Cu(OH)2"
+        "Zn(HS)2",
+        "LiOH"
       ],
       "products": [
-        "CuS",
+        "Zn(OH)2",
+        "LiHS"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(HS)2 + 2 LiOH -> Zn(OH)2 + 2 LiHS",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HS)2",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnS",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Cu(HS)2 + Cu(OH)2 -> 2 CuS + 2 H2O",
+      "equation": "Zn(HS)2 + Zn(OH)2 -> 2 ZnS + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1465,15 +1465,15 @@
     },
     {
       "substrates": [
-        "Cu(HS)2",
-        "HBr"
+        "Zn(HS)2",
+        "HI"
       ],
       "products": [
         "H2S",
-        "CuBr2"
+        "ZnI2"
       ],
       "rule": "acid_displacement",
-      "equation": "Cu(HS)2 + 2 HBr -> 2 H2S + CuBr2",
+      "equation": "Zn(HS)2 + 2 HI -> 2 H2S + ZnI2",
       "coefficients": {
         "substrates": [
           1,
@@ -1487,15 +1487,15 @@
     },
     {
       "substrates": [
-        "Cu(HS)2",
-        "HI"
+        "Zn(HS)2",
+        "HBr"
       ],
       "products": [
         "H2S",
-        "CuI2"
+        "ZnBr2"
       ],
       "rule": "acid_displacement",
-      "equation": "Cu(HS)2 + 2 HI -> 2 H2S + CuI2",
+      "equation": "Zn(HS)2 + 2 HBr -> 2 H2S + ZnBr2",
       "coefficients": {
         "substrates": [
           1,
@@ -1511,35 +1511,35 @@
   "answers": {
     "binary_salt_synthesis": {
       "substrates": [
-        "Ba",
+        "Li",
         "Br2"
       ],
       "products": [
-        "BaBr2"
+        "LiBr"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "Ba + Br2 -> BaBr2",
+      "equation": "2 Li + Br2 -> 2 LiBr",
       "coefficients": {
         "substrates": [
-          1,
+          2,
           1
         ],
         "products": [
-          1
+          2
         ]
       }
     },
     "double_displacement": {
       "substrates": [
-        "AlBr3",
-        "BaS"
+        "FeBr3",
+        "Li2S"
       ],
       "products": [
-        "Al2S3",
-        "BaBr2"
+        "Fe2S3",
+        "LiBr"
       ],
       "rule": "double_displacement",
-      "equation": "2 AlBr3 + 3 BaS -> Al2S3 + 3 BaBr2",
+      "equation": "2 FeBr3 + 3 Li2S -> Fe2S3 + 6 LiBr",
       "coefficients": {
         "substrates": [
           2,
@@ -1547,29 +1547,29 @@
         ],
         "products": [
           1,
-          3
+          6
         ]
       },
-      "note": "Al2S3 precipitates"
+      "note": "Fe2S3 precipitates"
     },
     "halogen_displacement": {
       "substrates": [
         "Br2",
-        "BaI2"
+        "LiI"
       ],
       "products": [
-        "BaBr2",
+        "LiBr",
         "I2"
       ],
       "rule": "halogen_displacement",
-      "equation": "Br2 + BaI2 -> BaBr2 + I2",
+      "equation": "Br2 + 2 LiI -> 2 LiBr + I2",
       "coefficients": {
         "substrates": [
           1,
-          1
+          2
         ],
         "products": [
-          1,
+          2,
           1
         ]
       },
@@ -1578,62 +1578,62 @@
     "halogen_disproportionation": {
       "substrates": [
         "Br2",
-        "Ba(OH)2"
+        "LiOH"
       ],
       "products": [
-        "Ba(BrO3)2",
-        "BaBr2",
+        "LiBrO3",
+        "LiBr",
         "H2O"
       ],
       "rule": "halogen_disproportionation",
-      "equation": "6 Br2 + 6 Ba(OH)2 -> Ba(BrO3)2 + 5 BaBr2 + 6 H2O",
+      "equation": "3 Br2 + 6 LiOH -> LiBrO3 + 5 LiBr + 3 H2O",
       "coefficients": {
         "substrates": [
-          6,
+          3,
           6
         ],
         "products": [
           1,
           5,
-          6
+          3
         ]
       },
       "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
     },
     "salt_with_base": {
       "substrates": [
-        "AlBr3",
-        "Ba(OH)2"
+        "FeBr3",
+        "LiOH"
       ],
       "products": [
-        "Al(OH)3",
-        "BaBr2"
+        "Fe(OH)3",
+        "LiBr"
       ],
       "rule": "salt_with_base",
-      "equation": "2 AlBr3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaBr2",
+      "equation": "FeBr3 + 3 LiOH -> Fe(OH)3 + 3 LiBr",
       "coefficients": {
         "substrates": [
-          2,
+          1,
           3
         ],
         "products": [
-          2,
+          1,
           3
         ]
       },
-      "note": "Al(OH)3 precipitates"
+      "note": "Fe(OH)3 precipitates"
     },
     "acid_displacement": {
       "substrates": [
-        "BaS",
+        "Li2S",
         "HBr"
       ],
       "products": [
         "H2S",
-        "BaBr2"
+        "LiBr"
       ],
       "rule": "acid_displacement",
-      "equation": "BaS + 2 HBr -> H2S + BaBr2",
+      "equation": "Li2S + 2 HBr -> H2S + 2 LiBr",
       "coefficients": {
         "substrates": [
           1,
@@ -1641,28 +1641,28 @@
         ],
         "products": [
           1,
-          1
+          2
         ]
       }
     },
     "metal_with_acid": {
       "substrates": [
-        "Ba",
+        "Li",
         "HBr"
       ],
       "products": [
-        "BaBr2",
+        "LiBr",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "Ba + 2 HBr -> BaBr2 + H2",
+      "equation": "2 Li + 2 HBr -> 2 LiBr + H2",
       "coefficients": {
         "substrates": [
-          1,
+          2,
           2
         ],
         "products": [
-          1,
+          2,
           1
         ]
       }
@@ -1670,22 +1670,22 @@
     "neutralisation": {
       "substrates": [
         "HBr",
-        "Ba(OH)2"
+        "LiOH"
       ],
       "products": [
-        "BaBr2",
+        "LiBr",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "2 HBr + Ba(OH)2 -> BaBr2 + 2 H2O",
+      "equation": "HBr + LiOH -> LiBr + H2O",
       "coefficients": {
         "substrates": [
-          2,
+          1,
           1
         ],
         "products": [
           1,
-          2
+          1
         ]
       }
     }
@@ -1693,290 +1693,388 @@
   "misses": [
     {
       "substrates": [
-        "Al(HS)3",
-        "Ba"
+        "Fe(HS)3",
+        "Li"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "BaI2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HS)3",
-        "CuBr2"
+        "Fe(HS)3",
+        "LiBrO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Al(HS)3",
-        "CuI2"
+        "Fe(HS)3",
+        "LiI"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AlBr3",
-        "Ba"
+        "Fe(HS)3",
+        "LiIO3"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "Fe(IO3)3 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "AlBr3",
-        "Ba(HS)2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "BaI2"
+        "Fe(HS)3",
+        "ZnBr2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AlBr3",
-        "Cu(HS)2"
+        "Fe(HS)3",
+        "ZnI2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AlBr3",
-        "CuI2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
+        "FeBr3",
         "H2S"
       ],
       "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "AlBr3",
+        "FeBr3",
         "HI"
       ],
       "note": "HI is no stronger than HBr, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "AlBr3",
+        "FeBr3",
         "I2"
       ],
       "note": "I2 is less reactive than Br2, so it cannot push it out of a halide"
     },
     {
       "substrates": [
-        "AlI3",
-        "Ba"
+        "FeBr3",
+        "Li"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "AlI3",
-        "Ba(HS)2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "Cu(HS)2"
+        "FeBr3",
+        "LiBrO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AlI3",
-        "CuBr2"
+        "FeBr3",
+        "LiHS"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AlI3",
+        "FeBr3",
+        "LiI"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "FeBr3",
+        "LiIO3"
+      ],
+      "note": "Fe(IO3)3 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "FeBr3",
+        "Zn(HS)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "FeBr3",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "FeI3",
         "H2S"
       ],
       "note": "H2S is no stronger than HI, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "AlI3",
+        "FeI3",
         "HBr"
       ],
       "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba",
-        "Ba(HS)2"
+        "FeI3",
+        "Li"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
     },
     {
       "substrates": [
-        "Ba",
-        "BaI2"
+        "FeI3",
+        "LiBrO3"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba",
-        "BaS"
+        "FeI3",
+        "LiHS"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba",
-        "Cu(HS)2"
+        "FeI3",
+        "LiIO3"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "Fe(IO3)3 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "Ba",
-        "CuBr2"
+        "FeI3",
+        "Zn(HS)2"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba",
-        "CuI2"
+        "FeI3",
+        "ZnBr2"
       ],
-      "note": "Ba attacks water on contact, so in solution it never reaches the salt"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(BrO3)2",
-        "H2S"
+        "H2S",
+        "LiBrO3"
       ],
       "note": "H2S is no stronger than HBrO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba(BrO3)2",
-        "HBr"
+        "H2S",
+        "LiI"
       ],
-      "note": "HBr is no stronger than HBrO3, so it cannot drive it out of its own salt"
+      "note": "H2S is no stronger than HI, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba(BrO3)2",
-        "HI"
-      ],
-      "note": "HI is no stronger than HBrO3, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Ba(HS)2",
-        "CuBr2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(HS)2",
-        "CuI2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ba(IO3)2",
-        "H2S"
+        "H2S",
+        "LiIO3"
       ],
       "note": "H2S is no stronger than HIO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba(IO3)2",
-        "HBr"
-      ],
-      "note": "HBr is no stronger than HIO3, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Ba(IO3)2",
-        "HI"
-      ],
-      "note": "HI is no stronger than HIO3, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "BaI2",
-        "Cu(HS)2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "BaI2",
-        "CuBr2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "BaI2",
-        "H2S"
-      ],
-      "note": "H2S is no stronger than HI, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "BaI2",
-        "HBr"
-      ],
-      "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "CuBr2",
-        "H2S"
+        "H2S",
+        "ZnBr2"
       ],
       "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "CuBr2",
-        "HI"
-      ],
-      "note": "HI is no stronger than HBr, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "CuBr2",
-        "I2"
-      ],
-      "note": "I2 is less reactive than Br2, so it cannot push it out of a halide"
-    },
-    {
-      "substrates": [
-        "CuI2",
-        "H2S"
+        "H2S",
+        "ZnI2"
       ],
       "note": "H2S is no stronger than HI, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "CuI2",
-        "HBr"
+        "HBr",
+        "LiBrO3"
+      ],
+      "note": "HBr is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "LiI"
       ],
       "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "LiIO3"
+      ],
+      "note": "HBr is no stronger than HIO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "ZnI2"
+      ],
+      "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "LiBrO3"
+      ],
+      "note": "HI is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "LiIO3"
+      ],
+      "note": "HI is no stronger than HIO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "ZnBr2"
+      ],
+      "note": "HI is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "I2",
+        "ZnBr2"
+      ],
+      "note": "I2 is less reactive than Br2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Li",
+        "Li2S"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "LiBrO3"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "LiHS"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "LiI"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "LiIO3"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "Zn(HS)2"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "ZnBr2"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Li",
+        "ZnI2"
+      ],
+      "note": "Li attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "LiBrO3",
+        "Zn(HS)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiBrO3",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiBrO3",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiHS",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiHS",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiI",
+        "Zn(HS)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiI",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "LiIO3",
+        "Zn(HS)2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "LiIO3",
+        "ZnBr2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "LiIO3",
+        "ZnI2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     }
   ]
 }
