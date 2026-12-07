@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "target": "NaClO",
-  "name": "sodium hypochlorite",
+  "target": "KClO",
+  "name": "potassium hypochlorite",
   "grade": "hard",
   "want": 5,
   "ways": 5,
@@ -13,9 +13,9 @@
     "Cl2",
     "Fe",
     "H2O",
-    "Na2O",
-    "NaOH",
-    "SO3"
+    "K2O",
+    "KOH",
+    "P2O5"
   ],
   "species": {
     "Ag": {
@@ -24,14 +24,24 @@
       "state": "s",
       "common": true
     },
-    "Ag2SO4": {
-      "name": "silver sulfate",
+    "Ag2HPO4": {
+      "name": "silver hydrogenphosphate",
       "class": "salt",
       "state": "s",
       "common": true,
       "ions": {
         "Ag": 1,
-        "SO4": -2
+        "HPO4": -2
+      }
+    },
+    "Ag3PO4": {
+      "name": "silver phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ag": 1,
+        "PO4": -3
       }
     },
     "AgCl": {
@@ -84,14 +94,14 @@
         "H": -1
       }
     },
-    "AgHSO4": {
-      "name": "silver hydrogensulfate",
+    "AgH2PO4": {
+      "name": "silver dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Ag": 1,
-        "HSO4": -1
+        "H2PO4": -1
       }
     },
     "Ba(ClO)2": {
@@ -114,14 +124,14 @@
         "ClO3": -1
       }
     },
-    "Ba(HSO4)2": {
-      "name": "barium hydrogensulfate",
+    "Ba(H2PO4)2": {
+      "name": "barium dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Ba": 2,
-        "HSO4": -1
+        "H2PO4": -1
       }
     },
     "Ba(OH)2": {
@@ -132,6 +142,16 @@
       "ions": {
         "Ba": 2,
         "OH": -1
+      }
+    },
+    "Ba3(PO4)2": {
+      "name": "barium phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "PO4": -3
       }
     },
     "BaCl2": {
@@ -154,14 +174,14 @@
         "F": -1
       }
     },
-    "BaSO4": {
-      "name": "barium sulfate",
+    "BaHPO4": {
+      "name": "barium hydrogenphosphate",
       "class": "salt",
       "state": "s",
       "common": true,
       "ions": {
         "Ba": 2,
-        "SO4": -2
+        "HPO4": -2
       }
     },
     "Ca(ClO)2": {
@@ -184,14 +204,14 @@
         "ClO3": -1
       }
     },
-    "Ca(HSO4)2": {
-      "name": "calcium hydrogensulfate",
+    "Ca(H2PO4)2": {
+      "name": "calcium dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Ca": 2,
-        "HSO4": -1
+        "H2PO4": -1
       }
     },
     "Ca(OH)2": {
@@ -202,6 +222,16 @@
       "ions": {
         "Ca": 2,
         "OH": -1
+      }
+    },
+    "Ca3(PO4)2": {
+      "name": "calcium phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "PO4": -3
       }
     },
     "CaCl2": {
@@ -224,14 +254,14 @@
         "F": -1
       }
     },
-    "CaSO4": {
-      "name": "calcium sulfate",
+    "CaHPO4": {
+      "name": "calcium hydrogenphosphate",
       "class": "salt",
       "state": "s",
       "common": true,
       "ions": {
         "Ca": 2,
-        "SO4": -2
+        "HPO4": -2
       }
     },
     "Cl2": {
@@ -286,24 +316,24 @@
         "ClO3": -1
       }
     },
-    "Fe(HSO4)2": {
-      "name": "iron(II) hydrogensulfate",
+    "Fe(H2PO4)2": {
+      "name": "iron(II) dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Fe": 2,
-        "HSO4": -1
+        "H2PO4": -1
       }
     },
-    "Fe(HSO4)3": {
-      "name": "iron(III) hydrogensulfate",
+    "Fe(H2PO4)3": {
+      "name": "iron(III) dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Fe": 3,
-        "HSO4": -1
+        "H2PO4": -1
       }
     },
     "Fe(OH)2": {
@@ -326,14 +356,24 @@
         "OH": -1
       }
     },
-    "Fe2(SO4)3": {
-      "name": "iron(III) sulfate",
+    "Fe2(HPO4)3": {
+      "name": "iron(III) hydrogenphosphate",
       "class": "salt",
-      "state": "aq",
+      "state": "s",
       "common": true,
       "ions": {
         "Fe": 3,
-        "SO4": -2
+        "HPO4": -2
+      }
+    },
+    "Fe3(PO4)2": {
+      "name": "iron(II) phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Fe": 2,
+        "PO4": -3
       }
     },
     "FeCl2": {
@@ -386,14 +426,24 @@
         "H": -1
       }
     },
-    "FeSO4": {
-      "name": "iron(II) sulfate",
+    "FeHPO4": {
+      "name": "iron(II) hydrogenphosphate",
       "class": "salt",
-      "state": "aq",
+      "state": "s",
       "common": true,
       "ions": {
         "Fe": 2,
-        "SO4": -2
+        "HPO4": -2
+      }
+    },
+    "FePO4": {
+      "name": "iron(III) phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Fe": 3,
+        "PO4": -3
       }
     },
     "H2": {
@@ -408,14 +458,14 @@
       "state": "l",
       "common": true
     },
-    "H2SO4": {
-      "name": "sulfuric acid",
+    "H3PO4": {
+      "name": "phosphoric acid",
       "class": "acid",
       "state": "aq",
       "common": true,
       "ions": {
         "H": 1,
-        "SO4": -2
+        "PO4": -3
       }
     },
     "HCl": {
@@ -448,86 +498,96 @@
         "F": -1
       }
     },
-    "Na2O": {
-      "name": "sodium oxide",
+    "K2HPO4": {
+      "name": "potassium hydrogenphosphate",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "K": 1,
+        "HPO4": -2
+      }
+    },
+    "K2O": {
+      "name": "potassium oxide",
       "class": "basic oxide",
       "state": "s",
       "common": true
     },
-    "Na2SO4": {
-      "name": "sodium sulfate",
+    "K3PO4": {
+      "name": "potassium phosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
-        "SO4": -2
+        "K": 1,
+        "PO4": -3
       }
     },
-    "NaCl": {
-      "name": "sodium chloride",
+    "KCl": {
+      "name": "potassium chloride",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
+        "K": 1,
         "Cl": -1
       }
     },
-    "NaClO": {
-      "name": "sodium hypochlorite",
+    "KClO": {
+      "name": "potassium hypochlorite",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
+        "K": 1,
         "ClO": -1
       }
     },
-    "NaClO3": {
-      "name": "sodium chlorate",
+    "KClO3": {
+      "name": "potassium chlorate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
+        "K": 1,
         "ClO3": -1
       }
     },
-    "NaF": {
-      "name": "sodium fluoride",
+    "KF": {
+      "name": "potassium fluoride",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
+        "K": 1,
         "F": -1
       }
     },
-    "NaHSO4": {
-      "name": "sodium hydrogensulfate",
+    "KH2PO4": {
+      "name": "potassium dihydrogenphosphate",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
-        "HSO4": -1
+        "K": 1,
+        "H2PO4": -1
       }
     },
-    "NaOH": {
-      "name": "sodium hydroxide",
+    "KOH": {
+      "name": "potassium hydroxide",
       "class": "base",
       "state": "aq",
       "common": true,
       "ions": {
-        "Na": 1,
+        "K": 1,
         "OH": -1
       }
     },
-    "SO3": {
-      "name": "sulfur trioxide",
+    "P2O5": {
+      "name": "diphosphorus pentoxide",
       "class": "acidic oxide",
-      "state": "l",
+      "state": "s",
       "common": true
     }
   },
@@ -608,25 +668,25 @@
     {
       "substrates": [
         "Ba(OH)2",
-        "SO3"
+        "P2O5"
       ],
       "products": [
-        "BaSO4",
+        "Ba3(PO4)2",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "Ba(OH)2 + SO3 -> BaSO4 + H2O",
+      "equation": "3 Ba(OH)2 + P2O5 -> Ba3(PO4)2 + 3 H2O",
       "coefficients": {
         "substrates": [
-          1,
+          3,
           1
         ],
         "products": [
           1,
-          1
+          3
         ]
       },
-      "note": "BaSO4 is insoluble"
+      "note": "Ba3(PO4)2 is insoluble"
     },
     {
       "substrates": [
@@ -681,24 +741,25 @@
     {
       "substrates": [
         "Ca(OH)2",
-        "SO3"
+        "P2O5"
       ],
       "products": [
-        "CaSO4",
+        "Ca3(PO4)2",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "Ca(OH)2 + SO3 -> CaSO4 + H2O",
+      "equation": "3 Ca(OH)2 + P2O5 -> Ca3(PO4)2 + 3 H2O",
       "coefficients": {
         "substrates": [
-          1,
+          3,
           1
         ],
         "products": [
           1,
-          1
+          3
         ]
-      }
+      },
+      "note": "Ca3(PO4)2 is insoluble"
     },
     {
       "substrates": [
@@ -724,15 +785,15 @@
     {
       "substrates": [
         "Cl2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaClO",
-        "NaCl",
+        "KClO",
+        "KCl",
         "H2O"
       ],
       "rule": "halogen_disproportionation",
-      "equation": "Cl2 + 2 NaOH -> NaClO + NaCl + H2O",
+      "equation": "Cl2 + 2 KOH -> KClO + KCl + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -749,15 +810,15 @@
     {
       "substrates": [
         "Cl2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaClO3",
-        "NaCl",
+        "KClO3",
+        "KCl",
         "H2O"
       ],
       "rule": "halogen_disproportionation",
-      "equation": "3 Cl2 + 6 NaOH -> NaClO3 + 5 NaCl + 3 H2O",
+      "equation": "3 Cl2 + 6 KOH -> KClO3 + 5 KCl + 3 H2O",
       "coefficients": {
         "substrates": [
           3,
@@ -773,14 +834,14 @@
     },
     {
       "substrates": [
-        "Na2O",
+        "K2O",
         "H2O"
       ],
       "products": [
-        "NaOH"
+        "KOH"
       ],
       "rule": "basic_oxide_hydration",
-      "equation": "Na2O + H2O -> 2 NaOH",
+      "equation": "K2O + H2O -> 2 KOH",
       "coefficients": {
         "substrates": [
           1,
@@ -793,63 +854,63 @@
     },
     {
       "substrates": [
-        "SO3",
+        "P2O5",
         "H2O"
       ],
       "products": [
-        "H2SO4"
+        "H3PO4"
       ],
       "rule": "anhydride_hydration",
-      "equation": "SO3 + H2O -> H2SO4",
+      "equation": "P2O5 + 3 H2O -> 2 H3PO4",
       "coefficients": {
         "substrates": [
           1,
-          1
+          3
         ],
         "products": [
-          1
+          2
         ]
       }
     },
     {
       "substrates": [
-        "Na2O",
-        "SO3"
+        "K2O",
+        "P2O5"
       ],
       "products": [
-        "Na2SO4"
+        "K3PO4"
       ],
       "rule": "oxide_with_oxide",
-      "equation": "Na2O + SO3 -> Na2SO4",
+      "equation": "3 K2O + P2O5 -> 2 K3PO4",
       "coefficients": {
         "substrates": [
-          1,
+          3,
           1
         ],
         "products": [
-          1
+          2
         ]
       }
     },
     {
       "substrates": [
-        "NaOH",
-        "SO3"
+        "KOH",
+        "P2O5"
       ],
       "products": [
-        "Na2SO4",
+        "K3PO4",
         "H2O"
       ],
       "rule": "base_with_acidic_oxide",
-      "equation": "2 NaOH + SO3 -> Na2SO4 + H2O",
+      "equation": "6 KOH + P2O5 -> 2 K3PO4 + 3 H2O",
       "coefficients": {
         "substrates": [
-          2,
+          6,
           1
         ],
         "products": [
-          1,
-          1
+          2,
+          3
         ]
       }
     },
@@ -879,14 +940,14 @@
     {
       "substrates": [
         "FeF2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaF"
+        "KF"
       ],
       "rule": "salt_with_base",
-      "equation": "FeF2 + 2 NaOH -> Fe(OH)2 + 2 NaF",
+      "equation": "FeF2 + 2 KOH -> Fe(OH)2 + 2 KF",
       "coefficients": {
         "substrates": [
           1,
@@ -971,24 +1032,47 @@
     {
       "substrates": [
         "FeF2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "FeSO4"
+        "Fe3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "FeF2 + H2SO4 -> 2 HF + FeSO4",
+      "equation": "3 FeF2 + 2 H3PO4 -> 6 HF + Fe3(PO4)2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
-          2,
+          6,
           1
         ]
       }
+    },
+    {
+      "substrates": [
+        "FeF2",
+        "K3PO4"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 FeF2 + 2 K3PO4 -> Fe3(PO4)2 + 6 KF",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 precipitates"
     },
     {
       "substrates": [
@@ -1013,21 +1097,21 @@
     {
       "substrates": [
         "Ba(ClO)2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HClO",
-        "BaSO4"
+        "Ba3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "Ba(ClO)2 + H2SO4 -> 2 HClO + BaSO4",
+      "equation": "3 Ba(ClO)2 + 2 H3PO4 -> 6 HClO + Ba3(PO4)2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
-          2,
+          6,
           1
         ]
       }
@@ -1035,25 +1119,25 @@
     {
       "substrates": [
         "Ba(ClO)2",
-        "Na2SO4"
+        "K3PO4"
       ],
       "products": [
-        "BaSO4",
-        "NaClO"
+        "Ba3(PO4)2",
+        "KClO"
       ],
       "rule": "double_displacement",
-      "equation": "Ba(ClO)2 + Na2SO4 -> BaSO4 + 2 NaClO",
+      "equation": "3 Ba(ClO)2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KClO",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
           1,
-          2
+          6
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "Ba3(PO4)2 precipitates"
     },
     {
       "substrates": [
@@ -1081,66 +1165,87 @@
     {
       "substrates": [
         "BaCl2",
-        "Na2SO4"
+        "K3PO4"
       ],
       "products": [
-        "BaSO4",
-        "NaCl"
+        "Ba3(PO4)2",
+        "KCl"
       ],
       "rule": "double_displacement",
-      "equation": "BaCl2 + Na2SO4 -> BaSO4 + 2 NaCl",
+      "equation": "3 BaCl2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KCl",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
           1,
-          2
+          6
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "Ba3(PO4)2 precipitates"
     },
     {
       "substrates": [
         "Ba(ClO3)2",
-        "Na2SO4"
+        "K3PO4"
       ],
       "products": [
-        "BaSO4",
-        "NaClO3"
+        "Ba3(PO4)2",
+        "KClO3"
       ],
       "rule": "double_displacement",
-      "equation": "Ba(ClO3)2 + Na2SO4 -> BaSO4 + 2 NaClO3",
+      "equation": "3 Ba(ClO3)2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KClO3",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
           1,
-          2
+          6
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "Ba3(PO4)2 precipitates"
     },
     {
       "substrates": [
-        "BaSO4",
-        "H2SO4"
+        "Ba3(PO4)2",
+        "H3PO4"
       ],
       "products": [
-        "Ba(HSO4)2"
+        "BaHPO4"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "BaSO4 + H2SO4 -> Ba(HSO4)2",
+      "equation": "Ba3(PO4)2 + H3PO4 -> 3 BaHPO4",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          1
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Ba3(PO4)2",
+        "H3PO4"
+      ],
+      "products": [
+        "Ba(H2PO4)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Ba3(PO4)2 + 4 H3PO4 -> 3 Ba(H2PO4)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          4
+        ],
+        "products": [
+          3
         ]
       },
       "note": "the acid protonates its own salt"
@@ -1171,24 +1276,47 @@
     {
       "substrates": [
         "Ca(ClO)2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HClO",
-        "CaSO4"
+        "Ca3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "Ca(ClO)2 + H2SO4 -> 2 HClO + CaSO4",
+      "equation": "3 Ca(ClO)2 + 2 H3PO4 -> 6 HClO + Ca3(PO4)2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
-          2,
+          6,
           1
         ]
       }
+    },
+    {
+      "substrates": [
+        "Ca(ClO)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Ca3(PO4)2",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Ca(ClO)2 + 2 K3PO4 -> Ca3(PO4)2 + 6 KClO",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ca3(PO4)2 precipitates"
     },
     {
       "substrates": [
@@ -1215,6 +1343,29 @@
     },
     {
       "substrates": [
+        "CaCl2",
+        "K3PO4"
+      ],
+      "products": [
+        "Ca3(PO4)2",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 CaCl2 + 2 K3PO4 -> Ca3(PO4)2 + 6 KCl",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ca3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
         "Ca(ClO3)2",
         "AgF"
       ],
@@ -1238,21 +1389,65 @@
     },
     {
       "substrates": [
-        "CaSO4",
-        "H2SO4"
+        "Ca(ClO3)2",
+        "K3PO4"
       ],
       "products": [
-        "Ca(HSO4)2"
+        "Ca3(PO4)2",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Ca(ClO3)2 + 2 K3PO4 -> Ca3(PO4)2 + 6 KClO3",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ca3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Ca3(PO4)2",
+        "H3PO4"
+      ],
+      "products": [
+        "CaHPO4"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "CaSO4 + H2SO4 -> Ca(HSO4)2",
+      "equation": "Ca3(PO4)2 + H3PO4 -> 3 CaHPO4",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          1
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Ca3(PO4)2",
+        "H3PO4"
+      ],
+      "products": [
+        "Ca(H2PO4)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Ca3(PO4)2 + 4 H3PO4 -> 3 Ca(H2PO4)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          4
+        ],
+        "products": [
+          3
         ]
       },
       "note": "the acid protonates its own salt"
@@ -1306,14 +1501,14 @@
     {
       "substrates": [
         "FeCl3",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)3",
-        "NaCl"
+        "KCl"
       ],
       "rule": "salt_with_base",
-      "equation": "FeCl3 + 3 NaOH -> Fe(OH)3 + 3 NaCl",
+      "equation": "FeCl3 + 3 KOH -> Fe(OH)3 + 3 KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -1328,37 +1523,60 @@
     },
     {
       "substrates": [
-        "NaClO",
-        "H2SO4"
+        "FeCl3",
+        "K3PO4"
       ],
       "products": [
-        "HClO",
-        "Na2SO4"
+        "FePO4",
+        "KCl"
       ],
-      "rule": "acid_displacement",
-      "equation": "2 NaClO + H2SO4 -> 2 HClO + Na2SO4",
+      "rule": "double_displacement",
+      "equation": "FeCl3 + K3PO4 -> FePO4 + 3 KCl",
       "coefficients": {
         "substrates": [
-          2,
+          1,
           1
         ],
         "products": [
-          2,
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 precipitates"
+    },
+    {
+      "substrates": [
+        "KClO",
+        "H3PO4"
+      ],
+      "products": [
+        "HClO",
+        "K3PO4"
+      ],
+      "rule": "acid_displacement",
+      "equation": "3 KClO + H3PO4 -> 3 HClO + K3PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          3,
           1
         ]
       }
     },
     {
       "substrates": [
-        "NaCl",
+        "KCl",
         "AgF"
       ],
       "products": [
         "AgCl",
-        "NaF"
+        "KF"
       ],
       "rule": "double_displacement",
-      "equation": "NaCl + AgF -> AgCl + NaF",
+      "equation": "KCl + AgF -> AgCl + KF",
       "coefficients": {
         "substrates": [
           1,
@@ -1374,36 +1592,59 @@
     {
       "substrates": [
         "AgF",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "Ag2SO4"
+        "Ag3PO4"
       ],
       "rule": "acid_displacement",
-      "equation": "2 AgF + H2SO4 -> 2 HF + Ag2SO4",
+      "equation": "3 AgF + H3PO4 -> 3 HF + Ag3PO4",
       "coefficients": {
         "substrates": [
-          2,
+          3,
           1
         ],
         "products": [
-          2,
+          3,
           1
         ]
       }
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Ba(OH)2"
       ],
       "products": [
-        "BaSO4",
+        "Ba3(PO4)2",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2SO4 + Ba(OH)2 -> BaSO4 + 2 H2O",
+      "equation": "2 H3PO4 + 3 Ba(OH)2 -> Ba3(PO4)2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ba3(PO4)2 is insoluble"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaHPO4",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H3PO4 + Ba(OH)2 -> BaHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1414,19 +1655,19 @@
           2
         ]
       },
-      "note": "BaSO4 is insoluble"
+      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Ba(OH)2"
       ],
       "products": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "2 H2SO4 + Ba(OH)2 -> Ba(HSO4)2 + 2 H2O",
+      "equation": "2 H3PO4 + Ba(OH)2 -> Ba(H2PO4)2 + 2 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -1441,15 +1682,38 @@
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Ca(OH)2"
       ],
       "products": [
-        "CaSO4",
+        "Ca3(PO4)2",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2SO4 + Ca(OH)2 -> CaSO4 + 2 H2O",
+      "equation": "2 H3PO4 + 3 Ca(OH)2 -> Ca3(PO4)2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ca3(PO4)2 is insoluble"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Ca(OH)2"
+      ],
+      "products": [
+        "CaHPO4",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H3PO4 + Ca(OH)2 -> CaHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1459,19 +1723,20 @@
           1,
           2
         ]
-      }
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Ca(OH)2"
       ],
       "products": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "2 H2SO4 + Ca(OH)2 -> Ca(HSO4)2 + 2 H2O",
+      "equation": "2 H3PO4 + Ca(OH)2 -> Ca(H2PO4)2 + 2 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -1487,58 +1752,81 @@
     {
       "substrates": [
         "Fe",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
-        "FeSO4",
+        "Fe3(PO4)2",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "Fe + H2SO4 -> FeSO4 + H2",
+      "equation": "3 Fe + 2 H3PO4 -> Fe3(PO4)2 + 3 H2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
           1,
-          1
+          3
         ]
-      }
+      },
+      "note": "Fe3(PO4)2 is insoluble"
     },
     {
       "substrates": [
-        "H2SO4",
-        "Na2O"
+        "H3PO4",
+        "K2O"
       ],
       "products": [
-        "Na2SO4",
+        "K3PO4",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "H2SO4 + Na2O -> Na2SO4 + H2O",
+      "equation": "2 H3PO4 + 3 K2O -> 2 K3PO4 + 3 H2O",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          2,
+          3
         ],
         "products": [
-          1,
-          1
+          2,
+          3
         ]
       }
     },
     {
       "substrates": [
-        "H2SO4",
-        "NaOH"
+        "H3PO4",
+        "KOH"
       ],
       "products": [
-        "Na2SO4",
+        "K3PO4",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O",
+      "equation": "H3PO4 + 3 KOH -> K3PO4 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "KOH"
+      ],
+      "products": [
+        "K2HPO4",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H3PO4 + 2 KOH -> K2HPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1548,19 +1836,20 @@
           1,
           2
         ]
-      }
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
-        "H2SO4",
-        "NaOH"
+        "H3PO4",
+        "KOH"
       ],
       "products": [
-        "NaHSO4",
+        "KH2PO4",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "H2SO4 + NaOH -> NaHSO4 + H2O",
+      "equation": "H3PO4 + KOH -> KH2PO4 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1575,36 +1864,103 @@
     },
     {
       "substrates": [
-        "Na2SO4",
-        "H2SO4"
+        "K3PO4",
+        "H3PO4"
       ],
       "products": [
-        "NaHSO4"
+        "K2HPO4"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "Na2SO4 + H2SO4 -> 2 NaHSO4",
+      "equation": "2 K3PO4 + H3PO4 -> 3 K2HPO4",
       "coefficients": {
         "substrates": [
-          1,
+          2,
           1
         ],
         "products": [
-          2
+          3
         ]
       },
       "note": "the acid protonates its own salt"
     },
     {
       "substrates": [
-        "H2SO4",
+        "K3PO4",
+        "H3PO4"
+      ],
+      "products": [
+        "KH2PO4"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "K3PO4 + 2 H3PO4 -> 3 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "K3PO4",
+        "AgF"
+      ],
+      "products": [
+        "Ag3PO4",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "K3PO4 + 3 AgF -> Ag3PO4 + 3 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Ag3PO4 precipitates"
+    },
+    {
+      "substrates": [
+        "H3PO4",
         "Fe(OH)2"
       ],
       "products": [
-        "FeSO4",
+        "Fe3(PO4)2",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "H2SO4 + Fe(OH)2 -> FeSO4 + 2 H2O",
+      "equation": "2 H3PO4 + 3 Fe(OH)2 -> Fe3(PO4)2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 is insoluble"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Fe(OH)2"
+      ],
+      "products": [
+        "FeHPO4",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H3PO4 + Fe(OH)2 -> FeHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1614,19 +1970,20 @@
           1,
           2
         ]
-      }
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Fe(OH)2"
       ],
       "products": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "2 H2SO4 + Fe(OH)2 -> Fe(HSO4)2 + 2 H2O",
+      "equation": "2 H3PO4 + Fe(OH)2 -> Fe(H2PO4)2 + 2 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -1686,36 +2043,36 @@
     {
       "substrates": [
         "BaF2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "BaSO4"
+        "Ba3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "BaF2 + H2SO4 -> 2 HF + BaSO4",
+      "equation": "3 BaF2 + 2 H3PO4 -> 6 HF + Ba3(PO4)2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
-          2,
+          6,
           1
         ]
       }
     },
     {
       "substrates": [
-        "NaF",
+        "KF",
         "Ca(ClO)2"
       ],
       "products": [
         "CaF2",
-        "NaClO"
+        "KClO"
       ],
       "rule": "double_displacement",
-      "equation": "2 NaF + Ca(ClO)2 -> CaF2 + 2 NaClO",
+      "equation": "2 KF + Ca(ClO)2 -> CaF2 + 2 KClO",
       "coefficients": {
         "substrates": [
           2,
@@ -1730,15 +2087,15 @@
     },
     {
       "substrates": [
-        "NaF",
+        "KF",
         "CaCl2"
       ],
       "products": [
         "CaF2",
-        "NaCl"
+        "KCl"
       ],
       "rule": "double_displacement",
-      "equation": "2 NaF + CaCl2 -> CaF2 + 2 NaCl",
+      "equation": "2 KF + CaCl2 -> CaF2 + 2 KCl",
       "coefficients": {
         "substrates": [
           2,
@@ -1753,15 +2110,15 @@
     },
     {
       "substrates": [
-        "NaF",
+        "KF",
         "Ca(ClO3)2"
       ],
       "products": [
         "CaF2",
-        "NaClO3"
+        "KClO3"
       ],
       "rule": "double_displacement",
-      "equation": "2 NaF + Ca(ClO3)2 -> CaF2 + 2 NaClO3",
+      "equation": "2 KF + Ca(ClO3)2 -> CaF2 + 2 KClO3",
       "coefficients": {
         "substrates": [
           2,
@@ -1776,37 +2133,37 @@
     },
     {
       "substrates": [
-        "NaF",
-        "H2SO4"
+        "KF",
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "Na2SO4"
+        "K3PO4"
       ],
       "rule": "acid_displacement",
-      "equation": "2 NaF + H2SO4 -> 2 HF + Na2SO4",
+      "equation": "3 KF + H3PO4 -> 3 HF + K3PO4",
       "coefficients": {
         "substrates": [
-          2,
+          3,
           1
         ],
         "products": [
-          2,
+          3,
           1
         ]
       }
     },
     {
       "substrates": [
-        "NaF",
-        "Ca(HSO4)2"
+        "KF",
+        "Ca(H2PO4)2"
       ],
       "products": [
         "CaF2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "rule": "double_displacement",
-      "equation": "2 NaF + Ca(HSO4)2 -> CaF2 + 2 NaHSO4",
+      "equation": "2 KF + Ca(H2PO4)2 -> CaF2 + 2 KH2PO4",
       "coefficients": {
         "substrates": [
           2,
@@ -1822,21 +2179,21 @@
     {
       "substrates": [
         "CaF2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "CaSO4"
+        "Ca3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "CaF2 + H2SO4 -> 2 HF + CaSO4",
+      "equation": "3 CaF2 + 2 H3PO4 -> 6 HF + Ca3(PO4)2",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
-          2,
+          6,
           1
         ]
       }
@@ -1867,14 +2224,14 @@
     {
       "substrates": [
         "Fe(ClO)2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaClO"
+        "KClO"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(ClO)2 + 2 NaOH -> Fe(OH)2 + 2 NaClO",
+      "equation": "Fe(ClO)2 + 2 KOH -> Fe(OH)2 + 2 KClO",
       "coefficients": {
         "substrates": [
           1,
@@ -1890,24 +2247,70 @@
     {
       "substrates": [
         "Fe(ClO)2",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HClO",
-        "FeSO4"
+        "Fe3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "Fe(ClO)2 + H2SO4 -> 2 HClO + FeSO4",
+      "equation": "3 Fe(ClO)2 + 2 H3PO4 -> 6 HClO + Fe3(PO4)2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          6,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Fe(ClO)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Fe(ClO)2 + 2 K3PO4 -> Fe3(PO4)2 + 6 KClO",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(ClO)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "FeHPO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(ClO)2 + K2HPO4 -> FeHPO4 + 2 KClO",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          2,
-          1
+          1,
+          2
         ]
-      }
+      },
+      "note": "FeHPO4 precipitates"
     },
     {
       "substrates": [
@@ -1958,14 +2361,14 @@
     {
       "substrates": [
         "FeCl2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaCl"
+        "KCl"
       ],
       "rule": "salt_with_base",
-      "equation": "FeCl2 + 2 NaOH -> Fe(OH)2 + 2 NaCl",
+      "equation": "FeCl2 + 2 KOH -> Fe(OH)2 + 2 KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -1977,6 +2380,29 @@
         ]
       },
       "note": "Fe(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "FeCl2",
+        "K3PO4"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 FeCl2 + 2 K3PO4 -> Fe3(PO4)2 + 6 KCl",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 precipitates"
     },
     {
       "substrates": [
@@ -2026,6 +2452,29 @@
     },
     {
       "substrates": [
+        "FeCl2",
+        "K2HPO4"
+      ],
+      "products": [
+        "FeHPO4",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "FeCl2 + K2HPO4 -> FeHPO4 + 2 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "FeHPO4 precipitates"
+    },
+    {
+      "substrates": [
         "Fe(ClO3)2",
         "Ba(OH)2"
       ],
@@ -2050,14 +2499,14 @@
     {
       "substrates": [
         "Fe(ClO3)2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaClO3"
+        "KClO3"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(ClO3)2 + 2 NaOH -> Fe(OH)2 + 2 NaClO3",
+      "equation": "Fe(ClO3)2 + 2 KOH -> Fe(OH)2 + 2 KClO3",
       "coefficients": {
         "substrates": [
           1,
@@ -2069,6 +2518,52 @@
         ]
       },
       "note": "Fe(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(ClO3)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Fe(ClO3)2 + 2 K3PO4 -> Fe3(PO4)2 + 6 KClO3",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(ClO3)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "FeHPO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(ClO3)2 + K2HPO4 -> FeHPO4 + 2 KClO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "FeHPO4 precipitates"
     },
     {
       "substrates": [
@@ -2140,14 +2635,14 @@
     {
       "substrates": [
         "HF",
-        "Na2O"
+        "K2O"
       ],
       "products": [
-        "NaF",
+        "KF",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "2 HF + Na2O -> 2 NaF + H2O",
+      "equation": "2 HF + K2O -> 2 KF + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -2162,14 +2657,14 @@
     {
       "substrates": [
         "HF",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaF",
+        "KF",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "HF + NaOH -> NaF + H2O",
+      "equation": "HF + KOH -> KF + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -2205,162 +2700,45 @@
     },
     {
       "substrates": [
-        "FeSO4",
-        "Ba(OH)2"
+        "Fe3(PO4)2",
+        "H3PO4"
       ],
       "products": [
-        "Fe(OH)2",
-        "BaSO4"
-      ],
-      "rule": "salt_with_base",
-      "equation": "FeSO4 + Ba(OH)2 -> Fe(OH)2 + BaSO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Fe(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "NaOH"
-      ],
-      "products": [
-        "Fe(OH)2",
-        "Na2SO4"
-      ],
-      "rule": "salt_with_base",
-      "equation": "FeSO4 + 2 NaOH -> Fe(OH)2 + Na2SO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Fe(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "Ba(ClO)2"
-      ],
-      "products": [
-        "BaSO4",
-        "Fe(ClO)2"
-      ],
-      "rule": "double_displacement",
-      "equation": "FeSO4 + Ba(ClO)2 -> BaSO4 + Fe(ClO)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "BaCl2"
-      ],
-      "products": [
-        "BaSO4",
-        "FeCl2"
-      ],
-      "rule": "double_displacement",
-      "equation": "FeSO4 + BaCl2 -> BaSO4 + FeCl2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "Ba(ClO3)2"
-      ],
-      "products": [
-        "BaSO4",
-        "Fe(ClO3)2"
-      ],
-      "rule": "double_displacement",
-      "equation": "FeSO4 + Ba(ClO3)2 -> BaSO4 + Fe(ClO3)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "H2SO4"
-      ],
-      "products": [
-        "Fe(HSO4)2"
+        "FeHPO4"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "FeSO4 + H2SO4 -> Fe(HSO4)2",
+      "equation": "Fe3(PO4)2 + H3PO4 -> 3 FeHPO4",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          1
+          3
         ]
       },
       "note": "the acid protonates its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
-        "Ba(HSO4)2"
+        "Fe3(PO4)2",
+        "H3PO4"
       ],
       "products": [
-        "BaSO4",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
-      "rule": "double_displacement",
-      "equation": "FeSO4 + Ba(HSO4)2 -> BaSO4 + Fe(HSO4)2",
+      "rule": "salt_with_parent_acid",
+      "equation": "Fe3(PO4)2 + 4 H3PO4 -> 3 Fe(H2PO4)2",
       "coefficients": {
         "substrates": [
           1,
-          1
+          4
         ],
         "products": [
-          1,
-          1
+          3
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "the acid protonates its own salt"
     },
     {
       "substrates": [
@@ -2431,14 +2809,14 @@
     {
       "substrates": [
         "HClO",
-        "Na2O"
+        "K2O"
       ],
       "products": [
-        "NaClO",
+        "KClO",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "2 HClO + Na2O -> 2 NaClO + H2O",
+      "equation": "2 HClO + K2O -> 2 KClO + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -2453,14 +2831,14 @@
     {
       "substrates": [
         "HClO",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaClO",
+        "KClO",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "HClO + NaOH -> NaClO + H2O",
+      "equation": "HClO + KOH -> KClO + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -2496,15 +2874,38 @@
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "BaHPO4",
         "Ba(OH)2"
       ],
       "products": [
-        "BaSO4",
+        "Ba3(PO4)2",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Ba(HSO4)2 + Ba(OH)2 -> 2 BaSO4 + 2 H2O",
+      "equation": "2 BaHPO4 + Ba(OH)2 -> Ba3(PO4)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Ba(H2PO4)2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaHPO4",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Ba(H2PO4)2 + Ba(OH)2 -> 2 BaHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -2519,15 +2920,61 @@
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "Na2SO4"
+        "Ba(H2PO4)2",
+        "Ba(OH)2"
       ],
       "products": [
-        "BaSO4",
-        "NaHSO4"
+        "Ba3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Ba(H2PO4)2 + 2 Ba(OH)2 -> Ba3(PO4)2 + 4 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          4
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Ba(H2PO4)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Ba3(PO4)2",
+        "KH2PO4"
       ],
       "rule": "double_displacement",
-      "equation": "Ba(HSO4)2 + Na2SO4 -> BaSO4 + 2 NaHSO4",
+      "equation": "3 Ba(H2PO4)2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ba3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Ba(H2PO4)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "BaHPO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "Ba(H2PO4)2 + K2HPO4 -> BaHPO4 + 2 KH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -2538,7 +2985,7 @@
           2
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "BaHPO4 precipitates"
     },
     {
       "substrates": [
@@ -2635,14 +3082,14 @@
     {
       "substrates": [
         "AgClO",
-        "NaCl"
+        "KCl"
       ],
       "products": [
         "AgCl",
-        "NaClO"
+        "KClO"
       ],
       "rule": "double_displacement",
-      "equation": "AgClO + NaCl -> AgCl + NaClO",
+      "equation": "AgClO + KCl -> AgCl + KClO",
       "coefficients": {
         "substrates": [
           1,
@@ -2658,24 +3105,70 @@
     {
       "substrates": [
         "AgClO",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HClO",
-        "Ag2SO4"
+        "Ag3PO4"
       ],
       "rule": "acid_displacement",
-      "equation": "2 AgClO + H2SO4 -> 2 HClO + Ag2SO4",
+      "equation": "3 AgClO + H3PO4 -> 3 HClO + Ag3PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "AgClO",
+        "K3PO4"
+      ],
+      "products": [
+        "Ag3PO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 AgClO + K3PO4 -> Ag3PO4 + 3 KClO",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Ag3PO4 precipitates"
+    },
+    {
+      "substrates": [
+        "AgClO",
+        "K2HPO4"
+      ],
+      "products": [
+        "Ag2HPO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 AgClO + K2HPO4 -> Ag2HPO4 + 2 KClO",
       "coefficients": {
         "substrates": [
           2,
           1
         ],
         "products": [
-          2,
-          1
+          1,
+          2
         ]
-      }
+      },
+      "note": "Ag2HPO4 precipitates"
     },
     {
       "substrates": [
@@ -2772,14 +3265,14 @@
     {
       "substrates": [
         "AgClO3",
-        "NaCl"
+        "KCl"
       ],
       "products": [
         "AgCl",
-        "NaClO3"
+        "KClO3"
       ],
       "rule": "double_displacement",
-      "equation": "AgClO3 + NaCl -> AgCl + NaClO3",
+      "equation": "AgClO3 + KCl -> AgCl + KClO3",
       "coefficients": {
         "substrates": [
           1,
@@ -2794,15 +3287,84 @@
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "AgClO3",
+        "K3PO4"
+      ],
+      "products": [
+        "Ag3PO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 AgClO3 + K3PO4 -> Ag3PO4 + 3 KClO3",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Ag3PO4 precipitates"
+    },
+    {
+      "substrates": [
+        "AgClO3",
+        "K2HPO4"
+      ],
+      "products": [
+        "Ag2HPO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 AgClO3 + K2HPO4 -> Ag2HPO4 + 2 KClO3",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Ag2HPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "CaHPO4",
+        "Ca(OH)2"
+      ],
+      "products": [
+        "Ca3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "2 CaHPO4 + Ca(OH)2 -> Ca3(PO4)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Ca(H2PO4)2",
         "AgF"
       ],
       "products": [
         "CaF2",
-        "AgHSO4"
+        "AgH2PO4"
       ],
       "rule": "double_displacement",
-      "equation": "Ca(HSO4)2 + 2 AgF -> CaF2 + 2 AgHSO4",
+      "equation": "Ca(H2PO4)2 + 2 AgF -> CaF2 + 2 AgH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -2817,15 +3379,15 @@
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Ca(OH)2"
       ],
       "products": [
-        "CaSO4",
+        "CaHPO4",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Ca(HSO4)2 + Ca(OH)2 -> 2 CaSO4 + 2 H2O",
+      "equation": "Ca(H2PO4)2 + Ca(OH)2 -> 2 CaHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -2840,15 +3402,38 @@
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
+        "Ca(OH)2"
+      ],
+      "products": [
+        "Ca3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Ca(H2PO4)2 + 2 Ca(OH)2 -> Ca3(PO4)2 + 4 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          4
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Ca(H2PO4)2",
         "FeF2"
       ],
       "products": [
         "CaF2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "rule": "double_displacement",
-      "equation": "Ca(HSO4)2 + FeF2 -> CaF2 + Fe(HSO4)2",
+      "equation": "Ca(H2PO4)2 + FeF2 -> CaF2 + Fe(H2PO4)2",
       "coefficients": {
         "substrates": [
           1,
@@ -2863,15 +3448,38 @@
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Ca3(PO4)2",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Ca(H2PO4)2 + 2 K3PO4 -> Ca3(PO4)2 + 6 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ca3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Ca(H2PO4)2",
         "FeF3"
       ],
       "products": [
         "CaF2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "rule": "double_displacement",
-      "equation": "3 Ca(HSO4)2 + 2 FeF3 -> 3 CaF2 + 2 Fe(HSO4)3",
+      "equation": "3 Ca(H2PO4)2 + 2 FeF3 -> 3 CaF2 + 2 Fe(H2PO4)3",
       "coefficients": {
         "substrates": [
           3,
@@ -2883,6 +3491,29 @@
         ]
       },
       "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "Ca(H2PO4)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "CaHPO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "Ca(H2PO4)2 + K2HPO4 -> CaHPO4 + 2 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaHPO4 precipitates"
     },
     {
       "substrates": [
@@ -2910,14 +3541,14 @@
     {
       "substrates": [
         "FeF3",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)3",
-        "NaF"
+        "KF"
       ],
       "rule": "salt_with_base",
-      "equation": "FeF3 + 3 NaOH -> Fe(OH)3 + 3 NaF",
+      "equation": "FeF3 + 3 KOH -> Fe(OH)3 + 3 KF",
       "coefficients": {
         "substrates": [
           1,
@@ -3002,36 +3633,105 @@
     {
       "substrates": [
         "FeF3",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HF",
-        "Fe2(SO4)3"
+        "FePO4"
       ],
       "rule": "acid_displacement",
-      "equation": "2 FeF3 + 3 H2SO4 -> 6 HF + Fe2(SO4)3",
+      "equation": "FeF3 + H3PO4 -> 3 HF + FePO4",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          1
         ],
         "products": [
-          6,
+          3,
           1
         ]
       }
     },
     {
       "substrates": [
-        "H2SO4",
+        "FeF3",
+        "K3PO4"
+      ],
+      "products": [
+        "FePO4",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "FeF3 + K3PO4 -> FePO4 + 3 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 precipitates"
+    },
+    {
+      "substrates": [
+        "FeF3",
+        "K2HPO4"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 FeF3 + 3 K2HPO4 -> Fe2(HPO4)3 + 6 KF",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe2(HPO4)3 precipitates"
+    },
+    {
+      "substrates": [
+        "H3PO4",
         "Fe(OH)3"
       ],
       "products": [
-        "Fe2(SO4)3",
+        "FePO4",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "3 H2SO4 + 2 Fe(OH)3 -> Fe2(SO4)3 + 6 H2O",
+      "equation": "H3PO4 + Fe(OH)3 -> FePO4 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 is insoluble"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Fe(OH)3"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "3 H3PO4 + 2 Fe(OH)3 -> Fe2(HPO4)3 + 6 H2O",
       "coefficients": {
         "substrates": [
           3,
@@ -3041,19 +3741,20 @@
           1,
           6
         ]
-      }
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
     },
     {
       "substrates": [
-        "H2SO4",
+        "H3PO4",
         "Fe(OH)3"
       ],
       "products": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
         "H2O"
       ],
       "rule": "partial_neutralisation",
-      "equation": "3 H2SO4 + Fe(OH)3 -> Fe(HSO4)3 + 3 H2O",
+      "equation": "3 H3PO4 + Fe(OH)3 -> Fe(H2PO4)3 + 3 H2O",
       "coefficients": {
         "substrates": [
           3,
@@ -3068,21 +3769,84 @@
     },
     {
       "substrates": [
-        "Ag2SO4",
-        "H2SO4"
+        "FePO4",
+        "H3PO4"
       ],
       "products": [
-        "AgHSO4"
+        "Fe2(HPO4)3"
       ],
       "rule": "salt_with_parent_acid",
-      "equation": "Ag2SO4 + H2SO4 -> 2 AgHSO4",
+      "equation": "2 FePO4 + H3PO4 -> Fe2(HPO4)3",
       "coefficients": {
         "substrates": [
-          1,
+          2,
           1
         ],
         "products": [
+          1
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "FePO4",
+        "H3PO4"
+      ],
+      "products": [
+        "Fe(H2PO4)3"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "FePO4 + 2 H3PO4 -> Fe(H2PO4)3",
+      "coefficients": {
+        "substrates": [
+          1,
           2
+        ],
+        "products": [
+          1
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Ag3PO4",
+        "H3PO4"
+      ],
+      "products": [
+        "Ag2HPO4"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "2 Ag3PO4 + H3PO4 -> 3 Ag2HPO4",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Ag3PO4",
+        "H3PO4"
+      ],
+      "products": [
+        "AgH2PO4"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Ag3PO4 + 2 H3PO4 -> 3 AgH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          3
         ]
       },
       "note": "the acid protonates its own salt"
@@ -3150,15 +3914,38 @@
     },
     {
       "substrates": [
-        "NaHSO4",
-        "NaOH"
+        "K2HPO4",
+        "AgF"
       ],
       "products": [
-        "Na2SO4",
+        "Ag2HPO4",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + 2 AgF -> Ag2HPO4 + 2 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Ag2HPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "KOH"
+      ],
+      "products": [
+        "K3PO4",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "NaHSO4 + NaOH -> Na2SO4 + H2O",
+      "equation": "K2HPO4 + KOH -> K3PO4 + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -3173,15 +3960,290 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
+        "K2HPO4",
+        "FeF2"
+      ],
+      "products": [
+        "FeHPO4",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + FeF2 -> FeHPO4 + 2 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "FeHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "Ba(ClO)2"
+      ],
+      "products": [
+        "BaHPO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + Ba(ClO)2 -> BaHPO4 + 2 KClO",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "BaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "BaCl2"
+      ],
+      "products": [
+        "BaHPO4",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + BaCl2 -> BaHPO4 + 2 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "BaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "Ba(ClO3)2"
+      ],
+      "products": [
+        "BaHPO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + Ba(ClO3)2 -> BaHPO4 + 2 KClO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "BaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "Ca(ClO)2"
+      ],
+      "products": [
+        "CaHPO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + Ca(ClO)2 -> CaHPO4 + 2 KClO",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "CaCl2"
+      ],
+      "products": [
+        "CaHPO4",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + CaCl2 -> CaHPO4 + 2 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "Ca(ClO3)2"
+      ],
+      "products": [
+        "CaHPO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + Ca(ClO3)2 -> CaHPO4 + 2 KClO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "FeCl3"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 K2HPO4 + 2 FeCl3 -> Fe2(HPO4)3 + 6 KCl",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe2(HPO4)3 precipitates"
+    },
+    {
+      "substrates": [
+        "KH2PO4",
+        "KOH"
+      ],
+      "products": [
+        "K2HPO4",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "KH2PO4 + KOH -> K2HPO4 + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "KH2PO4",
+        "KOH"
+      ],
+      "products": [
+        "K3PO4",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "KH2PO4 + 2 KOH -> K3PO4 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "FeHPO4",
+        "Fe(OH)2"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "2 FeHPO4 + Fe(OH)2 -> Fe3(PO4)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "FeHPO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "FeHPO4 + 2 HCl -> H3PO4 + FeCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)2",
         "Ba(OH)2"
       ],
       "products": [
         "Fe(OH)2",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(HSO4)2 + Ba(OH)2 -> Fe(OH)2 + Ba(HSO4)2",
+      "equation": "Fe(H2PO4)2 + Ba(OH)2 -> Fe(OH)2 + Ba(H2PO4)2",
       "coefficients": {
         "substrates": [
           1,
@@ -3196,15 +4258,15 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "NaOH"
+        "Fe(H2PO4)2",
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(HSO4)2 + 2 NaOH -> Fe(OH)2 + 2 NaHSO4",
+      "equation": "Fe(H2PO4)2 + 2 KOH -> Fe(OH)2 + 2 KH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -3219,15 +4281,38 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 Fe(H2PO4)2 + 2 K3PO4 -> Fe3(PO4)2 + 6 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)2",
         "Fe(OH)2"
       ],
       "products": [
-        "FeSO4",
+        "FeHPO4",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Fe(HSO4)2 + Fe(OH)2 -> 2 FeSO4 + 2 H2O",
+      "equation": "Fe(H2PO4)2 + Fe(OH)2 -> 2 FeHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -3239,6 +4324,74 @@
         ]
       },
       "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)2",
+        "Fe(OH)2"
+      ],
+      "products": [
+        "Fe3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Fe(H2PO4)2 + 2 Fe(OH)2 -> Fe3(PO4)2 + 4 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          4
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "FeHPO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(H2PO4)2 + K2HPO4 -> FeHPO4 + 2 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "FeHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Fe(H2PO4)2 + 2 HCl -> 2 H3PO4 + FeCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
     },
     {
       "substrates": [
@@ -3266,14 +4419,14 @@
     {
       "substrates": [
         "Fe(ClO)3",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)3",
-        "NaClO"
+        "KClO"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(ClO)3 + 3 NaOH -> Fe(OH)3 + 3 NaClO",
+      "equation": "Fe(ClO)3 + 3 KOH -> Fe(OH)3 + 3 KClO",
       "coefficients": {
         "substrates": [
           1,
@@ -3289,24 +4442,70 @@
     {
       "substrates": [
         "Fe(ClO)3",
-        "H2SO4"
+        "H3PO4"
       ],
       "products": [
         "HClO",
-        "Fe2(SO4)3"
+        "FePO4"
       ],
       "rule": "acid_displacement",
-      "equation": "2 Fe(ClO)3 + 3 H2SO4 -> 6 HClO + Fe2(SO4)3",
+      "equation": "Fe(ClO)3 + H3PO4 -> 3 HClO + FePO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Fe(ClO)3",
+        "K3PO4"
+      ],
+      "products": [
+        "FePO4",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(ClO)3 + K3PO4 -> FePO4 + 3 KClO",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(ClO)3",
+        "K2HPO4"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "KClO"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Fe(ClO)3 + 3 K2HPO4 -> Fe2(HPO4)3 + 6 KClO",
       "coefficients": {
         "substrates": [
           2,
           3
         ],
         "products": [
-          6,
-          1
+          1,
+          6
         ]
-      }
+      },
+      "note": "Fe2(HPO4)3 precipitates"
     },
     {
       "substrates": [
@@ -3327,6 +4526,28 @@
         "products": [
           3,
           1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ag2HPO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "AgCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ag2HPO4 + 2 HCl -> H3PO4 + 2 AgCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
         ]
       }
     },
@@ -3356,14 +4577,14 @@
     {
       "substrates": [
         "Fe(ClO3)3",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)3",
-        "NaClO3"
+        "KClO3"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(ClO3)3 + 3 NaOH -> Fe(OH)3 + 3 NaClO3",
+      "equation": "Fe(ClO3)3 + 3 KOH -> Fe(OH)3 + 3 KClO3",
       "coefficients": {
         "substrates": [
           1,
@@ -3378,15 +4599,61 @@
     },
     {
       "substrates": [
-        "Fe",
-        "AgHSO4"
+        "Fe(ClO3)3",
+        "K3PO4"
       ],
       "products": [
-        "Fe(HSO4)2",
+        "FePO4",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(ClO3)3 + K3PO4 -> FePO4 + 3 KClO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(ClO3)3",
+        "K2HPO4"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "KClO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Fe(ClO3)3 + 3 K2HPO4 -> Fe2(HPO4)3 + 6 KClO3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe2(HPO4)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe",
+        "AgH2PO4"
+      ],
+      "products": [
+        "Fe(H2PO4)2",
         "Ag"
       ],
       "rule": "metal_displacement",
-      "equation": "Fe + 2 AgHSO4 -> Fe(HSO4)2 + 2 Ag",
+      "equation": "Fe + 2 AgH2PO4 -> Fe(H2PO4)2 + 2 Ag",
       "coefficients": {
         "substrates": [
           1,
@@ -3401,15 +4668,15 @@
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "BaCl2"
       ],
       "products": [
         "AgCl",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "rule": "double_displacement",
-      "equation": "2 AgHSO4 + BaCl2 -> 2 AgCl + Ba(HSO4)2",
+      "equation": "2 AgH2PO4 + BaCl2 -> 2 AgCl + Ba(H2PO4)2",
       "coefficients": {
         "substrates": [
           2,
@@ -3424,15 +4691,15 @@
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "CaCl2"
       ],
       "products": [
         "AgCl",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "rule": "double_displacement",
-      "equation": "2 AgHSO4 + CaCl2 -> 2 AgCl + Ca(HSO4)2",
+      "equation": "2 AgH2PO4 + CaCl2 -> 2 AgCl + Ca(H2PO4)2",
       "coefficients": {
         "substrates": [
           2,
@@ -3447,15 +4714,15 @@
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "FeCl3"
       ],
       "products": [
         "AgCl",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "rule": "double_displacement",
-      "equation": "3 AgHSO4 + FeCl3 -> 3 AgCl + Fe(HSO4)3",
+      "equation": "3 AgH2PO4 + FeCl3 -> 3 AgCl + Fe(H2PO4)3",
       "coefficients": {
         "substrates": [
           3,
@@ -3470,15 +4737,15 @@
     },
     {
       "substrates": [
-        "AgHSO4",
-        "NaCl"
+        "AgH2PO4",
+        "KCl"
       ],
       "products": [
         "AgCl",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "rule": "double_displacement",
-      "equation": "AgHSO4 + NaCl -> AgCl + NaHSO4",
+      "equation": "AgH2PO4 + KCl -> AgCl + KH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -3493,15 +4760,38 @@
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
+        "K3PO4"
+      ],
+      "products": [
+        "Ag3PO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 AgH2PO4 + K3PO4 -> Ag3PO4 + 3 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Ag3PO4 precipitates"
+    },
+    {
+      "substrates": [
+        "AgH2PO4",
         "FeCl2"
       ],
       "products": [
         "AgCl",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "rule": "double_displacement",
-      "equation": "2 AgHSO4 + FeCl2 -> 2 AgCl + Fe(HSO4)2",
+      "equation": "2 AgH2PO4 + FeCl2 -> 2 AgCl + Fe(H2PO4)2",
       "coefficients": {
         "substrates": [
           2,
@@ -3516,15 +4806,60 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
+        "AgH2PO4",
+        "K2HPO4"
+      ],
+      "products": [
+        "Ag2HPO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 AgH2PO4 + K2HPO4 -> Ag2HPO4 + 2 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Ag2HPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "AgH2PO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "AgCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "AgH2PO4 + HCl -> H3PO4 + AgCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)3",
         "Ba(OH)2"
       ],
       "products": [
         "Fe(OH)3",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "rule": "salt_with_base",
-      "equation": "2 Fe(HSO4)3 + 3 Ba(OH)2 -> 2 Fe(OH)3 + 3 Ba(HSO4)2",
+      "equation": "2 Fe(H2PO4)3 + 3 Ba(OH)2 -> 2 Fe(OH)3 + 3 Ba(H2PO4)2",
       "coefficients": {
         "substrates": [
           2,
@@ -3539,15 +4874,15 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "NaOH"
+        "Fe(H2PO4)3",
+        "KOH"
       ],
       "products": [
         "Fe(OH)3",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(HSO4)3 + 3 NaOH -> Fe(OH)3 + 3 NaHSO4",
+      "equation": "Fe(H2PO4)3 + 3 KOH -> Fe(OH)3 + 3 KH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -3562,15 +4897,38 @@
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
+        "K3PO4"
+      ],
+      "products": [
+        "FePO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "Fe(H2PO4)3 + K3PO4 -> FePO4 + 3 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "FePO4 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)3",
         "Fe(OH)3"
       ],
       "products": [
-        "Fe2(SO4)3",
+        "Fe2(HPO4)3",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Fe(HSO4)3 + Fe(OH)3 -> Fe2(SO4)3 + 3 H2O",
+      "equation": "Fe(H2PO4)3 + Fe(OH)3 -> Fe2(HPO4)3 + 3 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -3585,162 +4943,116 @@
     },
     {
       "substrates": [
-        "Fe2(SO4)3",
-        "Ba(OH)2"
+        "Fe(H2PO4)3",
+        "Fe(OH)3"
       ],
       "products": [
-        "Fe(OH)3",
-        "BaSO4"
+        "FePO4",
+        "H2O"
       ],
-      "rule": "salt_with_base",
-      "equation": "Fe2(SO4)3 + 3 Ba(OH)2 -> 2 Fe(OH)3 + 3 BaSO4",
+      "rule": "acid_salt_with_base",
+      "equation": "Fe(H2PO4)3 + 2 Fe(OH)3 -> 3 FePO4 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          3,
+          6
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)3",
+        "K2HPO4"
+      ],
+      "products": [
+        "Fe2(HPO4)3",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Fe(H2PO4)3 + 3 K2HPO4 -> Fe2(HPO4)3 + 6 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Fe2(HPO4)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Fe(H2PO4)3",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Fe(H2PO4)3 + 3 HCl -> 3 H3PO4 + FeCl3",
       "coefficients": {
         "substrates": [
           1,
           3
         ],
         "products": [
-          2,
-          3
+          3,
+          1
         ]
-      },
-      "note": "Fe(OH)3 precipitates"
+      }
     },
     {
       "substrates": [
-        "Fe2(SO4)3",
-        "NaOH"
+        "Fe2(HPO4)3",
+        "Fe(OH)3"
       ],
       "products": [
-        "Fe(OH)3",
-        "Na2SO4"
+        "FePO4",
+        "H2O"
       ],
-      "rule": "salt_with_base",
-      "equation": "Fe2(SO4)3 + 6 NaOH -> 2 Fe(OH)3 + 3 Na2SO4",
+      "rule": "acid_salt_with_base",
+      "equation": "Fe2(HPO4)3 + Fe(OH)3 -> 3 FePO4 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          3,
+          3
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Fe2(HPO4)3",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Fe2(HPO4)3 + 6 HCl -> 3 H3PO4 + 2 FeCl3",
       "coefficients": {
         "substrates": [
           1,
           6
         ],
         "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Fe(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "Ba(ClO)2"
-      ],
-      "products": [
-        "BaSO4",
-        "Fe(ClO)3"
-      ],
-      "rule": "double_displacement",
-      "equation": "Fe2(SO4)3 + 3 Ba(ClO)2 -> 3 BaSO4 + 2 Fe(ClO)3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
           3,
           2
         ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "BaCl2"
-      ],
-      "products": [
-        "BaSO4",
-        "FeCl3"
-      ],
-      "rule": "double_displacement",
-      "equation": "Fe2(SO4)3 + 3 BaCl2 -> 3 BaSO4 + 2 FeCl3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          3,
-          2
-        ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "Ba(ClO3)2"
-      ],
-      "products": [
-        "BaSO4",
-        "Fe(ClO3)3"
-      ],
-      "rule": "double_displacement",
-      "equation": "Fe2(SO4)3 + 3 Ba(ClO3)2 -> 3 BaSO4 + 2 Fe(ClO3)3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          3,
-          2
-        ]
-      },
-      "note": "BaSO4 precipitates"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "H2SO4"
-      ],
-      "products": [
-        "Fe(HSO4)3"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "Fe2(SO4)3 + 3 H2SO4 -> 2 Fe(HSO4)3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          2
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "Ba(HSO4)2"
-      ],
-      "products": [
-        "BaSO4",
-        "Fe(HSO4)3"
-      ],
-      "rule": "double_displacement",
-      "equation": "Fe2(SO4)3 + 3 Ba(HSO4)2 -> 3 BaSO4 + 2 Fe(HSO4)3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          3,
-          2
-        ]
-      },
-      "note": "BaSO4 precipitates"
+      }
     },
     {
       "substrates": [
@@ -3833,14 +5145,14 @@
     {
       "substrates": [
         "HCl",
-        "Na2O"
+        "K2O"
       ],
       "products": [
-        "NaCl",
+        "KCl",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "2 HCl + Na2O -> 2 NaCl + H2O",
+      "equation": "2 HCl + K2O -> 2 KCl + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -3855,14 +5167,14 @@
     {
       "substrates": [
         "HCl",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaCl",
+        "KCl",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "HCl + NaOH -> NaCl + H2O",
+      "equation": "HCl + KOH -> KCl + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -3920,6 +5232,28 @@
     },
     {
       "substrates": [
+        "Ba3(PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba3(PO4)2 + 6 HCl -> 2 H3PO4 + 3 BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
         "Ca(ClO)2",
         "HCl"
       ],
@@ -3942,15 +5276,37 @@
     },
     {
       "substrates": [
-        "NaClO",
+        "Ca3(PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "CaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ca3(PO4)2 + 6 HCl -> 2 H3PO4 + 3 CaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "KClO",
         "HCl"
       ],
       "products": [
         "HClO",
-        "NaCl"
+        "KCl"
       ],
       "rule": "acid_displacement",
-      "equation": "NaClO + HCl -> HClO + NaCl",
+      "equation": "KClO + HCl -> HClO + KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -3959,6 +5315,28 @@
         "products": [
           1,
           1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "K3PO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "KCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "K3PO4 + 3 HCl -> H3PO4 + 3 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
         ]
       }
     },
@@ -4008,15 +5386,15 @@
     },
     {
       "substrates": [
-        "NaF",
+        "KF",
         "HCl"
       ],
       "products": [
         "HF",
-        "NaCl"
+        "KCl"
       ],
       "rule": "acid_displacement",
-      "equation": "NaF + HCl -> HF + NaCl",
+      "equation": "KF + HCl -> HF + KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -4074,6 +5452,72 @@
     },
     {
       "substrates": [
+        "Fe3(PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Fe3(PO4)2 + 6 HCl -> 2 H3PO4 + 3 FeCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "BaHPO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaHPO4 + 2 HCl -> H3PO4 + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ba(H2PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba(H2PO4)2 + 2 HCl -> 2 H3PO4 + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
         "AgClO",
         "HCl"
       ],
@@ -4090,6 +5534,50 @@
         ],
         "products": [
           1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaHPO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "CaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CaHPO4 + 2 HCl -> H3PO4 + CaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ca(H2PO4)2",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "CaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ca(H2PO4)2 + 2 HCl -> 2 H3PO4 + CaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
           1
         ]
       }
@@ -4137,21 +5625,109 @@
           3
         ]
       }
+    },
+    {
+      "substrates": [
+        "FePO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "FeCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "FePO4 + 3 HCl -> H3PO4 + FeCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ag3PO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "AgCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ag3PO4 + 3 HCl -> H3PO4 + 3 AgCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "KCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "K2HPO4 + 2 HCl -> H3PO4 + 2 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "KH2PO4",
+        "HCl"
+      ],
+      "products": [
+        "H3PO4",
+        "KCl"
+      ],
+      "rule": "acid_displacement",
+      "equation": "KH2PO4 + HCl -> H3PO4 + KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
     }
   ],
   "answers": {
     "halogen_disproportionation": {
       "substrates": [
         "Cl2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaClO",
-        "NaCl",
+        "KClO",
+        "KCl",
         "H2O"
       ],
       "rule": "halogen_disproportionation",
-      "equation": "Cl2 + 2 NaOH -> NaClO + NaCl + H2O",
+      "equation": "Cl2 + 2 KOH -> KClO + KCl + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -4168,37 +5744,37 @@
     "double_displacement": {
       "substrates": [
         "Ba(ClO)2",
-        "Na2SO4"
+        "K3PO4"
       ],
       "products": [
-        "BaSO4",
-        "NaClO"
+        "Ba3(PO4)2",
+        "KClO"
       ],
       "rule": "double_displacement",
-      "equation": "Ba(ClO)2 + Na2SO4 -> BaSO4 + 2 NaClO",
+      "equation": "3 Ba(ClO)2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KClO",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          3,
+          2
         ],
         "products": [
           1,
-          2
+          6
         ]
       },
-      "note": "BaSO4 precipitates"
+      "note": "Ba3(PO4)2 precipitates"
     },
     "acid_with_basic_oxide": {
       "substrates": [
         "HClO",
-        "Na2O"
+        "K2O"
       ],
       "products": [
-        "NaClO",
+        "KClO",
         "H2O"
       ],
       "rule": "acid_with_basic_oxide",
-      "equation": "2 HClO + Na2O -> 2 NaClO + H2O",
+      "equation": "2 HClO + K2O -> 2 KClO + H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -4213,14 +5789,14 @@
     "neutralisation": {
       "substrates": [
         "HClO",
-        "NaOH"
+        "KOH"
       ],
       "products": [
-        "NaClO",
+        "KClO",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "HClO + NaOH -> NaClO + H2O",
+      "equation": "HClO + KOH -> KClO + H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -4235,14 +5811,14 @@
     "salt_with_base": {
       "substrates": [
         "Fe(ClO)2",
-        "NaOH"
+        "KOH"
       ],
       "products": [
         "Fe(OH)2",
-        "NaClO"
+        "KClO"
       ],
       "rule": "salt_with_base",
-      "equation": "Fe(ClO)2 + 2 NaOH -> Fe(OH)2 + 2 NaClO",
+      "equation": "Fe(ClO)2 + 2 KOH -> Fe(OH)2 + 2 KClO",
       "coefficients": {
         "substrates": [
           1,
@@ -4281,7 +5857,7 @@
     {
       "substrates": [
         "Ag",
-        "AgHSO4"
+        "AgH2PO4"
       ],
       "note": "Ag sits below Ag in the activity series, so it cannot push it out"
     },
@@ -4302,7 +5878,7 @@
     {
       "substrates": [
         "Ag",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "note": "Ag sits below Ba in the activity series, so it cannot push it out"
     },
@@ -4330,7 +5906,7 @@
     {
       "substrates": [
         "Ag",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "Ag sits below Ca in the activity series, so it cannot push it out"
     },
@@ -4372,21 +5948,14 @@
     {
       "substrates": [
         "Ag",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "Ag sits below Fe in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ag",
-        "Fe(HSO4)3"
-      ],
-      "note": "Ag sits below Fe in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Ag",
-        "Fe2(SO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "Ag sits below Fe in the activity series, so it cannot push it out"
     },
@@ -4421,14 +5990,7 @@
     {
       "substrates": [
         "Ag",
-        "FeSO4"
-      ],
-      "note": "Ag sits below Fe in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Ag",
-        "H2SO4"
+        "H3PO4"
       ],
       "note": "Ag sits below hydrogen in the activity series, so it cannot displace it from an acid"
     },
@@ -4456,65 +6018,79 @@
     {
       "substrates": [
         "Ag",
-        "Na2SO4"
+        "K2HPO4"
       ],
-      "note": "Ag sits below Na in the activity series, so it cannot push it out"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ag",
-        "NaCl"
+        "K3PO4"
       ],
-      "note": "Ag sits below Na in the activity series, so it cannot push it out"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ag",
-        "NaClO3"
+        "KCl"
       ],
-      "note": "Ag sits below Na in the activity series, so it cannot push it out"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ag",
-        "NaF"
+        "KClO3"
       ],
-      "note": "Ag sits below Na in the activity series, so it cannot push it out"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ag",
-        "NaHSO4"
+        "KF"
       ],
-      "note": "Ag sits below Na in the activity series, so it cannot push it out"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
-        "Ag2SO4",
-        "HCl"
+        "Ag",
+        "KH2PO4"
       ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "Ag sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
-        "Ag2SO4",
+        "Ag2HPO4",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ag2SO4",
+        "Ag2HPO4",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ag3PO4",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ag3PO4",
+        "HF"
+      ],
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "AgCl",
-        "H2SO4"
+        "H3PO4"
       ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -4540,7 +6116,7 @@
     {
       "substrates": [
         "AgClO",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4554,7 +6130,7 @@
     {
       "substrates": [
         "AgClO",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4575,23 +6151,16 @@
     {
       "substrates": [
         "AgClO",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgClO",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AgClO",
-        "Fe2(SO4)3"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -4610,13 +6179,6 @@
     {
       "substrates": [
         "AgClO",
-        "FeSO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgClO",
         "HF"
       ],
       "note": "HF is no stronger than HClO, so it cannot drive it out of its own salt"
@@ -4624,28 +6186,21 @@
     {
       "substrates": [
         "AgClO",
-        "Na2SO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgClO",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgClO",
-        "NaF"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgClO",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4659,7 +6214,7 @@
     {
       "substrates": [
         "AgClO3",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4673,7 +6228,7 @@
     {
       "substrates": [
         "AgClO3",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4694,23 +6249,16 @@
     {
       "substrates": [
         "AgClO3",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgClO3",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AgClO3",
-        "Fe2(SO4)3"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -4729,16 +6277,9 @@
     {
       "substrates": [
         "AgClO3",
-        "FeSO4"
+        "H3PO4"
       ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgClO3",
-        "H2SO4"
-      ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -4764,21 +6305,14 @@
     {
       "substrates": [
         "AgClO3",
-        "Na2SO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgClO3",
-        "NaF"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgClO3",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -4799,7 +6333,7 @@
     {
       "substrates": [
         "AgF",
-        "Ba(HSO4)2"
+        "Ba(H2PO4)2"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
@@ -4841,30 +6375,16 @@
     {
       "substrates": [
         "AgF",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgF",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AgF",
-        "Fe2(SO4)3"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgF",
-        "FeSO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -4876,147 +6396,112 @@
     {
       "substrates": [
         "AgF",
-        "Na2SO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgF",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "AgF",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Ba(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Ba(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Ca(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Ca(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Fe(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Fe(ClO)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Fe(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "Fe(ClO3)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
-        "Fe2(SO4)3"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "FeF2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "FeF3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
-        "FeSO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgHSO4",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "AgHSO4",
+        "AgH2PO4",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "AgHSO4",
-        "Na2SO4"
-      ],
-      "note": "Ag2SO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "AgHSO4",
-        "NaClO3"
+        "AgH2PO4",
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "AgHSO4",
-        "NaF"
+        "AgH2PO4",
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5030,7 +6515,7 @@
     {
       "substrates": [
         "Ba(ClO)2",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5065,14 +6550,14 @@
     {
       "substrates": [
         "Ba(ClO)2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO)2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5114,35 +6599,35 @@
     {
       "substrates": [
         "Ba(ClO)2",
-        "NaCl"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO)2",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO)2",
-        "NaF"
+        "KF"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
         "Ba(ClO)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO)2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
     },
@@ -5156,7 +6641,7 @@
     {
       "substrates": [
         "Ba(ClO3)2",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5191,14 +6676,14 @@
     {
       "substrates": [
         "Ba(ClO3)2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO3)2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5233,9 +6718,9 @@
     {
       "substrates": [
         "Ba(ClO3)2",
-        "H2SO4"
+        "H3PO4"
       ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -5261,161 +6746,154 @@
     {
       "substrates": [
         "Ba(ClO3)2",
-        "NaCl"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO3)2",
-        "NaF"
+        "KF"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
         "Ba(ClO3)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(ClO3)2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Ca(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Ca(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "CaCl2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Fe"
       ],
       "note": "Fe sits below Ba in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Fe(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Fe(ClO)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Fe(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "Fe(ClO3)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "FeCl2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "FeCl3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "FeF2"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "FeF3"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
+        "Ba(H2PO4)2",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "NaCl"
+        "Ba(H2PO4)2",
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "NaClO3"
+        "Ba(H2PO4)2",
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "NaF"
+        "Ba(H2PO4)2",
+        "KF"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "Ba(HSO4)2",
-        "NaOH"
+        "Ba(H2PO4)2",
+        "KOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
     },
@@ -5436,7 +6914,7 @@
     {
       "substrates": [
         "Ba(OH)2",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
@@ -5450,37 +6928,58 @@
     {
       "substrates": [
         "Ba(OH)2",
-        "Na2SO4"
+        "K2HPO4"
       ],
-      "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "NaCl"
+        "K3PO4"
       ],
-      "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "NaClO3"
+        "KCl"
       ],
-      "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "NaF"
+        "KClO3"
       ],
-      "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "NaHSO4"
+        "KF"
       ],
-      "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(OH)2",
+        "KH2PO4"
+      ],
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba3(PO4)2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba3(PO4)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -5499,7 +6998,7 @@
     {
       "substrates": [
         "BaCl2",
-        "Ca(HSO4)2"
+        "Ca(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5541,14 +7040,14 @@
     {
       "substrates": [
         "BaCl2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "BaCl2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -5569,9 +7068,9 @@
     {
       "substrates": [
         "BaCl2",
-        "H2SO4"
+        "H3PO4"
       ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -5590,28 +7089,28 @@
     {
       "substrates": [
         "BaCl2",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "BaCl2",
-        "NaF"
+        "KF"
       ],
       "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
         "BaCl2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "BaCl2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
     },
@@ -5624,24 +7123,17 @@
     },
     {
       "substrates": [
-        "BaSO4",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "BaSO4",
+        "BaHPO4",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "BaSO4",
+        "BaHPO4",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -5667,23 +7159,16 @@
     {
       "substrates": [
         "Ca(ClO)2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO)2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ca(ClO)2",
-        "Fe2(SO4)3"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -5702,13 +7187,6 @@
     {
       "substrates": [
         "Ca(ClO)2",
-        "FeSO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(ClO)2",
         "HF"
       ],
       "note": "HF is no stronger than HClO, so it cannot drive it out of its own salt"
@@ -5716,35 +7194,28 @@
     {
       "substrates": [
         "Ca(ClO)2",
-        "Na2SO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(ClO)2",
-        "NaCl"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO)2",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO)2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
@@ -5772,23 +7243,16 @@
     {
       "substrates": [
         "Ca(ClO3)2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO3)2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Ca(ClO3)2",
-        "Fe2(SO4)3"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -5807,16 +7271,9 @@
     {
       "substrates": [
         "Ca(ClO3)2",
-        "FeSO4"
+        "H3PO4"
       ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(ClO3)2",
-        "H2SO4"
-      ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -5842,142 +7299,121 @@
     {
       "substrates": [
         "Ca(ClO3)2",
-        "Na2SO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(ClO3)2",
-        "NaCl"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO3)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Ca(ClO3)2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Fe"
       ],
       "note": "Fe sits below Ca in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Fe(ClO)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Fe(ClO)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Fe(ClO3)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "Fe(ClO3)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
-        "Fe2(SO4)3"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "FeCl2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "FeCl3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
-        "FeSO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(HSO4)2",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
+        "Ca(H2PO4)2",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
-        "Na2SO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "Ca(HSO4)2",
-        "NaCl"
+        "Ca(H2PO4)2",
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
-        "NaClO3"
+        "Ca(H2PO4)2",
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Ca(HSO4)2",
-        "NaOH"
+        "Ca(H2PO4)2",
+        "KOH"
       ],
       "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "Ca3(PO4)2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ca3(PO4)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6017,37 +7453,23 @@
     {
       "substrates": [
         "CaCl2",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "CaCl2",
-        "Fe(HSO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "CaCl2",
-        "Fe2(SO4)3"
+        "H3PO4"
       ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "CaCl2",
-        "FeSO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "CaCl2",
-        "H2SO4"
-      ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6066,28 +7488,21 @@
     {
       "substrates": [
         "CaCl2",
-        "Na2SO4"
-      ],
-      "note": "CaSO4 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
-    },
-    {
-      "substrates": [
-        "CaCl2",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "CaCl2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "CaCl2",
-        "NaOH"
+        "KOH"
       ],
       "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
@@ -6100,24 +7515,17 @@
     },
     {
       "substrates": [
-        "CaSO4",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "CaSO4",
+        "CaHPO4",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "CaSO4",
+        "CaHPO4",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6136,7 +7544,7 @@
     {
       "substrates": [
         "Cl2",
-        "NaF"
+        "KF"
       ],
       "note": "Cl2 is less reactive than F2, so it cannot push it out of a halide"
     },
@@ -6171,21 +7579,14 @@
     {
       "substrates": [
         "Fe",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "Fe sits below Fe in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "Fe(HSO4)3"
-      ],
-      "note": "Fe sits below Fe in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Fe",
-        "Fe2(SO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "Fe sits below Fe in the activity series, so it cannot push it out"
     },
@@ -6220,44 +7621,44 @@
     {
       "substrates": [
         "Fe",
-        "FeSO4"
+        "K2HPO4"
       ],
-      "note": "Fe sits below Fe in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "Na2SO4"
+        "K3PO4"
       ],
-      "note": "Fe sits below Na in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "NaCl"
+        "KCl"
       ],
-      "note": "Fe sits below Na in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "NaClO3"
+        "KClO3"
       ],
-      "note": "Fe sits below Na in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "NaF"
+        "KF"
       ],
-      "note": "Fe sits below Na in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Fe",
-        "NaHSO4"
+        "KH2PO4"
       ],
-      "note": "Fe sits below Na in the activity series, so it cannot push it out"
+      "note": "Fe sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
@@ -6269,14 +7670,7 @@
     {
       "substrates": [
         "Fe(ClO)2",
-        "Fe(HSO4)3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO)2",
-        "Fe2(SO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6304,35 +7698,28 @@
     {
       "substrates": [
         "Fe(ClO)2",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)2",
-        "NaCl"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)2",
-        "NaClO3"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)2",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6346,7 +7733,7 @@
     {
       "substrates": [
         "Fe(ClO)3",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6361,13 +7748,6 @@
       "substrates": [
         "Fe(ClO)3",
         "FeF2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO)3",
-        "FeSO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6381,49 +7761,35 @@
     {
       "substrates": [
         "Fe(ClO)3",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)3",
-        "NaCl"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)3",
-        "NaClO3"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO)3",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO)3",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)2",
-        "Fe(HSO4)3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO3)2",
-        "Fe2(SO4)3"
+        "Fe(H2PO4)3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6444,9 +7810,9 @@
     {
       "substrates": [
         "Fe(ClO3)2",
-        "H2SO4"
+        "H3PO4"
       ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6472,35 +7838,28 @@
     {
       "substrates": [
         "Fe(ClO3)2",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)2",
-        "NaCl"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)2",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO3)2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)3",
-        "Fe(HSO4)2"
+        "Fe(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6521,16 +7880,9 @@
     {
       "substrates": [
         "Fe(ClO3)3",
-        "FeSO4"
+        "H3PO4"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(ClO3)3",
-        "H2SO4"
-      ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6556,233 +7908,149 @@
     {
       "substrates": [
         "Fe(ClO3)3",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)3",
-        "NaCl"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "Fe(ClO3)3",
-        "NaF"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(ClO3)3",
-        "NaHSO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)2",
-        "Fe2(SO4)3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
         "FeCl3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
         "FeF3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
+        "Fe(H2PO4)2",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "Na2SO4"
+        "Fe(H2PO4)2",
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "NaCl"
+        "Fe(H2PO4)2",
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "NaClO3"
+        "Fe(H2PO4)2",
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)2",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
         "FeCl2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
         "FeF2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "FeSO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)3",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
+        "Fe(H2PO4)3",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "Na2SO4"
+        "Fe(H2PO4)3",
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "NaCl"
+        "Fe(H2PO4)3",
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "NaClO3"
+        "Fe(H2PO4)3",
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Fe(HSO4)3",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "FeCl2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "FeF2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
+        "Fe2(HPO4)3",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe2(SO4)3",
+        "Fe2(HPO4)3",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe2(SO4)3",
-        "NaCl"
+        "Fe3(PO4)2",
+        "HClO"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "Fe2(SO4)3",
-        "NaClO3"
+        "Fe3(PO4)2",
+        "HF"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Fe2(SO4)3",
-        "NaHSO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6794,9 +8062,9 @@
     {
       "substrates": [
         "FeCl2",
-        "H2SO4"
+        "H3PO4"
       ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6815,28 +8083,21 @@
     {
       "substrates": [
         "FeCl2",
-        "Na2SO4"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeCl2",
-        "NaClO3"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeCl2",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeCl2",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6850,16 +8111,9 @@
     {
       "substrates": [
         "FeCl3",
-        "FeSO4"
+        "H3PO4"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeCl3",
-        "H2SO4"
-      ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -6878,28 +8132,21 @@
     {
       "substrates": [
         "FeCl3",
-        "Na2SO4"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeCl3",
-        "NaClO3"
+        "KF"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeCl3",
-        "NaF"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeCl3",
-        "NaHSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6913,35 +8160,21 @@
     {
       "substrates": [
         "FeF2",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeF2",
-        "NaCl"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeF2",
-        "NaClO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeF2",
-        "NaHSO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeF3",
-        "FeSO4"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -6955,177 +8188,149 @@
     {
       "substrates": [
         "FeF3",
-        "Na2SO4"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeF3",
-        "NaCl"
+        "KClO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "FeF3",
-        "NaClO3"
+        "KH2PO4"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "FeF3",
-        "NaHSO4"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "FeSO4",
-        "HCl"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "FeSO4",
+        "FeHPO4",
         "HClO"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
+        "FeHPO4",
         "HF"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
-        "NaCl"
+        "FePO4",
+        "HClO"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
-        "NaClO3"
+        "FePO4",
+        "HF"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
-        "NaF"
+        "H3PO4",
+        "KCl"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
+      "note": "H3PO4 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "FeSO4",
-        "NaHSO4"
+        "H3PO4",
+        "KClO3"
       ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "H2SO4",
-        "NaCl"
-      ],
-      "note": "H2SO4 is no stronger than HCl, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "H2SO4",
-        "NaClO3"
-      ],
-      "note": "H2SO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
+      "note": "H3PO4 is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HCl",
-        "Na2SO4"
-      ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "HCl",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "HCl is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "HCl",
-        "NaHSO4"
+        "HClO",
+        "K2HPO4"
       ],
-      "note": "HCl is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HClO",
-        "Na2SO4"
+        "K3PO4"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HClO",
-        "NaCl"
+        "KCl"
       ],
       "note": "HClO is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HClO",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "HClO is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HClO",
-        "NaF"
+        "KF"
       ],
       "note": "HClO is no stronger than HF, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HClO",
-        "NaHSO4"
+        "KH2PO4"
       ],
-      "note": "HClO is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HClO is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "Na2SO4"
+        "K2HPO4"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "NaCl"
+        "K3PO4"
+      ],
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "KCl"
       ],
       "note": "HF is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "NaClO3"
+        "KClO3"
       ],
       "note": "HF is no stronger than HClO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "NaHSO4"
+        "KH2PO4"
       ],
-      "note": "HF is no stronger than H2SO4, so it cannot drive it out of its own salt"
+      "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     }
   ]
 }

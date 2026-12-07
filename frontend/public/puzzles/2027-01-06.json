@@ -1,0 +1,1489 @@
+{
+  "version": 3,
+  "target": "NaBr",
+  "name": "sodium bromide",
+  "grade": "medium",
+  "want": 5,
+  "ways": 8,
+  "cut": 1,
+  "palette": [
+    "Br2",
+    "CaBr2",
+    "H2O",
+    "Na",
+    "NaF",
+    "NaI",
+    "NaOH",
+    "ZnBr2"
+  ],
+  "species": {
+    "Br2": {
+      "name": "bromine",
+      "class": "element",
+      "state": "l",
+      "common": true
+    },
+    "CaBr2": {
+      "name": "calcium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "Br": -1
+      }
+    },
+    "CaF2": {
+      "name": "calcium fluoride",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "F": -1
+      }
+    },
+    "CaI2": {
+      "name": "calcium iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "I": -1
+      }
+    },
+    "H2": {
+      "name": "hydrogen",
+      "class": "element",
+      "state": "g",
+      "common": true
+    },
+    "H2O": {
+      "name": "water",
+      "class": "water",
+      "state": "l",
+      "common": true
+    },
+    "HBr": {
+      "name": "hydrobromic acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "Br": -1
+      }
+    },
+    "HF": {
+      "name": "hydrofluoric acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "F": -1
+      }
+    },
+    "HI": {
+      "name": "hydroiodic acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "I": -1
+      }
+    },
+    "I2": {
+      "name": "iodine",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Na": {
+      "name": "sodium",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "NaBr": {
+      "name": "sodium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Na": 1,
+        "Br": -1
+      }
+    },
+    "NaBrO3": {
+      "name": "sodium bromate",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Na": 1,
+        "BrO3": -1
+      }
+    },
+    "NaF": {
+      "name": "sodium fluoride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Na": 1,
+        "F": -1
+      }
+    },
+    "NaH": {
+      "name": "sodium hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Na": 1,
+        "H": -1
+      }
+    },
+    "NaI": {
+      "name": "sodium iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Na": 1,
+        "I": -1
+      }
+    },
+    "NaIO3": {
+      "name": "sodium iodate",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Na": 1,
+        "IO3": -1
+      }
+    },
+    "NaOH": {
+      "name": "sodium hydroxide",
+      "class": "base",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Na": 1,
+        "OH": -1
+      }
+    },
+    "Zn(OH)2": {
+      "name": "zinc hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "OH": -1
+      }
+    },
+    "ZnBr2": {
+      "name": "zinc bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "Br": -1
+      }
+    },
+    "ZnF2": {
+      "name": "zinc fluoride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "F": -1
+      }
+    },
+    "ZnI2": {
+      "name": "zinc iodide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "I": -1
+      }
+    }
+  },
+  "reactions": [
+    {
+      "substrates": [
+        "Na",
+        "Br2"
+      ],
+      "products": [
+        "NaBr"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Na + Br2 -> 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Br2",
+        "NaI"
+      ],
+      "products": [
+        "NaBr",
+        "I2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Br2 + 2 NaI -> 2 NaBr + I2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      },
+      "note": "Br is more reactive than I"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "NaOH"
+      ],
+      "products": [
+        "NaBrO3",
+        "NaBr",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "3 Br2 + 6 NaOH -> NaBrO3 + 5 NaBr + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          3
+        ]
+      },
+      "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "NaF"
+      ],
+      "products": [
+        "CaF2",
+        "NaBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "CaBr2 + 2 NaF -> CaF2 + 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "Na",
+        "H2O"
+      ],
+      "products": [
+        "NaOH",
+        "H2"
+      ],
+      "rule": "metal_with_water",
+      "equation": "2 Na + 2 H2O -> 2 NaOH + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "ZnBr2",
+        "NaOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "NaBr"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + 2 NaOH -> Zn(OH)2 + 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Na",
+        "I2"
+      ],
+      "products": [
+        "NaI"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Na + I2 -> 2 NaI",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "I2",
+        "NaOH"
+      ],
+      "products": [
+        "NaIO3",
+        "NaI",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "3 I2 + 6 NaOH -> NaIO3 + 5 NaI + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          3
+        ]
+      },
+      "note": "hot concentrated alkali -- I is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "H2",
+        "I2"
+      ],
+      "products": [
+        "HI"
+      ],
+      "rule": "hydrogenation",
+      "equation": "H2 + I2 -> 2 HI",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2",
+        "Br2"
+      ],
+      "products": [
+        "HBr"
+      ],
+      "rule": "hydrogenation",
+      "equation": "H2 + Br2 -> 2 HBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Na",
+        "H2"
+      ],
+      "products": [
+        "NaH"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Na + H2 -> 2 NaH",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Na",
+        "HI"
+      ],
+      "products": [
+        "NaI",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Na + 2 HI -> 2 NaI + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "NaF",
+        "HI"
+      ],
+      "products": [
+        "HF",
+        "NaI"
+      ],
+      "rule": "acid_displacement",
+      "equation": "NaF + HI -> HF + NaI",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HI",
+        "NaOH"
+      ],
+      "products": [
+        "NaI",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HI + NaOH -> NaI + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "HI"
+      ],
+      "products": [
+        "HF",
+        "CaI2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CaF2 + 2 HI -> 2 HF + CaI2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HI",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnI2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HI + Zn(OH)2 -> ZnI2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Na",
+        "HBr"
+      ],
+      "products": [
+        "NaBr",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Na + 2 HBr -> 2 NaBr + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "NaF",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "NaBr"
+      ],
+      "rule": "acid_displacement",
+      "equation": "NaF + HBr -> HF + NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "NaOH"
+      ],
+      "products": [
+        "NaBr",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HBr + NaOH -> NaBr + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "CaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CaF2 + 2 HBr -> 2 HF + CaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnBr2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HBr + Zn(OH)2 -> ZnBr2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Na",
+        "HF"
+      ],
+      "products": [
+        "NaF",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Na + 2 HF -> 2 NaF + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "NaOH"
+      ],
+      "products": [
+        "NaF",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HF + NaOH -> NaF + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnF2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HF + Zn(OH)2 -> ZnF2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Br2",
+        "CaI2"
+      ],
+      "products": [
+        "CaBr2",
+        "I2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Br2 + CaI2 -> CaBr2 + I2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Br is more reactive than I"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "NaF"
+      ],
+      "products": [
+        "CaF2",
+        "NaI"
+      ],
+      "rule": "double_displacement",
+      "equation": "CaI2 + 2 NaF -> CaF2 + 2 NaI",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "ZnI2"
+      ],
+      "products": [
+        "ZnBr2",
+        "I2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Br2 + ZnI2 -> ZnBr2 + I2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Br is more reactive than I"
+    },
+    {
+      "substrates": [
+        "ZnI2",
+        "NaOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "NaI"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnI2 + 2 NaOH -> Zn(OH)2 + 2 NaI",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "CaBr2"
+      ],
+      "products": [
+        "CaF2",
+        "ZnBr2"
+      ],
+      "rule": "double_displacement",
+      "equation": "ZnF2 + CaBr2 -> CaF2 + ZnBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "NaOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "NaF"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnF2 + 2 NaOH -> Zn(OH)2 + 2 NaF",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "HI"
+      ],
+      "products": [
+        "HF",
+        "ZnI2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "ZnF2 + 2 HI -> 2 HF + ZnI2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "ZnBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "ZnF2 + 2 HBr -> 2 HF + ZnBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "CaI2"
+      ],
+      "products": [
+        "CaF2",
+        "ZnI2"
+      ],
+      "rule": "double_displacement",
+      "equation": "ZnF2 + CaI2 -> CaF2 + ZnI2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "CaF2 precipitates"
+    }
+  ],
+  "answers": {
+    "binary_salt_synthesis": {
+      "substrates": [
+        "Na",
+        "Br2"
+      ],
+      "products": [
+        "NaBr"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Na + Br2 -> 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    "double_displacement": {
+      "substrates": [
+        "CaBr2",
+        "NaF"
+      ],
+      "products": [
+        "CaF2",
+        "NaBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "CaBr2 + 2 NaF -> CaF2 + 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    "halogen_displacement": {
+      "substrates": [
+        "Br2",
+        "NaI"
+      ],
+      "products": [
+        "NaBr",
+        "I2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Br2 + 2 NaI -> 2 NaBr + I2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      },
+      "note": "Br is more reactive than I"
+    },
+    "halogen_disproportionation": {
+      "substrates": [
+        "Br2",
+        "NaOH"
+      ],
+      "products": [
+        "NaBrO3",
+        "NaBr",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "3 Br2 + 6 NaOH -> NaBrO3 + 5 NaBr + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          3
+        ]
+      },
+      "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
+    },
+    "salt_with_base": {
+      "substrates": [
+        "ZnBr2",
+        "NaOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "NaBr"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + 2 NaOH -> Zn(OH)2 + 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    "acid_displacement": {
+      "substrates": [
+        "NaF",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "NaBr"
+      ],
+      "rule": "acid_displacement",
+      "equation": "NaF + HBr -> HF + NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    "metal_with_acid": {
+      "substrates": [
+        "Na",
+        "HBr"
+      ],
+      "products": [
+        "NaBr",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Na + 2 HBr -> 2 NaBr + H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    "neutralisation": {
+      "substrates": [
+        "HBr",
+        "NaOH"
+      ],
+      "products": [
+        "NaBr",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HBr + NaOH -> NaBr + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "misses": [
+    {
+      "substrates": [
+        "Br2",
+        "NaF"
+      ],
+      "note": "Br2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "ZnF2"
+      ],
+      "note": "Br2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "HI"
+      ],
+      "note": "HI is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "I2"
+      ],
+      "note": "I2 is less reactive than Br2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "Na"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "NaBrO3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "NaI"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "NaIO3"
+      ],
+      "note": "Ca(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "NaOH"
+      ],
+      "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "Na"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "NaBrO3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "NaIO3"
+      ],
+      "note": "Ca(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "NaOH"
+      ],
+      "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "CaI2",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "NaBrO3"
+      ],
+      "note": "HBr is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "NaI"
+      ],
+      "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "NaIO3"
+      ],
+      "note": "HBr is no stronger than HIO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HBr",
+        "ZnI2"
+      ],
+      "note": "HBr is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "NaBrO3"
+      ],
+      "note": "HF is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "NaI"
+      ],
+      "note": "HF is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "NaIO3"
+      ],
+      "note": "HF is no stronger than HIO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "ZnBr2"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HF",
+        "ZnI2"
+      ],
+      "note": "HF is no stronger than HI, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "NaBrO3"
+      ],
+      "note": "HI is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "NaIO3"
+      ],
+      "note": "HI is no stronger than HIO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "HI",
+        "ZnBr2"
+      ],
+      "note": "HI is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "I2",
+        "NaF"
+      ],
+      "note": "I2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "I2",
+        "ZnBr2"
+      ],
+      "note": "I2 is less reactive than Br2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "I2",
+        "ZnF2"
+      ],
+      "note": "I2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Na",
+        "NaBrO3"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "NaF"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "NaI"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "NaIO3"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "ZnBr2"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "ZnF2"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "Na",
+        "ZnI2"
+      ],
+      "note": "Na attacks water on contact, so in solution it never reaches the salt"
+    },
+    {
+      "substrates": [
+        "NaBrO3",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaBrO3",
+        "ZnF2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaBrO3",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaF",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaF",
+        "ZnI2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaI",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaI",
+        "ZnF2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaIO3",
+        "ZnBr2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "NaIO3",
+        "ZnF2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "NaIO3",
+        "ZnI2"
+      ],
+      "note": "Zn(IO3)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    }
+  ]
+}
