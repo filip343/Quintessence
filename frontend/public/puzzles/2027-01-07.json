@@ -1,20 +1,19 @@
 {
   "version": 3,
-  "target": "Mg3(PO4)2",
-  "name": "magnesium phosphate",
-  "grade": "easy",
+  "target": "Zn3(PO4)2",
+  "name": "zinc phosphate",
+  "grade": "medium",
   "want": 5,
-  "ways": 7,
+  "ways": 5,
   "cut": 1,
   "palette": [
     "Ba(OH)2",
     "H2O",
     "K2O",
-    "Mg",
-    "MgBr2",
-    "MgF2",
-    "MgO",
-    "P2O5"
+    "P2O5",
+    "Zn",
+    "ZnBr2",
+    "ZnF2"
   ],
   "species": {
     "Ba(H2PO4)2": {
@@ -175,119 +174,90 @@
         "OH": -1
       }
     },
-    "Mg": {
-      "name": "magnesium",
-      "class": "element",
-      "state": "s",
-      "common": true
-    },
-    "Mg(H2PO4)2": {
-      "name": "magnesium dihydrogenphosphate",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "H2PO4": -1
-      }
-    },
-    "Mg(OH)2": {
-      "name": "magnesium hydroxide",
-      "class": "base",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "OH": -1
-      }
-    },
-    "Mg3(PO4)2": {
-      "name": "magnesium phosphate",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "PO4": -3
-      }
-    },
-    "MgBr2": {
-      "name": "magnesium bromide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "Br": -1
-      }
-    },
-    "MgF2": {
-      "name": "magnesium fluoride",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "F": -1
-      }
-    },
-    "MgH2": {
-      "name": "magnesium hydride",
-      "class": "salt",
-      "state": "aq",
-      "common": false,
-      "ions": {
-        "Mg": 2,
-        "H": -1
-      }
-    },
-    "MgHPO4": {
-      "name": "magnesium hydrogenphosphate",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Mg": 2,
-        "HPO4": -2
-      }
-    },
-    "MgO": {
-      "name": "magnesium oxide",
-      "class": "basic oxide",
-      "state": "s",
-      "common": true
-    },
     "P2O5": {
       "name": "diphosphorus pentoxide",
       "class": "acidic oxide",
       "state": "s",
       "common": true
+    },
+    "Zn": {
+      "name": "zinc",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Zn(H2PO4)2": {
+      "name": "zinc dihydrogenphosphate",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "H2PO4": -1
+      }
+    },
+    "Zn(OH)2": {
+      "name": "zinc hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "OH": -1
+      }
+    },
+    "Zn3(PO4)2": {
+      "name": "zinc phosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "PO4": -3
+      }
+    },
+    "ZnBr2": {
+      "name": "zinc bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "Br": -1
+      }
+    },
+    "ZnF2": {
+      "name": "zinc fluoride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "F": -1
+      }
+    },
+    "ZnH2": {
+      "name": "zinc hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Zn": 2,
+        "H": -1
+      }
+    },
+    "ZnHPO4": {
+      "name": "zinc hydrogenphosphate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "HPO4": -2
+      }
     }
   },
   "reactions": [
-    {
-      "substrates": [
-        "MgBr2",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Mg(OH)2",
-        "BaBr2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "MgBr2 + Ba(OH)2 -> Mg(OH)2 + BaBr2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Mg(OH)2 precipitates"
-    },
     {
       "substrates": [
         "Ba(OH)2",
@@ -310,6 +280,52 @@
         ]
       },
       "note": "Ba3(PO4)2 is insoluble"
+    },
+    {
+      "substrates": [
+        "ZnBr2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "BaBr2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + Ba(OH)2 -> Zn(OH)2 + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "BaF2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnF2 + Ba(OH)2 -> Zn(OH)2 + BaF2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
@@ -373,118 +389,6 @@
     },
     {
       "substrates": [
-        "MgO",
-        "P2O5"
-      ],
-      "products": [
-        "Mg3(PO4)2"
-      ],
-      "rule": "oxide_with_oxide",
-      "equation": "3 MgO + P2O5 -> Mg3(PO4)2",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
-        ],
-        "products": [
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "2 H3PO4 + 3 Mg(OH)2 -> Mg3(PO4)2 + 6 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Mg3(PO4)2 is insoluble"
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "MgHPO4",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "H3PO4 + Mg(OH)2 -> MgHPO4 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "an acid salt -- less base than the normal salt needs"
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "Mg(H2PO4)2",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "2 H3PO4 + Mg(OH)2 -> Mg(H2PO4)2 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "an acid salt -- less base than the normal salt needs"
-    },
-    {
-      "substrates": [
-        "BaBr2",
-        "K3PO4"
-      ],
-      "products": [
-        "Ba3(PO4)2",
-        "KBr"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 BaBr2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KBr",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Ba3(PO4)2 precipitates"
-    },
-    {
-      "substrates": [
         "Ba3(PO4)2",
         "H3PO4"
       ],
@@ -527,26 +431,117 @@
     },
     {
       "substrates": [
-        "MgBr2",
-        "KOH"
+        "H3PO4",
+        "Zn(OH)2"
       ],
       "products": [
-        "Mg(OH)2",
-        "KBr"
+        "Zn3(PO4)2",
+        "H2O"
       ],
-      "rule": "salt_with_base",
-      "equation": "MgBr2 + 2 KOH -> Mg(OH)2 + 2 KBr",
+      "rule": "neutralisation",
+      "equation": "2 H3PO4 + 3 Zn(OH)2 -> Zn3(PO4)2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Zn3(PO4)2 is insoluble"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnHPO4",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "H3PO4 + Zn(OH)2 -> ZnHPO4 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
-          2
+          1
         ],
         "products": [
           1,
           2
         ]
       },
-      "note": "Mg(OH)2 precipitates"
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "H3PO4",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "Zn(H2PO4)2",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "2 H3PO4 + Zn(OH)2 -> Zn(H2PO4)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "K3PO4"
+      ],
+      "products": [
+        "Ba3(PO4)2",
+        "KBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaBr2 + 2 K3PO4 -> Ba3(PO4)2 + 6 KBr",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Ba3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "BaF2",
+        "H3PO4"
+      ],
+      "products": [
+        "HF",
+        "Ba3(PO4)2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "3 BaF2 + 2 H3PO4 -> 6 HF + Ba3(PO4)2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          6,
+          1
+        ]
+      }
     },
     {
       "substrates": [
@@ -569,6 +564,52 @@
           3
         ]
       }
+    },
+    {
+      "substrates": [
+        "ZnBr2",
+        "KOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "KBr"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + 2 KOH -> Zn(OH)2 + 2 KBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnF2",
+        "KOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "KF"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnF2 + 2 KOH -> Zn(OH)2 + 2 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
@@ -731,15 +772,15 @@
     },
     {
       "substrates": [
-        "Mg",
+        "Zn",
         "H3PO4"
       ],
       "products": [
-        "Mg3(PO4)2",
+        "Zn3(PO4)2",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "3 Mg + 2 H3PO4 -> Mg3(PO4)2 + 3 H2",
+      "equation": "3 Zn + 2 H3PO4 -> Zn3(PO4)2 + 3 H2",
       "coefficients": {
         "substrates": [
           3,
@@ -750,19 +791,19 @@
           3
         ]
       },
-      "note": "Mg3(PO4)2 is insoluble"
+      "note": "Zn3(PO4)2 is insoluble"
     },
     {
       "substrates": [
-        "MgF2",
+        "ZnF2",
         "H3PO4"
       ],
       "products": [
         "HF",
-        "Mg3(PO4)2"
+        "Zn3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "3 MgF2 + 2 H3PO4 -> 6 HF + Mg3(PO4)2",
+      "equation": "3 ZnF2 + 2 H3PO4 -> 6 HF + Zn3(PO4)2",
       "coefficients": {
         "substrates": [
           3,
@@ -773,29 +814,6 @@
           1
         ]
       }
-    },
-    {
-      "substrates": [
-        "H3PO4",
-        "MgO"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "H2O"
-      ],
-      "rule": "acid_with_basic_oxide",
-      "equation": "2 H3PO4 + 3 MgO -> Mg3(PO4)2 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Mg3(PO4)2 is insoluble"
     },
     {
       "substrates": [
@@ -841,57 +859,38 @@
     },
     {
       "substrates": [
-        "Mg3(PO4)2",
-        "H3PO4"
+        "K3PO4",
+        "ZnBr2"
       ],
       "products": [
-        "MgHPO4"
+        "Zn3(PO4)2",
+        "KBr"
       ],
-      "rule": "salt_with_parent_acid",
-      "equation": "Mg3(PO4)2 + H3PO4 -> 3 MgHPO4",
+      "rule": "double_displacement",
+      "equation": "2 K3PO4 + 3 ZnBr2 -> Zn3(PO4)2 + 6 KBr",
       "coefficients": {
         "substrates": [
-          1,
-          1
+          2,
+          3
         ],
         "products": [
-          3
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "Mg3(PO4)2",
-        "H3PO4"
-      ],
-      "products": [
-        "Mg(H2PO4)2"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "Mg3(PO4)2 + 4 H3PO4 -> 3 Mg(H2PO4)2",
-      "coefficients": {
-        "substrates": [
           1,
-          4
-        ],
-        "products": [
-          3
+          6
         ]
       },
-      "note": "the acid protonates its own salt"
+      "note": "Zn3(PO4)2 precipitates"
     },
     {
       "substrates": [
         "K3PO4",
-        "MgBr2"
+        "ZnF2"
       ],
       "products": [
-        "Mg3(PO4)2",
-        "KBr"
+        "Zn3(PO4)2",
+        "KF"
       ],
       "rule": "double_displacement",
-      "equation": "2 K3PO4 + 3 MgBr2 -> Mg3(PO4)2 + 6 KBr",
+      "equation": "2 K3PO4 + 3 ZnF2 -> Zn3(PO4)2 + 6 KF",
       "coefficients": {
         "substrates": [
           2,
@@ -902,168 +901,7 @@
           6
         ]
       },
-      "note": "Mg3(PO4)2 precipitates"
-    },
-    {
-      "substrates": [
-        "MgHPO4",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "2 MgHPO4 + Mg(OH)2 -> Mg3(PO4)2 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Mg(OH)2",
-        "Ba(H2PO4)2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "Mg(H2PO4)2 + Ba(OH)2 -> Mg(OH)2 + Ba(H2PO4)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "Mg(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "MgHPO4",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "Mg(H2PO4)2 + Mg(OH)2 -> 2 MgHPO4 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          2,
-          2
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "Mg(H2PO4)2 + 2 Mg(OH)2 -> Mg3(PO4)2 + 4 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          4
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "KOH"
-      ],
-      "products": [
-        "Mg(OH)2",
-        "KH2PO4"
-      ],
-      "rule": "salt_with_base",
-      "equation": "Mg(H2PO4)2 + 2 KOH -> Mg(OH)2 + 2 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "Mg(OH)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "K3PO4"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "KH2PO4"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 Mg(H2PO4)2 + 2 K3PO4 -> Mg3(PO4)2 + 6 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Mg3(PO4)2 precipitates"
-    },
-    {
-      "substrates": [
-        "Mg(H2PO4)2",
-        "K2HPO4"
-      ],
-      "products": [
-        "MgHPO4",
-        "KH2PO4"
-      ],
-      "rule": "double_displacement",
-      "equation": "Mg(H2PO4)2 + K2HPO4 -> MgHPO4 + 2 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "MgHPO4 precipitates"
+      "note": "Zn3(PO4)2 precipitates"
     },
     {
       "substrates": [
@@ -1182,15 +1020,195 @@
     },
     {
       "substrates": [
-        "K2HPO4",
-        "MgBr2"
+        "Zn3(PO4)2",
+        "H3PO4"
       ],
       "products": [
-        "MgHPO4",
-        "KBr"
+        "ZnHPO4"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Zn3(PO4)2 + H3PO4 -> 3 ZnHPO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Zn3(PO4)2",
+        "H3PO4"
+      ],
+      "products": [
+        "Zn(H2PO4)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Zn3(PO4)2 + 4 H3PO4 -> 3 Zn(H2PO4)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          4
+        ],
+        "products": [
+          3
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "ZnHPO4",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "Zn3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "2 ZnHPO4 + Zn(OH)2 -> Zn3(PO4)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "Ba(H2PO4)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(H2PO4)2 + Ba(OH)2 -> Zn(OH)2 + Ba(H2PO4)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnHPO4",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Zn(H2PO4)2 + Zn(OH)2 -> 2 ZnHPO4 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "Zn3(PO4)2",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Zn(H2PO4)2 + 2 Zn(OH)2 -> Zn3(PO4)2 + 4 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          4
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "KOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "KH2PO4"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(H2PO4)2 + 2 KOH -> Zn(OH)2 + 2 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "K3PO4"
+      ],
+      "products": [
+        "Zn3(PO4)2",
+        "KH2PO4"
       ],
       "rule": "double_displacement",
-      "equation": "K2HPO4 + MgBr2 -> MgHPO4 + 2 KBr",
+      "equation": "3 Zn(H2PO4)2 + 2 K3PO4 -> Zn3(PO4)2 + 6 KH2PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Zn3(PO4)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(H2PO4)2",
+        "K2HPO4"
+      ],
+      "products": [
+        "ZnHPO4",
+        "KH2PO4"
+      ],
+      "rule": "double_displacement",
+      "equation": "Zn(H2PO4)2 + K2HPO4 -> ZnHPO4 + 2 KH2PO4",
       "coefficients": {
         "substrates": [
           1,
@@ -1201,7 +1219,185 @@
           2
         ]
       },
-      "note": "MgHPO4 precipitates"
+      "note": "ZnHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "HF",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaF2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HF + Ba(OH)2 -> BaF2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "K2O"
+      ],
+      "products": [
+        "KF",
+        "H2O"
+      ],
+      "rule": "acid_with_basic_oxide",
+      "equation": "2 HF + K2O -> 2 KF + H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Zn",
+        "HF"
+      ],
+      "products": [
+        "ZnF2",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "Zn + 2 HF -> ZnF2 + H2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnF2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HF + Zn(OH)2 -> ZnF2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "KOH"
+      ],
+      "products": [
+        "KF",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "HF + KOH -> KF + H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "KF",
+        "H3PO4"
+      ],
+      "products": [
+        "HF",
+        "K3PO4"
+      ],
+      "rule": "acid_displacement",
+      "equation": "3 KF + H3PO4 -> 3 HF + K3PO4",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "ZnBr2"
+      ],
+      "products": [
+        "ZnHPO4",
+        "KBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + ZnBr2 -> ZnHPO4 + 2 KBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnHPO4 precipitates"
+    },
+    {
+      "substrates": [
+        "K2HPO4",
+        "ZnF2"
+      ],
+      "products": [
+        "ZnHPO4",
+        "KF"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2HPO4 + ZnF2 -> ZnHPO4 + 2 KF",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnHPO4 precipitates"
     },
     {
       "substrates": [
@@ -1297,14 +1493,14 @@
     },
     {
       "substrates": [
-        "Mg",
+        "Zn",
         "H2"
       ],
       "products": [
-        "MgH2"
+        "ZnH2"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "Mg + H2 -> MgH2",
+      "equation": "Zn + H2 -> ZnH2",
       "coefficients": {
         "substrates": [
           1,
@@ -1314,265 +1510,20 @@
           1
         ]
       }
-    },
-    {
-      "substrates": [
-        "HF",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "BaF2",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "2 HF + Ba(OH)2 -> BaF2 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "HF",
-        "K2O"
-      ],
-      "products": [
-        "KF",
-        "H2O"
-      ],
-      "rule": "acid_with_basic_oxide",
-      "equation": "2 HF + K2O -> 2 KF + H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          2,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "Mg",
-        "HF"
-      ],
-      "products": [
-        "MgF2",
-        "H2"
-      ],
-      "rule": "metal_with_acid",
-      "equation": "Mg + 2 HF -> MgF2 + H2",
-      "coefficients": {
-        "substrates": [
-          1,
-          2
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "MgF2 is insoluble"
-    },
-    {
-      "substrates": [
-        "HF",
-        "MgO"
-      ],
-      "products": [
-        "MgF2",
-        "H2O"
-      ],
-      "rule": "acid_with_basic_oxide",
-      "equation": "2 HF + MgO -> MgF2 + H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "MgF2 is insoluble"
-    },
-    {
-      "substrates": [
-        "HF",
-        "Mg(OH)2"
-      ],
-      "products": [
-        "MgF2",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "2 HF + Mg(OH)2 -> MgF2 + 2 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "MgF2 is insoluble"
-    },
-    {
-      "substrates": [
-        "HF",
-        "KOH"
-      ],
-      "products": [
-        "KF",
-        "H2O"
-      ],
-      "rule": "neutralisation",
-      "equation": "HF + KOH -> KF + H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "BaF2",
-        "H3PO4"
-      ],
-      "products": [
-        "HF",
-        "Ba3(PO4)2"
-      ],
-      "rule": "acid_displacement",
-      "equation": "3 BaF2 + 2 H3PO4 -> 6 HF + Ba3(PO4)2",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          6,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "KF",
-        "MgBr2"
-      ],
-      "products": [
-        "MgF2",
-        "KBr"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 KF + MgBr2 -> MgF2 + 2 KBr",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "MgF2 precipitates"
-    },
-    {
-      "substrates": [
-        "KF",
-        "H3PO4"
-      ],
-      "products": [
-        "HF",
-        "K3PO4"
-      ],
-      "rule": "acid_displacement",
-      "equation": "3 KF + H3PO4 -> 3 HF + K3PO4",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
-        ],
-        "products": [
-          3,
-          1
-        ]
-      }
-    },
-    {
-      "substrates": [
-        "KF",
-        "Mg(H2PO4)2"
-      ],
-      "products": [
-        "MgF2",
-        "KH2PO4"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 KF + Mg(H2PO4)2 -> MgF2 + 2 KH2PO4",
-      "coefficients": {
-        "substrates": [
-          2,
-          1
-        ],
-        "products": [
-          1,
-          2
-        ]
-      },
-      "note": "MgF2 precipitates"
     }
   ],
   "answers": {
-    "oxide_with_oxide": {
-      "substrates": [
-        "MgO",
-        "P2O5"
-      ],
-      "products": [
-        "Mg3(PO4)2"
-      ],
-      "rule": "oxide_with_oxide",
-      "equation": "3 MgO + P2O5 -> Mg3(PO4)2",
-      "coefficients": {
-        "substrates": [
-          3,
-          1
-        ],
-        "products": [
-          1
-        ]
-      }
-    },
     "acid_displacement": {
       "substrates": [
-        "MgF2",
+        "ZnF2",
         "H3PO4"
       ],
       "products": [
         "HF",
-        "Mg3(PO4)2"
+        "Zn3(PO4)2"
       ],
       "rule": "acid_displacement",
-      "equation": "3 MgF2 + 2 H3PO4 -> 6 HF + Mg3(PO4)2",
+      "equation": "3 ZnF2 + 2 H3PO4 -> 6 HF + Zn3(PO4)2",
       "coefficients": {
         "substrates": [
           3,
@@ -1583,41 +1534,18 @@
           1
         ]
       }
-    },
-    "acid_with_basic_oxide": {
-      "substrates": [
-        "H3PO4",
-        "MgO"
-      ],
-      "products": [
-        "Mg3(PO4)2",
-        "H2O"
-      ],
-      "rule": "acid_with_basic_oxide",
-      "equation": "2 H3PO4 + 3 MgO -> Mg3(PO4)2 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Mg3(PO4)2 is insoluble"
     },
     "double_displacement": {
       "substrates": [
         "K3PO4",
-        "MgBr2"
+        "ZnBr2"
       ],
       "products": [
-        "Mg3(PO4)2",
+        "Zn3(PO4)2",
         "KBr"
       ],
       "rule": "double_displacement",
-      "equation": "2 K3PO4 + 3 MgBr2 -> Mg3(PO4)2 + 6 KBr",
+      "equation": "2 K3PO4 + 3 ZnBr2 -> Zn3(PO4)2 + 6 KBr",
       "coefficients": {
         "substrates": [
           2,
@@ -1628,19 +1556,19 @@
           6
         ]
       },
-      "note": "Mg3(PO4)2 precipitates"
+      "note": "Zn3(PO4)2 precipitates"
     },
     "metal_with_acid": {
       "substrates": [
-        "Mg",
+        "Zn",
         "H3PO4"
       ],
       "products": [
-        "Mg3(PO4)2",
+        "Zn3(PO4)2",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "3 Mg + 2 H3PO4 -> Mg3(PO4)2 + 3 H2",
+      "equation": "3 Zn + 2 H3PO4 -> Zn3(PO4)2 + 3 H2",
       "coefficients": {
         "substrates": [
           3,
@@ -1651,19 +1579,19 @@
           3
         ]
       },
-      "note": "Mg3(PO4)2 is insoluble"
+      "note": "Zn3(PO4)2 is insoluble"
     },
     "neutralisation": {
       "substrates": [
         "H3PO4",
-        "Mg(OH)2"
+        "Zn(OH)2"
       ],
       "products": [
-        "Mg3(PO4)2",
+        "Zn3(PO4)2",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "2 H3PO4 + 3 Mg(OH)2 -> Mg3(PO4)2 + 6 H2O",
+      "equation": "2 H3PO4 + 3 Zn(OH)2 -> Zn3(PO4)2 + 6 H2O",
       "coefficients": {
         "substrates": [
           2,
@@ -1674,19 +1602,19 @@
           6
         ]
       },
-      "note": "Mg3(PO4)2 is insoluble"
+      "note": "Zn3(PO4)2 is insoluble"
     },
     "acid_salt_with_base": {
       "substrates": [
-        "Mg(H2PO4)2",
-        "Mg(OH)2"
+        "Zn(H2PO4)2",
+        "Zn(OH)2"
       ],
       "products": [
-        "Mg3(PO4)2",
+        "Zn3(PO4)2",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Mg(H2PO4)2 + 2 Mg(OH)2 -> Mg3(PO4)2 + 4 H2O",
+      "equation": "Zn(H2PO4)2 + 2 Zn(OH)2 -> Zn3(PO4)2 + 4 H2O",
       "coefficients": {
         "substrates": [
           1,
@@ -1732,16 +1660,23 @@
     {
       "substrates": [
         "Ba(H2PO4)2",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below Ba in the activity series, so it cannot push it out"
+      "note": "Zn sits below Ba in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "Ba(H2PO4)2",
-        "MgBr2"
+        "ZnBr2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(H2PO4)2",
+        "ZnF2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -1823,16 +1758,23 @@
     {
       "substrates": [
         "BaBr2",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below Ba in the activity series, so it cannot push it out"
+      "note": "Zn sits below Ba in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "BaBr2",
-        "Mg(H2PO4)2"
+        "Zn(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "ZnF2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
     },
     {
       "substrates": [
@@ -1851,7 +1793,7 @@
     {
       "substrates": [
         "H3PO4",
-        "MgBr2"
+        "ZnBr2"
       ],
       "note": "H3PO4 is no stronger than HBr, so it cannot drive it out of its own salt"
     },
@@ -1886,86 +1828,121 @@
     {
       "substrates": [
         "HF",
-        "Mg(H2PO4)2"
+        "Zn(H2PO4)2"
       ],
       "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "MgBr2"
+        "ZnBr2"
       ],
       "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "HF",
-        "MgHPO4"
+        "ZnHPO4"
       ],
       "note": "HF is no stronger than H3PO4, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "K2HPO4",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below K in the activity series, so it cannot push it out"
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "K3PO4",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below K in the activity series, so it cannot push it out"
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "KBr",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below K in the activity series, so it cannot push it out"
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
         "KBr",
-        "Mg(H2PO4)2"
+        "Zn(H2PO4)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KBr",
+        "ZnF2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "KF",
-        "Mg"
+        "Zn"
       ],
-      "note": "Mg sits below K in the activity series, so it cannot push it out"
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
-        "KH2PO4",
-        "Mg"
-      ],
-      "note": "Mg sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "KH2PO4",
-        "MgBr2"
+        "KF",
+        "Zn(H2PO4)2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Mg",
-        "Mg(H2PO4)2"
+        "KF",
+        "ZnBr2"
       ],
-      "note": "Mg sits below Mg in the activity series, so it cannot push it out"
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "Mg",
-        "MgBr2"
+        "KH2PO4",
+        "Zn"
       ],
-      "note": "Mg sits below Mg in the activity series, so it cannot push it out"
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "KH2PO4",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KH2PO4",
+        "ZnF2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "Zn(H2PO4)2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "ZnBr2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "ZnF2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
     }
   ]
 }
