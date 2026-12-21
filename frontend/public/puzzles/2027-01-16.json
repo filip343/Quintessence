@@ -1,105 +1,23 @@
 {
   "version": 3,
-  "target": "Al2(CO3)3",
-  "name": "aluminium carbonate",
+  "target": "ZnCO3",
+  "name": "zinc carbonate",
   "grade": "easy",
   "want": 5,
   "ways": 6,
   "cut": 1,
   "palette": [
-    "Al",
-    "AlBr3",
-    "AlI3",
     "Ba(OH)2",
     "CO2",
     "H2O",
     "K2O",
     "Na2O",
-    "SiO2"
+    "SiO2",
+    "Zn",
+    "ZnBr2",
+    "ZnCl2"
   ],
   "species": {
-    "Al": {
-      "name": "aluminium",
-      "class": "element",
-      "state": "s",
-      "common": true
-    },
-    "Al(HCO3)3": {
-      "name": "aluminium hydrogencarbonate",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "HCO3": -1
-      }
-    },
-    "Al(OH)3": {
-      "name": "aluminium hydroxide",
-      "class": "base",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "OH": -1
-      }
-    },
-    "Al2(CO3)3": {
-      "name": "aluminium carbonate",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "CO3": -2
-      }
-    },
-    "Al2(SiO3)3": {
-      "name": "aluminium silicate",
-      "class": "salt",
-      "state": "s",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "SiO3": -2
-      }
-    },
-    "Al2O3": {
-      "name": "aluminium oxide",
-      "class": "amphoteric oxide",
-      "state": "s",
-      "common": true
-    },
-    "AlBr3": {
-      "name": "aluminium bromide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "Br": -1
-      }
-    },
-    "AlH3": {
-      "name": "aluminium hydride",
-      "class": "salt",
-      "state": "aq",
-      "common": false,
-      "ions": {
-        "Al": 3,
-        "H": -1
-      }
-    },
-    "AlI3": {
-      "name": "aluminium iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Al": 3,
-        "I": -1
-      }
-    },
     "Ba(HCO3)2": {
       "name": "barium hydrogencarbonate",
       "class": "salt",
@@ -140,14 +58,14 @@
         "CO3": -2
       }
     },
-    "BaI2": {
-      "name": "barium iodide",
+    "BaCl2": {
+      "name": "barium chloride",
       "class": "salt",
       "state": "aq",
       "common": true,
       "ions": {
         "Ba": 2,
-        "I": -1
+        "Cl": -1
       }
     },
     "BaO": {
@@ -240,6 +158,16 @@
         "Br": -1
       }
     },
+    "KCl": {
+      "name": "potassium chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "K": 1,
+        "Cl": -1
+      }
+    },
     "KHCO3": {
       "name": "potassium hydrogencarbonate",
       "class": "salt",
@@ -248,16 +176,6 @@
       "ions": {
         "K": 1,
         "HCO3": -1
-      }
-    },
-    "KI": {
-      "name": "potassium iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "K": 1,
-        "I": -1
       }
     },
     "KOH": {
@@ -306,6 +224,16 @@
         "Br": -1
       }
     },
+    "NaCl": {
+      "name": "sodium chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Na": 1,
+        "Cl": -1
+      }
+    },
     "NaHCO3": {
       "name": "sodium hydrogencarbonate",
       "class": "salt",
@@ -314,16 +242,6 @@
       "ions": {
         "Na": 1,
         "HCO3": -1
-      }
-    },
-    "NaI": {
-      "name": "sodium iodide",
-      "class": "salt",
-      "state": "aq",
-      "common": true,
-      "ions": {
-        "Na": 1,
-        "I": -1
       }
     },
     "NaOH": {
@@ -341,55 +259,91 @@
       "class": "acidic oxide",
       "state": "s",
       "common": true
+    },
+    "Zn": {
+      "name": "zinc",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Zn(HCO3)2": {
+      "name": "zinc hydrogencarbonate",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "HCO3": -1
+      }
+    },
+    "Zn(OH)2": {
+      "name": "zinc hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "OH": -1
+      }
+    },
+    "ZnBr2": {
+      "name": "zinc bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "Br": -1
+      }
+    },
+    "ZnCO3": {
+      "name": "zinc carbonate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "CO3": -2
+      }
+    },
+    "ZnCl2": {
+      "name": "zinc chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "Cl": -1
+      }
+    },
+    "ZnH2": {
+      "name": "zinc hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Zn": 2,
+        "H": -1
+      }
+    },
+    "ZnO": {
+      "name": "zinc oxide",
+      "class": "amphoteric oxide",
+      "state": "s",
+      "common": true
+    },
+    "ZnSiO3": {
+      "name": "zinc silicate",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Zn": 2,
+        "SiO3": -2
+      }
     }
   },
   "reactions": [
-    {
-      "substrates": [
-        "AlBr3",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Al(OH)3",
-        "BaBr2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "2 AlBr3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaBr2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Al(OH)3",
-        "BaI2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "2 AlI3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaI2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
     {
       "substrates": [
         "Ba(OH)2",
@@ -435,6 +389,52 @@
         ]
       },
       "note": "BaSiO3 is insoluble"
+    },
+    {
+      "substrates": [
+        "ZnBr2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "BaBr2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnBr2 + Ba(OH)2 -> Zn(OH)2 + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "ZnCl2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "BaCl2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "ZnCl2 + Ba(OH)2 -> Zn(OH)2 + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
@@ -579,46 +579,110 @@
     },
     {
       "substrates": [
-        "H2CO3",
-        "Al(OH)3"
+        "BaCO3"
       ],
       "products": [
-        "Al2(CO3)3",
-        "H2O"
+        "BaO",
+        "CO2"
       ],
-      "rule": "neutralisation",
-      "equation": "3 H2CO3 + 2 Al(OH)3 -> Al2(CO3)3 + 6 H2O",
+      "rule": "carbonate_decomposition",
+      "equation": "BaCO3 -> BaO + CO2",
       "coefficients": {
         "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(CO3)3 is insoluble"
-    },
-    {
-      "substrates": [
-        "H2CO3",
-        "Al(OH)3"
-      ],
-      "products": [
-        "Al(HCO3)3",
-        "H2O"
-      ],
-      "rule": "partial_neutralisation",
-      "equation": "3 H2CO3 + Al(OH)3 -> Al(HCO3)3 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          3,
           1
         ],
         "products": [
           1,
-          3
+          1
+        ]
+      },
+      "note": "needs heating"
+    },
+    {
+      "substrates": [
+        "BaCO3",
+        "H2CO3"
+      ],
+      "products": [
+        "Ba(HCO3)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "BaCO3 + H2CO3 -> Ba(HCO3)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "BaSiO3",
+        "H2CO3"
+      ],
+      "products": [
+        "H2SiO3",
+        "BaCO3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaSiO3 + H2CO3 -> H2SiO3 + BaCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2CO3",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnCO3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "H2CO3 + Zn(OH)2 -> ZnCO3 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnCO3 is insoluble"
+    },
+    {
+      "substrates": [
+        "H2CO3",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "Zn(HCO3)2",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "2 H2CO3 + Zn(OH)2 -> Zn(HCO3)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
         ]
       },
       "note": "an acid salt -- less base than the normal salt needs"
@@ -717,15 +781,15 @@
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "K2CO3"
       ],
       "products": [
         "BaCO3",
-        "KI"
+        "KCl"
       ],
       "rule": "double_displacement",
-      "equation": "BaI2 + K2CO3 -> BaCO3 + 2 KI",
+      "equation": "BaCl2 + K2CO3 -> BaCO3 + 2 KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -740,15 +804,15 @@
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "Na2CO3"
       ],
       "products": [
         "BaCO3",
-        "NaI"
+        "NaCl"
       ],
       "rule": "double_displacement",
-      "equation": "BaI2 + Na2CO3 -> BaCO3 + 2 NaI",
+      "equation": "BaCl2 + Na2CO3 -> BaCO3 + 2 NaCl",
       "coefficients": {
         "substrates": [
           1,
@@ -763,15 +827,15 @@
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "K2SiO3"
       ],
       "products": [
         "BaSiO3",
-        "KI"
+        "KCl"
       ],
       "rule": "double_displacement",
-      "equation": "BaI2 + K2SiO3 -> BaSiO3 + 2 KI",
+      "equation": "BaCl2 + K2SiO3 -> BaSiO3 + 2 KCl",
       "coefficients": {
         "substrates": [
           1,
@@ -786,15 +850,15 @@
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "Na2SiO3"
       ],
       "products": [
         "BaSiO3",
-        "NaI"
+        "NaCl"
       ],
       "rule": "double_displacement",
-      "equation": "BaI2 + Na2SiO3 -> BaSiO3 + 2 NaI",
+      "equation": "BaCl2 + Na2SiO3 -> BaSiO3 + 2 NaCl",
       "coefficients": {
         "substrates": [
           1,
@@ -806,70 +870,6 @@
         ]
       },
       "note": "BaSiO3 precipitates"
-    },
-    {
-      "substrates": [
-        "BaCO3"
-      ],
-      "products": [
-        "BaO",
-        "CO2"
-      ],
-      "rule": "carbonate_decomposition",
-      "equation": "BaCO3 -> BaO + CO2",
-      "coefficients": {
-        "substrates": [
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      },
-      "note": "needs heating"
-    },
-    {
-      "substrates": [
-        "BaCO3",
-        "H2CO3"
-      ],
-      "products": [
-        "Ba(HCO3)2"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "BaCO3 + H2CO3 -> Ba(HCO3)2",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "BaSiO3",
-        "H2CO3"
-      ],
-      "products": [
-        "H2SiO3",
-        "BaCO3"
-      ],
-      "rule": "acid_displacement",
-      "equation": "BaSiO3 + H2CO3 -> H2SiO3 + BaCO3",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          1
-        ]
-      }
     },
     {
       "substrates": [
@@ -891,29 +891,6 @@
         ]
       },
       "note": "does not survive in solution"
-    },
-    {
-      "substrates": [
-        "Al",
-        "H2CO3"
-      ],
-      "products": [
-        "Al2(CO3)3",
-        "H2"
-      ],
-      "rule": "metal_with_acid",
-      "equation": "2 Al + 3 H2CO3 -> Al2(CO3)3 + 3 H2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al2(CO3)3 is insoluble"
     },
     {
       "substrates": [
@@ -1004,6 +981,29 @@
           1
         ]
       }
+    },
+    {
+      "substrates": [
+        "Zn",
+        "H2CO3"
+      ],
+      "products": [
+        "ZnCO3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "Zn + H2CO3 -> ZnCO3 + H2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "ZnCO3 is insoluble"
     },
     {
       "substrates": [
@@ -1184,140 +1184,94 @@
     {
       "substrates": [
         "K2CO3",
-        "AlBr3"
+        "ZnBr2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "KBr"
       ],
       "rule": "double_displacement",
-      "equation": "3 K2CO3 + 2 AlBr3 -> Al2(CO3)3 + 6 KBr",
+      "equation": "K2CO3 + ZnBr2 -> ZnCO3 + 2 KBr",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(CO3)3 precipitates"
+      "note": "ZnCO3 precipitates"
     },
     {
       "substrates": [
         "K2CO3",
-        "AlI3"
+        "ZnCl2"
       ],
       "products": [
-        "Al2(CO3)3",
-        "KI"
+        "ZnCO3",
+        "KCl"
       ],
       "rule": "double_displacement",
-      "equation": "3 K2CO3 + 2 AlI3 -> Al2(CO3)3 + 6 KI",
+      "equation": "K2CO3 + ZnCl2 -> ZnCO3 + 2 KCl",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(CO3)3 precipitates"
+      "note": "ZnCO3 precipitates"
     },
     {
       "substrates": [
         "Na2CO3",
-        "AlBr3"
+        "ZnBr2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "NaBr"
       ],
       "rule": "double_displacement",
-      "equation": "3 Na2CO3 + 2 AlBr3 -> Al2(CO3)3 + 6 NaBr",
+      "equation": "Na2CO3 + ZnBr2 -> ZnCO3 + 2 NaBr",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(CO3)3 precipitates"
+      "note": "ZnCO3 precipitates"
     },
     {
       "substrates": [
         "Na2CO3",
-        "AlI3"
+        "ZnCl2"
       ],
       "products": [
-        "Al2(CO3)3",
-        "NaI"
+        "ZnCO3",
+        "NaCl"
       ],
       "rule": "double_displacement",
-      "equation": "3 Na2CO3 + 2 AlI3 -> Al2(CO3)3 + 6 NaI",
+      "equation": "Na2CO3 + ZnCl2 -> ZnCO3 + 2 NaCl",
       "coefficients": {
         "substrates": [
-          3,
+          1,
+          1
+        ],
+        "products": [
+          1,
           2
-        ],
-        "products": [
-          1,
-          6
         ]
       },
-      "note": "Al2(CO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "KOH"
-      ],
-      "products": [
-        "Al(OH)3",
-        "KBr"
-      ],
-      "rule": "salt_with_base",
-      "equation": "AlBr3 + 3 KOH -> Al(OH)3 + 3 KBr",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "KOH"
-      ],
-      "products": [
-        "Al(OH)3",
-        "KI"
-      ],
-      "rule": "salt_with_base",
-      "equation": "AlI3 + 3 KOH -> Al(OH)3 + 3 KI",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
+      "note": "ZnCO3 precipitates"
     },
     {
       "substrates": [
@@ -1365,49 +1319,49 @@
     },
     {
       "substrates": [
-        "AlBr3",
-        "NaOH"
+        "ZnBr2",
+        "KOH"
       ],
       "products": [
-        "Al(OH)3",
-        "NaBr"
+        "Zn(OH)2",
+        "KBr"
       ],
       "rule": "salt_with_base",
-      "equation": "AlBr3 + 3 NaOH -> Al(OH)3 + 3 NaBr",
+      "equation": "ZnBr2 + 2 KOH -> Zn(OH)2 + 2 KBr",
       "coefficients": {
         "substrates": [
           1,
-          3
+          2
         ],
         "products": [
           1,
-          3
+          2
         ]
       },
-      "note": "Al(OH)3 precipitates"
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
-        "AlI3",
-        "NaOH"
+        "ZnCl2",
+        "KOH"
       ],
       "products": [
-        "Al(OH)3",
-        "NaI"
+        "Zn(OH)2",
+        "KCl"
       ],
       "rule": "salt_with_base",
-      "equation": "AlI3 + 3 NaOH -> Al(OH)3 + 3 NaI",
+      "equation": "ZnCl2 + 2 KOH -> Zn(OH)2 + 2 KCl",
       "coefficients": {
         "substrates": [
           1,
-          3
+          2
         ],
         "products": [
           1,
-          3
+          2
         ]
       },
-      "note": "Al(OH)3 precipitates"
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
@@ -1455,344 +1409,141 @@
     },
     {
       "substrates": [
-        "K2SiO3",
-        "AlBr3"
-      ],
-      "products": [
-        "Al2(SiO3)3",
-        "KBr"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 K2SiO3 + 2 AlBr3 -> Al2(SiO3)3 + 6 KBr",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(SiO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "K2SiO3",
-        "AlI3"
-      ],
-      "products": [
-        "Al2(SiO3)3",
-        "KI"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 K2SiO3 + 2 AlI3 -> Al2(SiO3)3 + 6 KI",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(SiO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Na2SiO3",
-        "AlBr3"
-      ],
-      "products": [
-        "Al2(SiO3)3",
-        "NaBr"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 Na2SiO3 + 2 AlBr3 -> Al2(SiO3)3 + 6 NaBr",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(SiO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Na2SiO3",
-        "AlI3"
-      ],
-      "products": [
-        "Al2(SiO3)3",
-        "NaI"
-      ],
-      "rule": "double_displacement",
-      "equation": "3 Na2SiO3 + 2 AlI3 -> Al2(SiO3)3 + 6 NaI",
-      "coefficients": {
-        "substrates": [
-          3,
-          2
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(SiO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Al2(CO3)3"
-      ],
-      "products": [
-        "Al2O3",
-        "CO2"
-      ],
-      "rule": "carbonate_decomposition",
-      "equation": "Al2(CO3)3 -> Al2O3 + 3 CO2",
-      "coefficients": {
-        "substrates": [
-          1
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "needs heating"
-    },
-    {
-      "substrates": [
-        "Al2(CO3)3",
-        "H2CO3"
-      ],
-      "products": [
-        "Al(HCO3)3"
-      ],
-      "rule": "salt_with_parent_acid",
-      "equation": "Al2(CO3)3 + 3 H2CO3 -> 2 Al(HCO3)3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          2
-        ]
-      },
-      "note": "the acid protonates its own salt"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3"
-      ],
-      "products": [
-        "Al2(CO3)3",
-        "CO2",
-        "H2O"
-      ],
-      "rule": "hydrogencarbonate_decomposition",
-      "equation": "2 Al(HCO3)3 -> Al2(CO3)3 + 3 CO2 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          2
-        ],
-        "products": [
-          1,
-          3,
-          3
-        ]
-      },
-      "note": "needs only gentle heating"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "Ba(OH)2"
-      ],
-      "products": [
-        "Al(OH)3",
-        "Ba(HCO3)2"
-      ],
-      "rule": "salt_with_base",
-      "equation": "2 Al(HCO3)3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 Ba(HCO3)2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          2,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "Al(OH)3"
-      ],
-      "products": [
-        "Al2(CO3)3",
-        "H2O"
-      ],
-      "rule": "acid_salt_with_base",
-      "equation": "Al(HCO3)3 + Al(OH)3 -> Al2(CO3)3 + 3 H2O",
-      "coefficients": {
-        "substrates": [
-          1,
-          1
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "more base takes off another proton"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "K2CO3"
-      ],
-      "products": [
-        "Al2(CO3)3",
-        "KHCO3"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 Al(HCO3)3 + 3 K2CO3 -> Al2(CO3)3 + 6 KHCO3",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(CO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "Na2CO3"
-      ],
-      "products": [
-        "Al2(CO3)3",
-        "NaHCO3"
-      ],
-      "rule": "double_displacement",
-      "equation": "2 Al(HCO3)3 + 3 Na2CO3 -> Al2(CO3)3 + 6 NaHCO3",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          6
-        ]
-      },
-      "note": "Al2(CO3)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "KOH"
-      ],
-      "products": [
-        "Al(OH)3",
-        "KHCO3"
-      ],
-      "rule": "salt_with_base",
-      "equation": "Al(HCO3)3 + 3 KOH -> Al(OH)3 + 3 KHCO3",
-      "coefficients": {
-        "substrates": [
-          1,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al(OH)3 precipitates"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
+        "ZnBr2",
         "NaOH"
       ],
       "products": [
-        "Al(OH)3",
-        "NaHCO3"
+        "Zn(OH)2",
+        "NaBr"
       ],
       "rule": "salt_with_base",
-      "equation": "Al(HCO3)3 + 3 NaOH -> Al(OH)3 + 3 NaHCO3",
+      "equation": "ZnBr2 + 2 NaOH -> Zn(OH)2 + 2 NaBr",
       "coefficients": {
         "substrates": [
           1,
-          3
+          2
         ],
         "products": [
           1,
-          3
+          2
         ]
       },
-      "note": "Al(OH)3 precipitates"
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
-        "Al(HCO3)3",
-        "K2SiO3"
+        "ZnCl2",
+        "NaOH"
       ],
       "products": [
-        "Al2(SiO3)3",
-        "KHCO3"
+        "Zn(OH)2",
+        "NaCl"
       ],
-      "rule": "double_displacement",
-      "equation": "2 Al(HCO3)3 + 3 K2SiO3 -> Al2(SiO3)3 + 6 KHCO3",
+      "rule": "salt_with_base",
+      "equation": "ZnCl2 + 2 NaOH -> Zn(OH)2 + 2 NaCl",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          2
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(SiO3)3 precipitates"
+      "note": "Zn(OH)2 precipitates"
     },
     {
       "substrates": [
-        "Al(HCO3)3",
-        "Na2SiO3"
+        "K2SiO3",
+        "ZnBr2"
       ],
       "products": [
-        "Al2(SiO3)3",
-        "NaHCO3"
+        "ZnSiO3",
+        "KBr"
       ],
       "rule": "double_displacement",
-      "equation": "2 Al(HCO3)3 + 3 Na2SiO3 -> Al2(SiO3)3 + 6 NaHCO3",
+      "equation": "K2SiO3 + ZnBr2 -> ZnSiO3 + 2 KBr",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(SiO3)3 precipitates"
+      "note": "ZnSiO3 precipitates"
+    },
+    {
+      "substrates": [
+        "K2SiO3",
+        "ZnCl2"
+      ],
+      "products": [
+        "ZnSiO3",
+        "KCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "K2SiO3 + ZnCl2 -> ZnSiO3 + 2 KCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Na2SiO3",
+        "ZnBr2"
+      ],
+      "products": [
+        "ZnSiO3",
+        "NaBr"
+      ],
+      "rule": "double_displacement",
+      "equation": "Na2SiO3 + ZnBr2 -> ZnSiO3 + 2 NaBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Na2SiO3",
+        "ZnCl2"
+      ],
+      "products": [
+        "ZnSiO3",
+        "NaCl"
+      ],
+      "rule": "double_displacement",
+      "equation": "Na2SiO3 + ZnCl2 -> ZnSiO3 + 2 NaCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 precipitates"
     },
     {
       "substrates": [
@@ -2040,29 +1791,6 @@
     },
     {
       "substrates": [
-        "Al",
-        "H2SiO3"
-      ],
-      "products": [
-        "Al2(SiO3)3",
-        "H2"
-      ],
-      "rule": "metal_with_acid",
-      "equation": "2 Al + 3 H2SiO3 -> Al2(SiO3)3 + 3 H2",
-      "coefficients": {
-        "substrates": [
-          2,
-          3
-        ],
-        "products": [
-          1,
-          3
-        ]
-      },
-      "note": "Al2(SiO3)3 is insoluble"
-    },
-    {
-      "substrates": [
         "H2SiO3",
         "Ba(OH)2"
       ],
@@ -2130,26 +1858,49 @@
     },
     {
       "substrates": [
-        "H2SiO3",
-        "Al(OH)3"
+        "Zn",
+        "H2SiO3"
       ],
       "products": [
-        "Al2(SiO3)3",
-        "H2O"
+        "ZnSiO3",
+        "H2"
       ],
-      "rule": "neutralisation",
-      "equation": "3 H2SiO3 + 2 Al(OH)3 -> Al2(SiO3)3 + 6 H2O",
+      "rule": "metal_with_acid",
+      "equation": "Zn + H2SiO3 -> ZnSiO3 + H2",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          1
         ]
       },
-      "note": "Al2(SiO3)3 is insoluble"
+      "note": "ZnSiO3 is insoluble"
+    },
+    {
+      "substrates": [
+        "H2SiO3",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnSiO3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "H2SiO3 + Zn(OH)2 -> ZnSiO3 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 is insoluble"
     },
     {
       "substrates": [
@@ -2197,21 +1948,270 @@
     },
     {
       "substrates": [
-        "Al",
+        "ZnCO3"
+      ],
+      "products": [
+        "ZnO",
+        "CO2"
+      ],
+      "rule": "carbonate_decomposition",
+      "equation": "ZnCO3 -> ZnO + CO2",
+      "coefficients": {
+        "substrates": [
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "needs heating"
+    },
+    {
+      "substrates": [
+        "ZnCO3",
+        "H2CO3"
+      ],
+      "products": [
+        "Zn(HCO3)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "ZnCO3 + H2CO3 -> Zn(HCO3)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2"
+      ],
+      "products": [
+        "ZnCO3",
+        "CO2",
+        "H2O"
+      ],
+      "rule": "hydrogencarbonate_decomposition",
+      "equation": "Zn(HCO3)2 -> ZnCO3 + CO2 + H2O",
+      "coefficients": {
+        "substrates": [
+          1
+        ],
+        "products": [
+          1,
+          1,
+          1
+        ]
+      },
+      "note": "needs only gentle heating"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "Ba(HCO3)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(HCO3)2 + Ba(OH)2 -> Zn(OH)2 + Ba(HCO3)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "Zn(OH)2"
+      ],
+      "products": [
+        "ZnCO3",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Zn(HCO3)2 + Zn(OH)2 -> 2 ZnCO3 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "K2CO3"
+      ],
+      "products": [
+        "ZnCO3",
+        "KHCO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Zn(HCO3)2 + K2CO3 -> ZnCO3 + 2 KHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnCO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "Na2CO3"
+      ],
+      "products": [
+        "ZnCO3",
+        "NaHCO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Zn(HCO3)2 + Na2CO3 -> ZnCO3 + 2 NaHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnCO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "KOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "KHCO3"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(HCO3)2 + 2 KOH -> Zn(OH)2 + 2 KHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "NaOH"
+      ],
+      "products": [
+        "Zn(OH)2",
+        "NaHCO3"
+      ],
+      "rule": "salt_with_base",
+      "equation": "Zn(HCO3)2 + 2 NaOH -> Zn(OH)2 + 2 NaHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "Zn(OH)2 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "K2SiO3"
+      ],
+      "products": [
+        "ZnSiO3",
+        "KHCO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Zn(HCO3)2 + K2SiO3 -> ZnSiO3 + 2 KHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn(HCO3)2",
+        "Na2SiO3"
+      ],
+      "products": [
+        "ZnSiO3",
+        "NaHCO3"
+      ],
+      "rule": "double_displacement",
+      "equation": "Zn(HCO3)2 + Na2SiO3 -> ZnSiO3 + 2 NaHCO3",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "ZnSiO3 precipitates"
+    },
+    {
+      "substrates": [
+        "Zn",
         "H2"
       ],
       "products": [
-        "AlH3"
+        "ZnH2"
       ],
       "rule": "binary_salt_synthesis",
-      "equation": "2 Al + 3 H2 -> 2 AlH3",
+      "equation": "Zn + H2 -> ZnH2",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          1
         ],
         "products": [
-          2
+          1
         ]
       }
     },
@@ -2309,22 +2309,22 @@
     },
     {
       "substrates": [
-        "Al2(SiO3)3",
+        "ZnSiO3",
         "H2CO3"
       ],
       "products": [
         "H2SiO3",
-        "Al2(CO3)3"
+        "ZnCO3"
       ],
       "rule": "acid_displacement",
-      "equation": "Al2(SiO3)3 + 3 H2CO3 -> 3 H2SiO3 + Al2(CO3)3",
+      "equation": "ZnSiO3 + H2CO3 -> H2SiO3 + ZnCO3",
       "coefficients": {
         "substrates": [
           1,
-          3
+          1
         ],
         "products": [
-          3,
+          1,
           1
         ]
       }
@@ -2334,136 +2334,136 @@
     "double_displacement": {
       "substrates": [
         "K2CO3",
-        "AlBr3"
+        "ZnBr2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "KBr"
       ],
       "rule": "double_displacement",
-      "equation": "3 K2CO3 + 2 AlBr3 -> Al2(CO3)3 + 6 KBr",
+      "equation": "K2CO3 + ZnBr2 -> ZnCO3 + 2 KBr",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(CO3)3 precipitates"
+      "note": "ZnCO3 precipitates"
     },
     "metal_with_acid": {
       "substrates": [
-        "Al",
+        "Zn",
         "H2CO3"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "H2"
       ],
       "rule": "metal_with_acid",
-      "equation": "2 Al + 3 H2CO3 -> Al2(CO3)3 + 3 H2",
+      "equation": "Zn + H2CO3 -> ZnCO3 + H2",
       "coefficients": {
         "substrates": [
-          2,
-          3
+          1,
+          1
         ],
         "products": [
           1,
-          3
+          1
         ]
       },
-      "note": "Al2(CO3)3 is insoluble"
+      "note": "ZnCO3 is insoluble"
     },
     "neutralisation": {
       "substrates": [
         "H2CO3",
-        "Al(OH)3"
+        "Zn(OH)2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "H2O"
       ],
       "rule": "neutralisation",
-      "equation": "3 H2CO3 + 2 Al(OH)3 -> Al2(CO3)3 + 6 H2O",
+      "equation": "H2CO3 + Zn(OH)2 -> ZnCO3 + 2 H2O",
       "coefficients": {
         "substrates": [
-          3,
-          2
+          1,
+          1
         ],
         "products": [
           1,
-          6
+          2
         ]
       },
-      "note": "Al2(CO3)3 is insoluble"
+      "note": "ZnCO3 is insoluble"
     },
     "acid_displacement": {
       "substrates": [
-        "Al2(SiO3)3",
+        "ZnSiO3",
         "H2CO3"
       ],
       "products": [
         "H2SiO3",
-        "Al2(CO3)3"
+        "ZnCO3"
       ],
       "rule": "acid_displacement",
-      "equation": "Al2(SiO3)3 + 3 H2CO3 -> 3 H2SiO3 + Al2(CO3)3",
+      "equation": "ZnSiO3 + H2CO3 -> H2SiO3 + ZnCO3",
       "coefficients": {
         "substrates": [
           1,
-          3
+          1
         ],
         "products": [
-          3,
+          1,
           1
         ]
       }
     },
     "acid_salt_with_base": {
       "substrates": [
-        "Al(HCO3)3",
-        "Al(OH)3"
+        "Zn(HCO3)2",
+        "Zn(OH)2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "H2O"
       ],
       "rule": "acid_salt_with_base",
-      "equation": "Al(HCO3)3 + Al(OH)3 -> Al2(CO3)3 + 3 H2O",
+      "equation": "Zn(HCO3)2 + Zn(OH)2 -> 2 ZnCO3 + 2 H2O",
       "coefficients": {
         "substrates": [
           1,
           1
         ],
         "products": [
-          1,
-          3
+          2,
+          2
         ]
       },
       "note": "more base takes off another proton"
     },
     "hydrogencarbonate_decomposition": {
       "substrates": [
-        "Al(HCO3)3"
+        "Zn(HCO3)2"
       ],
       "products": [
-        "Al2(CO3)3",
+        "ZnCO3",
         "CO2",
         "H2O"
       ],
       "rule": "hydrogencarbonate_decomposition",
-      "equation": "2 Al(HCO3)3 -> Al2(CO3)3 + 3 CO2 + 3 H2O",
+      "equation": "Zn(HCO3)2 -> ZnCO3 + CO2 + H2O",
       "coefficients": {
         "substrates": [
-          2
+          1
         ],
         "products": [
           1,
-          3,
-          3
+          1,
+          1
         ]
       },
       "note": "needs only gentle heating"
@@ -2472,279 +2472,6 @@
   "misses": [
     {
       "substrates": [
-        "Al",
-        "Al(HCO3)3"
-      ],
-      "note": "Al sits below Al in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "AlBr3"
-      ],
-      "note": "Al sits below Al in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "AlI3"
-      ],
-      "note": "Al sits below Al in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "Ba(HCO3)2"
-      ],
-      "note": "Al sits below Ba in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "BaBr2"
-      ],
-      "note": "Al sits below Ba in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "BaI2"
-      ],
-      "note": "Al sits below Ba in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "K2CO3"
-      ],
-      "note": "Al sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "K2SiO3"
-      ],
-      "note": "Al sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "KBr"
-      ],
-      "note": "Al sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "KHCO3"
-      ],
-      "note": "Al sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "KI"
-      ],
-      "note": "Al sits below K in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "Na2CO3"
-      ],
-      "note": "Al sits below Na in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "Na2SiO3"
-      ],
-      "note": "Al sits below Na in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "NaBr"
-      ],
-      "note": "Al sits below Na in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "NaHCO3"
-      ],
-      "note": "Al sits below Na in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al",
-        "NaI"
-      ],
-      "note": "Al sits below Na in the activity series, so it cannot push it out"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "BaBr2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "BaI2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "H2SiO3"
-      ],
-      "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "KBr"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "KI"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "NaBr"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "Al(HCO3)3",
-        "NaI"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "Ba(HCO3)2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "BaI2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "H2CO3"
-      ],
-      "note": "H2CO3 is no stronger than HBr, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "H2SiO3"
-      ],
-      "note": "H2SiO3 is no stronger than HBr, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "KHCO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "KI"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "NaHCO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlBr3",
-        "NaI"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "Ba(HCO3)2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "BaBr2"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "H2CO3"
-      ],
-      "note": "H2CO3 is no stronger than HI, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "H2SiO3"
-      ],
-      "note": "H2SiO3 is no stronger than HI, so it cannot drive it out of its own salt"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "KBr"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "KHCO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "NaBr"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "AlI3",
-        "NaHCO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
         "Ba(HCO3)2",
         "H2SiO3"
       ],
@@ -2760,7 +2487,7 @@
     {
       "substrates": [
         "Ba(HCO3)2",
-        "KI"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -2781,7 +2508,7 @@
     {
       "substrates": [
         "Ba(HCO3)2",
-        "NaI"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -2791,6 +2518,27 @@
         "NaOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HCO3)2",
+        "Zn"
+      ],
+      "note": "Zn sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Ba(HCO3)2",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HCO3)2",
+        "ZnCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
@@ -2816,14 +2564,14 @@
     {
       "substrates": [
         "Ba(OH)2",
-        "KHCO3"
+        "KCl"
       ],
       "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "KI"
+        "KHCO3"
       ],
       "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
@@ -2851,14 +2599,14 @@
     {
       "substrates": [
         "Ba(OH)2",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "Ba(OH)2",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
     },
@@ -2879,14 +2627,14 @@
     {
       "substrates": [
         "BaBr2",
-        "KHCO3"
+        "KCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "BaBr2",
-        "KI"
+        "KHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -2900,14 +2648,14 @@
     {
       "substrates": [
         "BaBr2",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "BaBr2",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -2917,6 +2665,27 @@
         "NaOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "Zn"
+      ],
+      "note": "Zn sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "ZnCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
@@ -2927,59 +2696,80 @@
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "H2CO3"
       ],
-      "note": "H2CO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2CO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "H2SiO3"
       ],
-      "note": "H2SiO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2SiO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "KBr"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "KHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "KOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "NaBr"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "NaHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "BaI2",
+        "BaCl2",
         "NaOH"
       ],
       "note": "Ba(OH)2 is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Zn"
+      ],
+      "note": "Zn sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
@@ -2991,9 +2781,9 @@
     {
       "substrates": [
         "H2CO3",
-        "KI"
+        "KCl"
       ],
-      "note": "H2CO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2CO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -3005,9 +2795,23 @@
     {
       "substrates": [
         "H2CO3",
-        "NaI"
+        "NaCl"
       ],
-      "note": "H2CO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2CO3 is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "H2CO3",
+        "ZnBr2"
+      ],
+      "note": "H2CO3 is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "H2CO3",
+        "ZnCl2"
+      ],
+      "note": "H2CO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -3026,16 +2830,16 @@
     {
       "substrates": [
         "H2SiO3",
-        "KHCO3"
+        "KCl"
       ],
-      "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
+      "note": "H2SiO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
         "H2SiO3",
-        "KI"
+        "KHCO3"
       ],
-      "note": "H2SiO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -3054,6 +2858,13 @@
     {
       "substrates": [
         "H2SiO3",
+        "NaCl"
+      ],
+      "note": "H2SiO3 is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "H2SiO3",
         "NaHCO3"
       ],
       "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
@@ -3061,9 +2872,23 @@
     {
       "substrates": [
         "H2SiO3",
-        "NaI"
+        "Zn(HCO3)2"
       ],
-      "note": "H2SiO3 is no stronger than HI, so it cannot drive it out of its own salt"
+      "note": "H2SiO3 is no stronger than H2CO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "H2SiO3",
+        "ZnBr2"
+      ],
+      "note": "H2SiO3 is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "H2SiO3",
+        "ZnCl2"
+      ],
+      "note": "H2SiO3 is no stronger than HCl, so it cannot drive it out of its own salt"
     },
     {
       "substrates": [
@@ -3082,14 +2907,14 @@
     {
       "substrates": [
         "K2CO3",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "K2CO3",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -3099,6 +2924,13 @@
         "NaOH"
       ],
       "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "K2CO3",
+        "Zn"
+      ],
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
@@ -3117,14 +2949,14 @@
     {
       "substrates": [
         "K2SiO3",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "K2SiO3",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -3134,6 +2966,13 @@
         "NaOH"
       ],
       "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "K2SiO3",
+        "Zn"
+      ],
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
     },
     {
       "substrates": [
@@ -3152,14 +2991,14 @@
     {
       "substrates": [
         "KBr",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
         "KBr",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -3169,6 +3008,83 @@
         "NaOH"
       ],
       "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KBr",
+        "Zn"
+      ],
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "KBr",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KBr",
+        "ZnCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "Na2CO3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "Na2SiO3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "NaBr"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "NaHCO3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "NaOH"
+      ],
+      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "Zn"
+      ],
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "KCl",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
@@ -3194,7 +3110,7 @@
     {
       "substrates": [
         "KHCO3",
-        "NaI"
+        "NaCl"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
@@ -3207,38 +3123,24 @@
     },
     {
       "substrates": [
-        "KI",
-        "Na2CO3"
+        "KHCO3",
+        "Zn"
+      ],
+      "note": "Zn sits below K in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "KHCO3",
+        "ZnBr2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
     },
     {
       "substrates": [
-        "KI",
-        "Na2SiO3"
+        "KHCO3",
+        "ZnCl2"
       ],
       "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "KI",
-        "NaBr"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "KI",
-        "NaHCO3"
-      ],
-      "note": "both possible products stay in solution, so nothing drives the exchange"
-    },
-    {
-      "substrates": [
-        "KI",
-        "NaOH"
-      ],
-      "note": "KOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
@@ -3264,16 +3166,114 @@
     {
       "substrates": [
         "KOH",
-        "NaHCO3"
+        "NaCl"
       ],
       "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
     },
     {
       "substrates": [
         "KOH",
-        "NaI"
+        "NaHCO3"
       ],
       "note": "NaOH is soluble, so it stays in solution and nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Na2CO3",
+        "Zn"
+      ],
+      "note": "Zn sits below Na in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Na2SiO3",
+        "Zn"
+      ],
+      "note": "Zn sits below Na in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "NaBr",
+        "Zn"
+      ],
+      "note": "Zn sits below Na in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "NaBr",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaBr",
+        "ZnCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaCl",
+        "Zn"
+      ],
+      "note": "Zn sits below Na in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "NaCl",
+        "Zn(HCO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaCl",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaHCO3",
+        "Zn"
+      ],
+      "note": "Zn sits below Na in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "NaHCO3",
+        "ZnBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "NaHCO3",
+        "ZnCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "Zn(HCO3)2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "ZnBr2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Zn",
+        "ZnCl2"
+      ],
+      "note": "Zn sits below Zn in the activity series, so it cannot push it out"
     }
   ]
 }

@@ -1,0 +1,4110 @@
+{
+  "version": 3,
+  "target": "AlCl3",
+  "name": "aluminium chloride",
+  "grade": "easy",
+  "want": 5,
+  "ways": 7,
+  "cut": 1,
+  "palette": [
+    "Al",
+    "Al2S3",
+    "AlBr3",
+    "AlF3",
+    "Ba(OH)2",
+    "CaCl2",
+    "Cl2",
+    "CrCl3",
+    "H2O",
+    "HCl"
+  ],
+  "species": {
+    "Al": {
+      "name": "aluminium",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Al(ClO)3": {
+      "name": "aluminium hypochlorite",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "ClO": -1
+      }
+    },
+    "Al(HS)3": {
+      "name": "aluminium hydrogensulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Al": 3,
+        "HS": -1
+      }
+    },
+    "Al(OH)3": {
+      "name": "aluminium hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "OH": -1
+      }
+    },
+    "Al2S3": {
+      "name": "aluminium sulfide",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "S": -2
+      }
+    },
+    "AlBr3": {
+      "name": "aluminium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "Br": -1
+      }
+    },
+    "AlCl3": {
+      "name": "aluminium chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "Cl": -1
+      }
+    },
+    "AlF3": {
+      "name": "aluminium fluoride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Al": 3,
+        "F": -1
+      }
+    },
+    "AlH3": {
+      "name": "aluminium hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Al": 3,
+        "H": -1
+      }
+    },
+    "Ba(BrO3)2": {
+      "name": "barium bromate",
+      "class": "salt",
+      "state": "s",
+      "common": false,
+      "ions": {
+        "Ba": 2,
+        "BrO3": -1
+      }
+    },
+    "Ba(ClO)2": {
+      "name": "barium hypochlorite",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "ClO": -1
+      }
+    },
+    "Ba(ClO3)2": {
+      "name": "barium chlorate",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "ClO3": -1
+      }
+    },
+    "Ba(HS)2": {
+      "name": "barium hydrogensulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Ba": 2,
+        "HS": -1
+      }
+    },
+    "Ba(OH)2": {
+      "name": "barium hydroxide",
+      "class": "base",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "OH": -1
+      }
+    },
+    "BaBr2": {
+      "name": "barium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "Br": -1
+      }
+    },
+    "BaCl2": {
+      "name": "barium chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "Cl": -1
+      }
+    },
+    "BaF2": {
+      "name": "barium fluoride",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "F": -1
+      }
+    },
+    "BaS": {
+      "name": "barium sulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ba": 2,
+        "S": -2
+      }
+    },
+    "Br2": {
+      "name": "bromine",
+      "class": "element",
+      "state": "l",
+      "common": true
+    },
+    "CaBr2": {
+      "name": "calcium bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "Br": -1
+      }
+    },
+    "CaCl2": {
+      "name": "calcium chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "Cl": -1
+      }
+    },
+    "CaF2": {
+      "name": "calcium fluoride",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Ca": 2,
+        "F": -1
+      }
+    },
+    "Cl2": {
+      "name": "chlorine",
+      "class": "element",
+      "state": "g",
+      "common": true
+    },
+    "Cr": {
+      "name": "chromium",
+      "class": "element",
+      "state": "s",
+      "common": true
+    },
+    "Cr(ClO)3": {
+      "name": "chromium(III) hypochlorite",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Cr": 3,
+        "ClO": -1
+      }
+    },
+    "Cr(HS)3": {
+      "name": "chromium(III) hydrogensulfide",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Cr": 3,
+        "HS": -1
+      }
+    },
+    "Cr(OH)3": {
+      "name": "chromium(III) hydroxide",
+      "class": "base",
+      "state": "s",
+      "common": false,
+      "ions": {
+        "Cr": 3,
+        "OH": -1
+      }
+    },
+    "Cr2S3": {
+      "name": "chromium(III) sulfide",
+      "class": "salt",
+      "state": "s",
+      "common": true,
+      "ions": {
+        "Cr": 3,
+        "S": -2
+      }
+    },
+    "CrBr3": {
+      "name": "chromium(III) bromide",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Cr": 3,
+        "Br": -1
+      }
+    },
+    "CrCl3": {
+      "name": "chromium(III) chloride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Cr": 3,
+        "Cl": -1
+      }
+    },
+    "CrF3": {
+      "name": "chromium(III) fluoride",
+      "class": "salt",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "Cr": 3,
+        "F": -1
+      }
+    },
+    "CrH3": {
+      "name": "chromium(III) hydride",
+      "class": "salt",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "Cr": 3,
+        "H": -1
+      }
+    },
+    "H2": {
+      "name": "hydrogen",
+      "class": "element",
+      "state": "g",
+      "common": true
+    },
+    "H2O": {
+      "name": "water",
+      "class": "water",
+      "state": "l",
+      "common": true
+    },
+    "H2S": {
+      "name": "hydrosulfuric acid",
+      "class": "acid",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "H": 1,
+        "S": -2
+      }
+    },
+    "HBr": {
+      "name": "hydrobromic acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "Br": -1
+      }
+    },
+    "HCl": {
+      "name": "hydrochloric acid",
+      "class": "acid",
+      "state": "aq",
+      "common": true,
+      "ions": {
+        "H": 1,
+        "Cl": -1
+      }
+    },
+    "HClO": {
+      "name": "hypochlorous acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "ClO": -1
+      }
+    },
+    "HF": {
+      "name": "hydrofluoric acid",
+      "class": "acid",
+      "state": "aq",
+      "common": false,
+      "ions": {
+        "H": 1,
+        "F": -1
+      }
+    }
+  },
+  "reactions": [
+    {
+      "substrates": [
+        "Al",
+        "Cl2"
+      ],
+      "products": [
+        "AlCl3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Al + 3 Cl2 -> 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "CrCl3"
+      ],
+      "products": [
+        "AlCl3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + CrCl3 -> AlCl3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    {
+      "substrates": [
+        "Al",
+        "HCl"
+      ],
+      "products": [
+        "AlCl3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 6 HCl -> 2 AlCl3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al2S3",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "AlCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al2S3 + 6 HCl -> 3 H2S + 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Al(OH)3",
+        "BaBr2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 AlBr3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaBr2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Al(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "AlBr3"
+      ],
+      "products": [
+        "AlCl3",
+        "Br2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "3 Cl2 + 2 AlBr3 -> 2 AlCl3 + 3 Br2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cl is more reactive than Br"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Al(OH)3",
+        "BaF2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 AlF3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaF2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Al(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "CaCl2"
+      ],
+      "products": [
+        "CaF2",
+        "AlCl3"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 AlF3 + 3 CaCl2 -> 3 CaF2 + 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          3,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "HCl"
+      ],
+      "products": [
+        "HF",
+        "AlCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "AlF3 + 3 HCl -> 3 HF + AlCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Ba(ClO)2",
+        "BaCl2",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "2 Cl2 + 2 Ba(OH)2 -> Ba(ClO)2 + BaCl2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          2
+        ],
+        "products": [
+          1,
+          1,
+          2
+        ]
+      },
+      "note": "cold dilute alkali -- Cl is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Ba(ClO3)2",
+        "BaCl2",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "6 Cl2 + 6 Ba(OH)2 -> Ba(ClO3)2 + 5 BaCl2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          6,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          6
+        ]
+      },
+      "note": "hot concentrated alkali -- Cl is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "CrCl3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Cr(OH)3",
+        "BaCl2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 CrCl3 + 3 Ba(OH)2 -> 2 Cr(OH)3 + 3 BaCl2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cr(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "HCl",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaCl2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HCl + Ba(OH)2 -> BaCl2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "AlCl3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Al(OH)3",
+        "BaCl2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 AlCl3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 BaCl2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Al(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "Cl2"
+      ],
+      "products": [
+        "CrCl3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Cr + 3 Cl2 -> 2 CrCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "HCl"
+      ],
+      "products": [
+        "CrCl3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Cr + 6 HCl -> 2 CrCl3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "H2"
+      ],
+      "products": [
+        "CrH3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Cr + 3 H2 -> 2 CrH3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "H2S"
+      ],
+      "products": [
+        "Cr2S3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Cr + 3 H2S -> Cr2S3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 is insoluble"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "Br2"
+      ],
+      "products": [
+        "CrBr3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Cr + 3 Br2 -> 2 CrBr3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "HF"
+      ],
+      "products": [
+        "CrF3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Cr + 6 HF -> 2 CrF3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "H2"
+      ],
+      "products": [
+        "AlH3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Al + 3 H2 -> 2 AlH3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2",
+        "Cl2"
+      ],
+      "products": [
+        "HCl"
+      ],
+      "rule": "hydrogenation",
+      "equation": "H2 + Cl2 -> 2 HCl",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2",
+        "Br2"
+      ],
+      "products": [
+        "HBr"
+      ],
+      "rule": "hydrogenation",
+      "equation": "H2 + Br2 -> 2 HBr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "H2S"
+      ],
+      "products": [
+        "Al2S3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 3 H2S -> Al2S3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 is insoluble"
+    },
+    {
+      "substrates": [
+        "Al2S3",
+        "H2S"
+      ],
+      "products": [
+        "Al(HS)3"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Al2S3 + 3 H2S -> 2 Al(HS)3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          2
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaS",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "H2S + Ba(OH)2 -> BaS + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Ba(HS)2",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "2 H2S + Ba(OH)2 -> Ba(HS)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Al(OH)3"
+      ],
+      "products": [
+        "Al2S3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 H2S + 2 Al(OH)3 -> Al2S3 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Al2S3 is insoluble"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Al(OH)3"
+      ],
+      "products": [
+        "Al(HS)3",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "3 H2S + Al(OH)3 -> Al(HS)3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "Cr2S3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 H2S + 2 Cr(OH)3 -> Cr2S3 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          6
+        ]
+      },
+      "note": "Cr2S3 is insoluble"
+    },
+    {
+      "substrates": [
+        "H2S",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "Cr(HS)3",
+        "H2O"
+      ],
+      "rule": "partial_neutralisation",
+      "equation": "3 H2S + Cr(OH)3 -> Cr(HS)3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "an acid salt -- less base than the normal salt needs"
+    },
+    {
+      "substrates": [
+        "HCl",
+        "Al(OH)3"
+      ],
+      "products": [
+        "AlCl3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HCl + Al(OH)3 -> AlCl3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "Al(OH)3"
+      ],
+      "products": [
+        "AlF3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HF + Al(OH)3 -> AlF3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "BaBr2"
+      ],
+      "products": [
+        "BaCl2",
+        "Br2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Cl2 + BaBr2 -> BaCl2 + Br2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Cl is more reactive than Br"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Br2"
+      ],
+      "products": [
+        "AlBr3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Al + 3 Br2 -> 2 AlBr3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Br2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Ba(BrO3)2",
+        "BaBr2",
+        "H2O"
+      ],
+      "rule": "halogen_disproportionation",
+      "equation": "6 Br2 + 6 Ba(OH)2 -> Ba(BrO3)2 + 5 BaBr2 + 6 H2O",
+      "coefficients": {
+        "substrates": [
+          6,
+          6
+        ],
+        "products": [
+          1,
+          5,
+          6
+        ]
+      },
+      "note": "hot concentrated alkali -- Br is oxidised and reduced at once"
+    },
+    {
+      "substrates": [
+        "BaF2",
+        "HCl"
+      ],
+      "products": [
+        "HF",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaF2 + 2 HCl -> 2 HF + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "HCl"
+      ],
+      "products": [
+        "HF",
+        "CaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CaF2 + 2 HCl -> 2 HF + CaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "HF"
+      ],
+      "products": [
+        "AlF3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 6 HF -> 2 AlF3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaF2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HF + Ba(OH)2 -> BaF2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HF",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "CrF3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HF + Cr(OH)3 -> CrF3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "HCl"
+      ],
+      "products": [
+        "HClO",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba(ClO)2 + 2 HCl -> 2 HClO + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HCl",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "CrCl3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HCl + Cr(OH)3 -> CrCl3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr2S3",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "CrCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr2S3 + 6 HCl -> 3 H2S + 2 CrCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr2S3",
+        "H2S"
+      ],
+      "products": [
+        "Cr(HS)3"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "Cr2S3 + 3 H2S -> 2 Cr(HS)3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          2
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "Cr2S3",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "CrBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr2S3 + 6 HBr -> 3 H2S + 2 CrBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "CrBr3"
+      ],
+      "products": [
+        "AlBr3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + CrBr3 -> AlBr3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Cr(OH)3",
+        "BaBr2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 CrBr3 + 3 Ba(OH)2 -> 2 Cr(OH)3 + 3 BaBr2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cr(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "CrBr3"
+      ],
+      "products": [
+        "CrCl3",
+        "Br2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "3 Cl2 + 2 CrBr3 -> 2 CrCl3 + 3 Br2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cl is more reactive than Br"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "BaS"
+      ],
+      "products": [
+        "Cr2S3",
+        "BaBr2"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 CrBr3 + 3 BaS -> Cr2S3 + 3 BaBr2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "Al",
+        "CrF3"
+      ],
+      "products": [
+        "AlF3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + CrF3 -> AlF3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Cr(OH)3",
+        "BaF2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 CrF3 + 3 Ba(OH)2 -> 2 Cr(OH)3 + 3 BaF2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cr(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "CaCl2"
+      ],
+      "products": [
+        "CaF2",
+        "CrCl3"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 CrF3 + 3 CaCl2 -> 3 CaF2 + 2 CrCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          3,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "HCl"
+      ],
+      "products": [
+        "HF",
+        "CrCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CrF3 + 3 HCl -> 3 HF + CrCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "CrBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CrF3 + 3 HBr -> 3 HF + CrBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "BaS"
+      ],
+      "products": [
+        "Cr2S3",
+        "BaF2"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 CrF3 + 3 BaS -> Cr2S3 + 3 BaF2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "Al",
+        "HBr"
+      ],
+      "products": [
+        "AlBr3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 6 HBr -> 2 AlBr3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al2S3",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "AlBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al2S3 + 6 HBr -> 3 H2S + 2 AlBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "AlBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "AlF3 + 3 HBr -> 3 HF + AlBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaBr2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HBr + Ba(OH)2 -> BaBr2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "HBr"
+      ],
+      "products": [
+        "CrBr3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Cr + 6 HBr -> 2 CrBr3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Al(OH)3"
+      ],
+      "products": [
+        "AlBr3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HBr + Al(OH)3 -> AlBr3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "BaF2",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "BaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaF2 + 2 HBr -> 2 HF + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "HBr"
+      ],
+      "products": [
+        "HF",
+        "CaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "CaF2 + 2 HBr -> 2 HF + CaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "HBr"
+      ],
+      "products": [
+        "HClO",
+        "BaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba(ClO)2 + 2 HBr -> 2 HClO + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HBr",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "CrBr3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HBr + Cr(OH)3 -> CrBr3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "AlBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al(HS)3 + 3 HBr -> 3 H2S + AlBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "BaS",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "BaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaS + 2 HBr -> H2S + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "BaBr2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba(HS)2 + 2 HBr -> 2 H2S + BaBr2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "HBr"
+      ],
+      "products": [
+        "H2S",
+        "CrBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr(HS)3 + 3 HBr -> 3 H2S + CrBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Al(OH)3",
+        "Ba(HS)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 Al(HS)3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 Ba(HS)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Al(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "AlCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al(HS)3 + 3 HCl -> 3 H2S + AlCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Al(OH)3"
+      ],
+      "products": [
+        "Al2S3",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Al(HS)3 + Al(OH)3 -> Al2S3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "BaS"
+      ],
+      "products": [
+        "Al2S3",
+        "Ba(HS)2"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Al(HS)3 + 3 BaS -> Al2S3 + 3 Ba(HS)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "AlBr3"
+      ],
+      "products": [
+        "Al2S3",
+        "BaBr2"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaS + 2 AlBr3 -> Al2S3 + 3 BaBr2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "AlF3"
+      ],
+      "products": [
+        "Al2S3",
+        "BaF2"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaS + 2 AlF3 -> Al2S3 + 3 BaF2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "CrCl3"
+      ],
+      "products": [
+        "Cr2S3",
+        "BaCl2"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaS + 2 CrCl3 -> Cr2S3 + 3 BaCl2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "BaS + 2 HCl -> H2S + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "BaS",
+        "AlCl3"
+      ],
+      "products": [
+        "Al2S3",
+        "BaCl2"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaS + 2 AlCl3 -> Al2S3 + 3 BaCl2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "H2S"
+      ],
+      "products": [
+        "Ba(HS)2"
+      ],
+      "rule": "salt_with_parent_acid",
+      "equation": "BaS + H2S -> Ba(HS)2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1
+        ]
+      },
+      "note": "the acid protonates its own salt"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "Cr(HS)3"
+      ],
+      "products": [
+        "Cr2S3",
+        "Ba(HS)2"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 BaS + 2 Cr(HS)3 -> Cr2S3 + 3 Ba(HS)2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "BaS",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Ba(HS)2 + Ba(OH)2 -> 2 BaS + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          2,
+          2
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "BaCl2"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Ba(HS)2 + 2 HCl -> 2 H2S + BaCl2",
+      "coefficients": {
+        "substrates": [
+          1,
+          2
+        ],
+        "products": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al",
+        "Cr(HS)3"
+      ],
+      "products": [
+        "Al(HS)3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + Cr(HS)3 -> Al(HS)3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Cr(OH)3",
+        "Ba(HS)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 Cr(HS)3 + 3 Ba(OH)2 -> 2 Cr(OH)3 + 3 Ba(HS)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cr(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "CrCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr(HS)3 + 3 HCl -> 3 H2S + CrCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "Cr2S3",
+        "H2O"
+      ],
+      "rule": "acid_salt_with_base",
+      "equation": "Cr(HS)3 + Cr(OH)3 -> Cr2S3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "more base takes off another proton"
+    },
+    {
+      "substrates": [
+        "Al",
+        "HClO"
+      ],
+      "products": [
+        "Al(ClO)3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 6 HClO -> 2 Al(ClO)3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HClO",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Ba(ClO)2",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "2 HClO + Ba(OH)2 -> Ba(ClO)2 + 2 H2O",
+      "coefficients": {
+        "substrates": [
+          2,
+          1
+        ],
+        "products": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr",
+        "HClO"
+      ],
+      "products": [
+        "Cr(ClO)3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Cr + 6 HClO -> 2 Cr(ClO)3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HClO",
+        "Al(OH)3"
+      ],
+      "products": [
+        "Al(ClO)3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HClO + Al(OH)3 -> Al(ClO)3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "HClO",
+        "Cr(OH)3"
+      ],
+      "products": [
+        "Cr(ClO)3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HClO + Cr(OH)3 -> Cr(ClO)3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "AlF3"
+      ],
+      "products": [
+        "CaF2",
+        "AlBr3"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 CaBr2 + 2 AlF3 -> 3 CaF2 + 2 AlBr3",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          3,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "CaBr2"
+      ],
+      "products": [
+        "CaCl2",
+        "Br2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "Cl2 + CaBr2 -> CaCl2 + Br2",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Cl is more reactive than Br"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "CrF3"
+      ],
+      "products": [
+        "CaF2",
+        "CrBr3"
+      ],
+      "rule": "double_displacement",
+      "equation": "3 CaBr2 + 2 CrF3 -> 3 CaF2 + 2 CrBr3",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          3,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Al(OH)3",
+        "Ba(ClO)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 Al(ClO)3 + 3 Ba(OH)2 -> 2 Al(OH)3 + 3 Ba(ClO)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Al(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "HCl"
+      ],
+      "products": [
+        "HClO",
+        "AlCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al(ClO)3 + 3 HCl -> 3 HClO + AlCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "HBr"
+      ],
+      "products": [
+        "HClO",
+        "AlBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al(ClO)3 + 3 HBr -> 3 HClO + AlBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "BaS"
+      ],
+      "products": [
+        "Al2S3",
+        "Ba(ClO)2"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Al(ClO)3 + 3 BaS -> Al2S3 + 3 Ba(ClO)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Al2S3 precipitates"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Cr(ClO)3"
+      ],
+      "products": [
+        "Al(ClO)3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + Cr(ClO)3 -> Al(ClO)3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "Ba(OH)2"
+      ],
+      "products": [
+        "Cr(OH)3",
+        "Ba(ClO)2"
+      ],
+      "rule": "salt_with_base",
+      "equation": "2 Cr(ClO)3 + 3 Ba(OH)2 -> 2 Cr(OH)3 + 3 Ba(ClO)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cr(OH)3 precipitates"
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "HCl"
+      ],
+      "products": [
+        "HClO",
+        "CrCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr(ClO)3 + 3 HCl -> 3 HClO + CrCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "HBr"
+      ],
+      "products": [
+        "HClO",
+        "CrBr3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Cr(ClO)3 + 3 HBr -> 3 HClO + CrBr3",
+      "coefficients": {
+        "substrates": [
+          1,
+          3
+        ],
+        "products": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "BaS"
+      ],
+      "products": [
+        "Cr2S3",
+        "Ba(ClO)2"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 Cr(ClO)3 + 3 BaS -> Cr2S3 + 3 Ba(ClO)2",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          1,
+          3
+        ]
+      },
+      "note": "Cr2S3 precipitates"
+    }
+  ],
+  "answers": {
+    "acid_displacement": {
+      "substrates": [
+        "Al2S3",
+        "HCl"
+      ],
+      "products": [
+        "H2S",
+        "AlCl3"
+      ],
+      "rule": "acid_displacement",
+      "equation": "Al2S3 + 6 HCl -> 3 H2S + 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          1,
+          6
+        ],
+        "products": [
+          3,
+          2
+        ]
+      }
+    },
+    "binary_salt_synthesis": {
+      "substrates": [
+        "Al",
+        "Cl2"
+      ],
+      "products": [
+        "AlCl3"
+      ],
+      "rule": "binary_salt_synthesis",
+      "equation": "2 Al + 3 Cl2 -> 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          2
+        ]
+      }
+    },
+    "double_displacement": {
+      "substrates": [
+        "AlF3",
+        "CaCl2"
+      ],
+      "products": [
+        "CaF2",
+        "AlCl3"
+      ],
+      "rule": "double_displacement",
+      "equation": "2 AlF3 + 3 CaCl2 -> 3 CaF2 + 2 AlCl3",
+      "coefficients": {
+        "substrates": [
+          2,
+          3
+        ],
+        "products": [
+          3,
+          2
+        ]
+      },
+      "note": "CaF2 precipitates"
+    },
+    "halogen_displacement": {
+      "substrates": [
+        "Cl2",
+        "AlBr3"
+      ],
+      "products": [
+        "AlCl3",
+        "Br2"
+      ],
+      "rule": "halogen_displacement",
+      "equation": "3 Cl2 + 2 AlBr3 -> 2 AlCl3 + 3 Br2",
+      "coefficients": {
+        "substrates": [
+          3,
+          2
+        ],
+        "products": [
+          2,
+          3
+        ]
+      },
+      "note": "Cl is more reactive than Br"
+    },
+    "metal_displacement": {
+      "substrates": [
+        "Al",
+        "CrCl3"
+      ],
+      "products": [
+        "AlCl3",
+        "Cr"
+      ],
+      "rule": "metal_displacement",
+      "equation": "Al + CrCl3 -> AlCl3 + Cr",
+      "coefficients": {
+        "substrates": [
+          1,
+          1
+        ],
+        "products": [
+          1,
+          1
+        ]
+      },
+      "note": "Al is above Cr in the activity series"
+    },
+    "metal_with_acid": {
+      "substrates": [
+        "Al",
+        "HCl"
+      ],
+      "products": [
+        "AlCl3",
+        "H2"
+      ],
+      "rule": "metal_with_acid",
+      "equation": "2 Al + 6 HCl -> 2 AlCl3 + 3 H2",
+      "coefficients": {
+        "substrates": [
+          2,
+          6
+        ],
+        "products": [
+          2,
+          3
+        ]
+      }
+    },
+    "neutralisation": {
+      "substrates": [
+        "HCl",
+        "Al(OH)3"
+      ],
+      "products": [
+        "AlCl3",
+        "H2O"
+      ],
+      "rule": "neutralisation",
+      "equation": "3 HCl + Al(OH)3 -> AlCl3 + 3 H2O",
+      "coefficients": {
+        "substrates": [
+          3,
+          1
+        ],
+        "products": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "misses": [
+    {
+      "substrates": [
+        "Al",
+        "Al(ClO)3"
+      ],
+      "note": "Al sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Al(HS)3"
+      ],
+      "note": "Al sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "AlBr3"
+      ],
+      "note": "Al sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "AlF3"
+      ],
+      "note": "Al sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Ba(ClO)2"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Ba(ClO3)2"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "Ba(HS)2"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "BaBr2"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "BaCl2"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "BaS"
+      ],
+      "note": "Al sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "CaBr2"
+      ],
+      "note": "Al sits below Ca in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al",
+        "CaCl2"
+      ],
+      "note": "Al sits below Ca in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "Ba(ClO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "Ba(HS)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "BaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "BaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "Cr"
+      ],
+      "note": "Cr sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "CrF3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Al(ClO)3",
+        "HF"
+      ],
+      "note": "HF is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Ba(ClO)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Ba(ClO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "BaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "BaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Cr"
+      ],
+      "note": "Cr sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "CrF3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Al(HS)3",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Al2S3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Al2S3",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Ba(ClO)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Ba(ClO3)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Ba(HS)2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "BaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Cr"
+      ],
+      "note": "Cr sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "CrF3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlBr3",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Ba(ClO)2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Ba(ClO3)2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Ba(HS)2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "BaBr2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "BaCl2"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Br2"
+      ],
+      "note": "Br2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Cl2"
+      ],
+      "note": "Cl2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Cr"
+      ],
+      "note": "Cr sits below Al in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "AlF3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(BrO3)2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(BrO3)2",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(BrO3)2",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(BrO3)2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(BrO3)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBrO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "CrF3"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "CrF3"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HClO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HClO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HClO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HClO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(ClO3)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HClO3, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "CrF3"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(HS)2",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Ba(OH)2",
+        "CaBr2"
+      ],
+      "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "Ba(OH)2",
+        "CaCl2"
+      ],
+      "note": "Ca(OH)2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "CaCl2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "CrF3"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaBr2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Br2"
+      ],
+      "note": "Br2 is less reactive than Cl2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "CaBr2"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "CrF3"
+      ],
+      "note": "BaF2 is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaCl2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaF2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaF2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "CaBr2"
+      ],
+      "note": "CaS is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "CaCl2"
+      ],
+      "note": "CaS is only slightly soluble, so whether it drops out depends on how concentrated things are -- and this game has no amounts, so it is left out"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "Cr"
+      ],
+      "note": "Cr sits below Ba in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "BaS",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "CaCl2"
+      ],
+      "note": "Br2 is less reactive than Cl2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "CrCl3"
+      ],
+      "note": "Br2 is less reactive than Cl2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Br2",
+        "CrF3"
+      ],
+      "note": "Br2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ca in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "CrCl3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaBr2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "Cr"
+      ],
+      "note": "Cr sits below Ca in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "Cr(ClO)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "Cr(HS)3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "CrBr3"
+      ],
+      "note": "both possible products stay in solution, so nothing drives the exchange"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaCl2",
+        "HF"
+      ],
+      "note": "HF is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CaF2",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cl2",
+        "CrF3"
+      ],
+      "note": "Cl2 is less reactive than F2, so it cannot push it out of a halide"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "Cr(ClO)3"
+      ],
+      "note": "Cr sits below Cr in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "Cr(HS)3"
+      ],
+      "note": "Cr sits below Cr in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "CrBr3"
+      ],
+      "note": "Cr sits below Cr in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "CrCl3"
+      ],
+      "note": "Cr sits below Cr in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Cr",
+        "CrF3"
+      ],
+      "note": "Cr sits below Cr in the activity series, so it cannot push it out"
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cr(ClO)3",
+        "HF"
+      ],
+      "note": "HF is no stronger than HClO, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cr(HS)3",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cr2S3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "Cr2S3",
+        "HF"
+      ],
+      "note": "HF is no stronger than H2S, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "HCl"
+      ],
+      "note": "HCl is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrBr3",
+        "HF"
+      ],
+      "note": "HF is no stronger than HBr, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrCl3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrCl3",
+        "HBr"
+      ],
+      "note": "HBr is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrCl3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrCl3",
+        "HF"
+      ],
+      "note": "HF is no stronger than HCl, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "H2S"
+      ],
+      "note": "H2S is no stronger than HF, so it cannot drive it out of its own salt"
+    },
+    {
+      "substrates": [
+        "CrF3",
+        "HClO"
+      ],
+      "note": "HClO is no stronger than HF, so it cannot drive it out of its own salt"
+    }
+  ]
+}
